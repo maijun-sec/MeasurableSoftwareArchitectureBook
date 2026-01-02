@@ -35,6 +35,9 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font);
+  font-size: 16px;
+  letter-spacing: normal;
+  text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -126,23 +129,33 @@ body {
   bottom: 0;
 }
 .book .book-body .page-wrapper { padding-top: 0; }
-.book .book-body .page-wrapper .page-inner { padding: 0; }
+.book .book-body .page-wrapper .page-inner {
+  padding: 0;
+  max-width: none;   /* 解除 HonKit 默认的 800px 上限，正文与右侧目录并排 */
+}
 .book .book-body .page-wrapper .page-inner section.normal {
   padding: 34px 40px 90px;
   max-width: none;
+}
+
+/* 右侧本文目录是固定定位，正文要让出它的位置，否则两者叠字 */
+@media (min-width: 1280px) {
+  body:has(.page-toc) .book .book-body .page-wrapper .page-inner section.normal {
+    padding-right: 300px;
+  }
 }
 .markdown-section {
   color: var(--text);
   font-family: var(--font);
   font-size: 16px;
   line-height: 1.85;
-  max-width: 44em;
+  max-width: 776px;
   margin: 0 auto;
 }
 .markdown-section p { margin: 12px 0; }
 .markdown-section ul, .markdown-section ol { padding-left: 24px; margin: 12px 0; }
 .markdown-section li { margin: 5px 0; }
-.markdown-section strong { font-weight: 700; color: #111827; }
+.markdown-section strong { font-weight: 700; color: var(--text); }
 .markdown-section hr {
   border: 0;
   border-top: 1px solid var(--border);
@@ -159,15 +172,14 @@ body {
   letter-spacing: -.3px;
   line-height: 1.4;
   margin: 0 0 22px;
-  padding-bottom: 14px;
-  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0;
+  border-bottom: none;
   color: var(--text);
 }
 .markdown-section h2 {
   font-family: var(--font);
   font-size: 22px;
   font-weight: 700;
-  letter-spacing: -.2px;
   margin: 46px 0 16px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--border);
@@ -196,29 +208,24 @@ body {
   margin: 18px 0;
   font-size: 14px;
   line-height: 1.7;
-  border-collapse: separate;
+  border-collapse: collapse;
   border-spacing: 0;
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  overflow: hidden;
   background: var(--bg);
+}
+.markdown-section table th,
+.markdown-section table td {
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
 }
 .markdown-section table th {
   background: var(--bg-soft);
-  color: #111827;
+  color: var(--text);
   font-weight: 700;
-  text-align: left;
-  padding: 9px 12px;
-  border-bottom: 1px solid var(--border);
   white-space: nowrap;
 }
-.markdown-section table td {
-  padding: 8px 12px;
-  border-bottom: 1px solid var(--border-soft);
-  vertical-align: top;
-}
-.markdown-section table tbody tr:nth-child(even) { background: #fafbfc; }
-.markdown-section table tbody tr:last-child td { border-bottom: none; }
+.markdown-section table tbody tr:nth-child(even) { background: var(--bg-soft); }
 
 /* ==========================================================================
    代码
@@ -294,9 +301,9 @@ body {
 .markdown-section a {
   color: var(--accent);
   text-decoration: none;
-  border-bottom: 1px solid rgba(176, 57, 42, .28);
+  border-bottom: none;
 }
-.markdown-section a:hover { border-bottom-color: var(--accent); }
+.markdown-section a:hover { text-decoration: underline; }
 
 /* ==========================================================================
    侧栏目录
@@ -310,6 +317,9 @@ body {
   padding-top: 10px;
 }
 .book-summary ul.summary { padding-left: 14px; }
+/* 左侧栏默认只列章，当前章展开到小节（与参考站的目录层级一致） */
+.book-summary ul.summary li > ul.articles { display: none; }
+.book-summary ul.summary li.active > ul.articles { display: block; }
 .book-summary ul.summary li a {
   color: var(--text-soft);
   font-size: 13.5px;
@@ -345,14 +355,12 @@ body {
   position: fixed;
   top: calc(var(--topbar-h) + 28px);
   right: 20px;
-  width: 190px;
+  width: 224px;
   max-height: calc(100vh - var(--topbar-h) - 56px);
   overflow-y: auto;
-  font-size: 12.5px;
-  line-height: 1.6;
-  color: var(--text-faint);
-  border-left: 1px solid var(--border);
-  padding-left: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-soft);
 }
 .page-toc .toc-title {
   font-weight: 700;
@@ -364,18 +372,18 @@ body {
 }
 .page-toc a {
   display: block;
-  color: var(--text-faint);
+  color: var(--text-soft);
   text-decoration: none;
-  padding: 2px 0;
-  border: none;
+  padding: 3px 0 3px 10px;
+  border-left: 2px solid var(--border);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
-.page-toc a:hover { color: var(--accent); }
+.page-toc a:hover { color: var(--accent); border-left-color: var(--accent); }
 .page-toc a.lv2 { padding-left: 10px; }
-.page-toc a.lv3 { padding-left: 22px; font-size: 12px; }
-@media (max-width: 1239px) { .page-toc { display: none; } }
+.page-toc a.lv3 { padding-left: 20px; font-size: 12.5px; color: var(--text-faint); }
+@media (max-width: 1279px) { .page-toc { display: none; } }
 
 /* ==========================================================================
    落地页组件
@@ -520,6 +528,13 @@ body.is-landing .markdown-section { max-width: 1000px; }
   --shadow-sm:   0 1px 2px rgba(0, 0, 0, .3);
 }
 [data-theme="dark"] .book-header { background: rgba(15, 23, 42, .88); }
+/* HonKit 把内容面板写死为白底（.book-body { background:#fff }），深色下必须覆盖，
+   否则浅色文字落在白底上，整页正文看不见 */
+[data-theme="dark"] .book-body,
+[data-theme="dark"] .book .book-body,
+[data-theme="dark"] .page-wrapper,
+[data-theme="dark"] .page-inner,
+[data-theme="dark"] section.normal { background: var(--bg); color: var(--text); }
 [data-theme="dark"] .markdown-section strong,
 [data-theme="dark"] .markdown-section h1,
 [data-theme="dark"] .markdown-section h2,
