@@ -63,7 +63,7 @@ def strip_old(html):
     html = re.sub(r'<div class="brand" data-msa-shell>.*?</button>', '', html, flags=re.S)
     html = re.sub(r'<div class="page-toc" data-msa-shell>.*?</div>', '', html, flags=re.S)
     html = re.sub(r'<script data-msa-shell>.*?</script>', '', html, flags=re.S)
-    html = re.sub(r'<nav class="chapter-nav[^>]*data-msa-shell>.*?</nav>', '', html, flags=re.S)
+    html = re.sub(r'<nav class="(?:chapter-nav|pager)[^>]*data-msa-shell>.*?</nav>', '', html, flags=re.S)
     return html
 
 
@@ -113,17 +113,15 @@ def chapter_nav(html):
         return html
     items = []
     if prev:
-        items.append('<a class="cn-prev" href="%s">'
-                      '<span class="cn-dir">&larr; 上一章</span>'
-                      '<span class="cn-title">%s</span></a>'
-                      % (prev.group(1), _esc(prev.group(2))))
+        items.append('<a class="prev" href="%s"><small>上一章</small><b>%s</b></a>'
+                     % (prev.group(1), _esc(prev.group(2))))
     if nextm:
-        items.append('<a class="cn-next" href="%s">'
-                      '<span class="cn-dir">下一章 &rarr;</span>'
-                      '<span class="cn-title">%s</span></a>'
-                      % (nextm.group(1), _esc(nextm.group(2))))
-    cls = 'chapter-nav' if len(items) == 2 else 'chapter-nav solo'
-    nav = '<nav class="%s" %s>%s</nav>' % (cls, MARK, ''.join(items))
+        items.append('<a class="next" href="%s"><small>下一章</small><b>%s</b></a>'
+                     % (nextm.group(1), _esc(nextm.group(2))))
+    if len(items) == 1:
+        items[0] = items[0].replace('class="prev"', 'class="prev only-prev"')
+        items[0] = items[0].replace('class="next"', 'class="next only-next"')
+    nav = '<nav class="pager" %s>%s</nav>' % (MARK, ''.join(items))
     return html[:end] + chr(10) + nav + chr(10) + html[end:]
 
 

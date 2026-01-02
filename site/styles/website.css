@@ -270,6 +270,16 @@ body {
 }
 .markdown-section blockquote p { margin: 4px 0; }
 .markdown-section blockquote strong { color: var(--text); }
+.markdown-section blockquote ul { margin: 8px 0 4px; padding-left: 22px; }
+.markdown-section blockquote li { margin: 3px 0; }
+
+/* 章首目标块：紧跟章标题的引用块用强调色，与参考站一致 */
+.markdown-section h1 + blockquote {
+  border-left-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--text-soft);
+}
+.markdown-section h1 + blockquote strong { color: var(--accent); }
 
 /* ==========================================================================
    图与图注
@@ -554,50 +564,49 @@ body.is-landing .markdown-section { max-width: 1000px; }
    ========================================================================== */
 /* HonKit 自带的浮动箭头会压在正文两侧，改为章末的整幅导航 */
 .book .book-body .navigation { display: none !important; }
-.chapter-nav {
+.pager {
   display: flex;
-  gap: 14px;
-  margin: 48px 0 0;
+  gap: 12px;
+  margin: 54px 0 0;
   padding: 22px 0 0;
   border-top: 1px solid var(--border);
 }
-.chapter-nav a {
-  flex: 1 1 0;
+.pager a {
+  flex: 1;
   display: block;
-  padding: 12px 16px;
+  padding: 12px 14px;
   border: 1px solid var(--border);
-  border-radius: var(--radius);
+  border-radius: 10px;
   background: var(--bg-soft);
   color: var(--text);
   text-decoration: none;
-  transition: border-color .16s ease, background .16s ease, box-shadow .16s ease;
+  transition: border-color .16s ease, background .16s ease;
 }
-.chapter-nav a:hover {
+.pager a:hover {
   border-color: var(--accent);
   background: var(--accent-soft);
-  box-shadow: var(--shadow-sm);
+  text-decoration: none;
 }
-.chapter-nav .cn-dir {
+.pager a.next { text-align: right; }
+.pager small {
   display: block;
-  font-size: 12.5px;
   color: var(--text-faint);
+  font-size: 12px;
   margin-bottom: 3px;
 }
-.chapter-nav .cn-title {
-  display: block;
-  font-size: 14.5px;
+.pager b {
   font-weight: 600;
+  font-size: 14.5px;
   line-height: 1.55;
   color: var(--text);
 }
-.chapter-nav .cn-next { text-align: right; }
-.chapter-nav.solo a { flex: 0 1 48%; }
-.chapter-nav.solo .cn-next { margin-left: auto; }
-[data-theme="dark"] .chapter-nav a {
+.pager a.only-prev { flex: 0 1 48%; }
+.pager a.only-next { flex: 0 1 48%; margin-left: auto; }
+[data-theme="dark"] .pager a {
   background: #121b2e;
   border-color: #26324a;
 }
-[data-theme="dark"] .chapter-nav a:hover {
+[data-theme="dark"] .pager a:hover {
   background: #1a2439;
   border-color: var(--accent);
 }
