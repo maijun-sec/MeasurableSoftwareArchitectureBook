@@ -11,156 +11,283 @@
 ## A.1 软件工程与架构通论
 
 [1] Brooks, F. P. No silver bullet: Essence and accidents of software engineering. *IEEE Computer*, 1987, 20(4): 10–19.
+
 [2] Parnas, D. L. On the criteria to be used in decomposing systems into modules. *Communications of the ACM*, 1972, 15(12): 1053–1058.
+
 [3] Martin, R. C. *Clean Code: A Handbook of Agile Software Craftsmanship*. Upper Saddle River: Prentice Hall, 2008.
+
 [4] Feathers, M. *Working Effectively with Legacy Code*. Upper Saddle River: Prentice Hall, 2004.
+
 [5] Nygard, M. *Documenting Architecture Decisions*. 2011. https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions
+
 [6] Forsgren, N.; Humble, G. *Accelerate: The Science of Lean Software and DevOps*. Portland, OR: IT Revolution Press, 2018.
+
 [7] ISO/IEC 25010:2011. *Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — System and software quality models*. Geneva: ISO, 2011.
+
 [8] McCabe, T. J. A complexity measure. *IEEE Transactions on Software Engineering*, 1976, 2(4): 308–320.
+
 [9] Chidamber, S. R.; Kemerer, C. F. A metrics suite for object-oriented design. *IEEE Transactions on Software Engineering*, 1994, 20(6): 476–493.
+
 [10] Henry, S.; Kafura, D. Software structure metrics based on information flow. *IEEE Transactions on Software Engineering*, 1981, 7(5): 510–518.
+
 [11] Strathern, M. 'Improving ratings': audit in the British University system. *European Review*, 1997, 5(3): 305–321.
+
 [12] Goodhart, C. A. E. *Problems of monetary management: The U.K. experience*. Canberra: Reserve Bank of Australia, 1975. Working Paper 19.
+
 [13] Sjøberg, D.; Yamashita, A.; Anda, B. C. D.; Mockus, A.; Dybå, T. Quantifying the effect of code smells on maintenance effort. *IEEE Transactions on Software Engineering*, 2013, 39(8): 1144–1156.
+
 [14] Kamei, Y.; Shihab, E.; Adams, B.; Hassan, A. E.; Mockus, A.; Sinha, A.; Ubayashi, N. A large-scale empirical study of just-in-time quality assurance. *IEEE Transactions on Software Engineering*, 2013, 39(6): 757–773.
+
 [15] Pina, D.; Goldman, A.; Tonin, G. Technical debt prioritization: Taxonomy, methods results, and practical characteristics. In *2021 47th Euromicro Conference on Software Analysis, Evolution and Advanced Applications (SEAA)*, 2021: 206–213. DOI: 10.1109/seaa53835.2021.00034.
+
 [16] inFusion. *Help Documentation, Version 1.8.0 (Hydrogen): Design Flaw Types, Detection Criteria and Refactoring Suggestions*. 产品文档：Intooitus Software，版本 1.8.0（出版年不详），访问日期 2026-12-18。
+
 [17] Bass, L.; Clements, P.; Kazman, R. *Software Architecture in Practice*. 2nd ed. Reading, MA: Addison-Wesley, 2003.
+
 [18] McConnell, S. *Code Complete: A Definitive Guide to Software Construction*. 2nd ed. Redmond, WA: Microsoft Press, 2004.
+
 [19] Hoare, C. A. R. Communicating sequential processes. *Communications of the ACM*, 1978, 21(8): 666–677.
+
 [20] Evans, E. *Domain-Driven Design: Tackling Complexity in the Heart of Software*. Reading, MA: Addison-Wesley, 2003.
+
 [21] Beck, K. *Test-Driven Development: By Example*. Reading, MA: Addison-Wesley, 2003.
+
 [22] Trusted Computing Group. *TCG Architecture Overview Specification*. Trusted Computing Group. https://trustedcomputinggroup.org/resource/tcg-architecture-overview-specification/
+
 [23] Shaw, M.; Garlan, D. *Software Architecture: Perspectives on an Emerging Discipline*. Upper Saddle River: Prentice Hall, 1996.
+
 [24] ISO/IEC/IEEE 42010:2011. *Systems and software engineering — Architecture description*. Geneva: ISO, 2011.
+
 [25] Conway, M. E. How do committees invent? *Datamation*, 1967, 13(10): 30–36.
+
 [26] Kruchten, P.; McIntosh, R.; Tuz, E. Technical debt: An empirical investigation. *IEEE Software*, 2012, 29(3): 26–32.
+
 [27] Parnas, D. L. On the criteria to be used in decomposing systems into modules. 选自 Shaw, A. B. 编。*Software Engineering: Problems and Perspectives*. New York: Academic Press, 1976.
+
 [28] Gamma, E.; Helm, R.; Johnson, R.; Vlissides, A. *Design Patterns: Elements of Reusable Object-Oriented Software*. Boston: Addison-Wesley, 1994.
+
 [29] Buschmann, H.; Schmidt, D. C.; Rohnert, J.; Sommerich, J.; Zeleny, D. *Pattern-Oriented Software Architecture: A System of Patterns*. Indianapolis: Wiley, 1996.
+
 [30] Martin, R. C.; Fowler, M. *Patterns of Enterprise Application Architecture*. Boston: Addison-Wesley, 2002.
+
 [31] Hohpe, E.; Woolf, E. *Enterprise Integration Patterns: Patterns for Implementing Integration Architectures*. Boston: Addison-Wesley, 2003.
+
 [32] Fielding, R. T. *Architectural Styles and the Design of Network-based Software Architectures*. 博士学位论文, University of California, Irvine, 2000.
+
 [33] Cockburn, A. *Hexagonal Architecture*. 2005. https://alistair.cockburn.us/hexagonal-architecture/.
+
 [34] Richardson, S. *Microservices Patterns*. Shelter Island: Manning, 2018.
+
 [35] Newman, S. *Building Microservices*. 2nd ed. Sebastopol: O'Reilly, 2021.
+
 [36] Ford, N.; Parsons, R.; Kua, K. *Building Evolutionary Architectures*. Sebastopol: O'Reilly, 2017.
+
 [37] Clements, P.; Kazman, R.; 等. *Evaluating software architectures: approaches, metrics, and the ATAM*. Pittsburgh: Software Engineering Institute, 2002.
+
 [38] Kitchenham, B.; Pfleeger, S. L.; Fenton, N. Towards a framework for software measurement validation. *IEEE Transactions on Software Engineering*, 1995, 21(12): 929–944. DOI: 10.1109/32.489070.
+
 [39] Basili, V. R.; Briand, L. C.; Melo, W. L. A validation of object-oriented design metrics as quality indicators. *IEEE Transactions on Software Engineering*, 1996, 22(10): 751–770.
+
 [40] Briand, L. C.; Morasca, A.; Basili, V. R. Property-based software engineering measurement. *IEEE Transactions on Software Engineering*, 1996, 22(1): 68–86.
+
 [41] Fenton, N. E.; Ohlsson, N. Quantitative analysis of faults and failures in a complex software system. *IEEE Transactions on Software Engineering*, 2000, 26(8): 797–814.
+
 [42] Briand, L. C.; Daly, J.; Wüst, J. A unified framework for coupling measurement in object-oriented systems. *IEEE Transactions on Software Engineering*, 1999, 25(1): 91–121.
+
 [43] Briand, L. C.; Daly, J.; Wüst, J. A unified framework for cohesion measurement in object-oriented systems. *Empirical Software Engineering*, 1998, 3(1).
+
 [44] Shepperd, M. A critique of cyclomatic complexity as a software metric. *Software Engineering Journal*, 1988, 3(2): 30–36.
+
 [45] Weyuker, E. J. Evaluating software complexity measures. *IEEE Transactions on Software Engineering*, 1988, 14(9): 1357–1365.
+
 [46] Deemer, R.; Bragin, D.; Hilburn, S.; Forbes, G.; Moshier, J. A software metrics data set. *ACM SIGSOFT Software Engineering Notes*, 1999, 24(3): 185–192.
+
 [47] Briand, L.; Wüst, J.; Frances, F.; et al. A statistical study of the impact of metrics on software defect prediction. *IEEE Transactions on Software Engineering*, 1999, 25(3): 200–215.
+
 [48] Fenton, N.; Neil, M. A critique of software defect prediction models. *IEEE Transactions on Software Engineering*, 1999, 25(5): 675–689.
+
 [49] Fenton, N. Software measurement: a necessary scientific basis. *IEEE Transactions on Software Engineering*, 1994, 20(3): 199–206.
+
 [50] Paiva, T.; Damasceno, A.; Figueiredo, E.; Sant'Anna, C. On the evaluation of code smells and detection tools. *Journal of Software Engineering Research and Development*, 2017, 5(1).
+
 [51] Rothermel, G.; Koschke, R.; Klint, B.; Li, Z. A survey of software clone detection research and practice. In *Proceedings of the 29th International Conference on Software Engineering (ICSE)*, 2007.
+
 [52] Fontana, F. A.; Ferme, V.; Spinelli, S. Investigating the impact of code smells debt on quality code evaluation. In *Proceedings of the 3rd International Workshop on Managing Technical Debt (MTD)*, 2012: 15–22.
+
 [53] Zazworka, N.; Shaw, M. A.; Shull, F.; Seaman, C. Investigating the impact of design debt on software quality. In *Proceedings of the 2nd International Workshop on Managing Technical Debt (MTD)*, 2011: 17–23.
+
 [54] Parnas, D. L. Response to detected errors in well-structured modular programs. *IEEE Transactions on Software Engineering*, 1978, 4(3): 250–257.
+
 [55] Eismann, S.; Bezemer, C.-P.; Shang, W.; Okanović, D.; van Hoorn, A. Microservices: A performance tester's dream or nightmare? In *Proceedings of the 2020 International Conference on Performance Engineering*, 2020: 138–149.
+
 [56] McNair, R.; German, D.; Weber-Jahnke, R. Visualizing software architecture evolution using change-sets. In *14th Working Conference on Reverse Engineering*, 2007: 130–139.
+
 [57] Zazworka, R.; Lalouche, C. *Technical Debt: A Review*. Technical report, 2014.
+
 [58] May, A.; Sivan, D. Initial findings from a survey on technical debt. In *Proceedings of the Joint ERCIM Technical Debt Workshop (MTD)*, 2012.
+
 [59] Bavota, G.; Russo, B. A large-scale empirical study on self-admitted technical debt. In *Proceedings of the 13th International Conference on Mining Software Repositories (MSR)*, 2016: 315–326.
+
 [60] Besker, T.; Martini, A.; Bosch, J. Technical debt cripples software developer productivity. In *Proceedings of the 2018 International Conference on Technical Debt*, 2018: 105–114.
+
 [61] Yli-Huumo, J.; Maglyas, A.; Smolander, K. How do software development teams manage technical debt? – An empirical study. *Journal of Systems and Software*, 2016, 120: 195–218.
+
 [62] Trendowicz, A.-P.; Siebert, J.; Jedlitschka, A. Data-driven technical debt management: Software engineering or data science challenge? *IEEE Software*, 2021, 38(6): 59–64.
+
 [63] Pina, D.; Seaman, C.; Goldman, A. Technical debt prioritization. In *Proceedings of the International Conference on Technical Debt*, 2022: 46–55.
+
 [64] Nagappan, N.; Ball, T. Use of relative code churn measures to predict system defect density. In *Proceedings of the 27th International Conference on Software Engineering*, 2005: 284–292.
+
 [65] Fenton, N. E.; Ohlsson, N. Quantitative analysis of faults and failures and reliability: A review. *IEEE Transactions on Software Engineering*, 1997, 23(8): 797–814.
+
 [66] Vassallo, C.; Panichella, S.; Palomba, F.; Proksch, S.; Gall, H. C.; Zaidman, A. How developers engage with static analysis tools in different contexts. *Empirical Software Engineering*, 2020, 25(2): 1419–1457.
+
 [67] Bacchelli, S.; Bird, C. Expectations, outcomes, and challenges of modern code review. In *2013 35th International Conference on Software Engineering*, 2013: 712–721.
 
 ## A.2 度量与度量学
 
 [68] Lanza, M.; Marinescu, R. *Object-Oriented Metrics in Practice*. Berlin: Springer, 2006.
+
 [69] Moser, R.; Pedrycz, W. *Software Quality: Model-Based Perspective*. Berlin: Springer, 2008.
+
 [70] Mumtaz, H.; Singh, P.; Blincoe, K. A systematic mapping study on architectural smells detection. *Journal of Systems and Software*, 2021, 173: 110885.
+
 [71] IEEE Std 730–1984. *IEEE Standard for Software Quality Assurance*.
+
 [72] Fenton, N. E.; Bieman, J. *Software Metrics: A Rigorous and Practical Approach*. 3rd ed. Boca Raton: CRC Press, 2014.
+
 [73] Marinescu, R. Detection strategies: metrics-based rules for detecting design flaws. In *Proceedings of the 20th IEEE International Conference on Software Maintenance (ICSM)*, 2004: 350–359.
+
 [74] Marinescu, R. *Detection Strategies: Metrics-Based Rules for Detecting Design Flaws*. 博士学位论文, Universität Stuttgart, 2004.
+
 [75] Basili, V. R.; Briand, L. C.; Melo, W. L. *A validation of object-oriented design metrics as quality indicators*. Technical Report, Department of Computer Science, University of Maryland, 1995.
+
 [76] Marinescu, R. *Measurement and Quality in Object-Oriented Design*. 博士学位论文, Technische Universität München, 2002.
+
 [77] Basili, V.; Mende, R. A comparison of some techniques for the structured measurement of software quality. *Journal of Systems and Software*, 1987, 8(3): 275–278.
+
 [78] Kitchenham, A. *Software Measurement and Estimation: A Practical Approach*. Chichester: Wiley, 2006.
+
 [79] Palomba, F.; Zanoni, M.; Arcelli Fontana, F.; De Lucia, A.; Oliveto, R. Smells like teen spirit: improving bug prediction performance using the intensity of code smells. In *2016 International Conference on Software Maintenance and Evolution*, 2016: 244–255.
+
 [80] Yamashita, K.; Huang, C.; Nagappan, M.; Kamei, Y.; Mockus, A.; Hassan, A. E.; Ubayashi, N. Thresholds for size and complexity metrics: A case study from the perspective of defect density. In *2016 International Conference on Software Quality, Reliability and Security*, 2016: 191–201.
+
 [81] Riel, A. *Object-Oriented Design Heuristics and Their Empirical Validation*. 博士学位论文, University of Toronto, 1996.
+
 [82] Baggen, R.; Correia, J.; Schill, K.; Visser, J. Standardized code quality benchmarking for improving software maintainability. *Software Quality Journal*, 2012, 20(2): 287–307.
+
 [83] ArchAnalyzer 项目组。*指标设计报告（docs/zh/design/02-metric-design.md）*。工程文献：ArchAnalyzer 仓库，2026。
+
 [84] ArchAnalyzer 项目组。*度量能力审计（docs/zh/metric-capability-audit.md）*。工程文献：ArchAnalyzer 仓库，2026。
+
 [85] ArchAnalyzer 项目组。*度量口径（docs/zh/metric-definitions.md）*。工程文献：ArchAnalyzer 仓库，2026。
 
 ## A.3 坏味道与重构
 
 [86] Fowler, M. *Refactoring: Improving the Design of Existing Code*. Reading, MA: Addison-Wesley, 1999.
+
 [87] Soh, Z.; Yamashita, A.; Khomh, F.; Gueheneuc, Y.-G. Do code smells impact the effort of different maintenance programming activities? In *Proceedings of the 23rd International Conference on Software Analysis, Evolution and Reengineering (SANER)*, 2016: 393–402.
+
 [88] Fowler, M. *Code Smell*. Martin Fowler 个人技术博客（Bliki 栏目）条目，持续更新，无出版年，访问日期 2026-12-18. https://martinfowler.com/bliki/CodeSmell.html
+
 [89] ArchAnalyzer 项目组。*坏味道设计报告（docs/zh/design/03-smell-design.md）*。工程文献：ArchAnalyzer 仓库，2026。
 
 ## A.4 架构原则、风格与模式
 
 [90] Martin, R. C. Design principles and code packages. *IEEE Computer*, 1979, 12(12): 38–42, 56, 64.
+
 [91] Riel, A. *Object-Oriented Design Heuristics*. Reading, MA: Addison-Wesley, 1996.
+
 [92] Martin, R. C. *Agile Software Development: Principles, Patterns, and Practices*. Upper Saddle River: Prentice Hall, 2002.
+
 [93] Riel, A. J.; Golin, A. M. *Object-Oriented Design Heuristics in an Activity-Based Framework*. New York: ACM, 1996: 263–271.
+
 [94] Fowler, M. *Inversion of Control Containers and the Dependency Injection Pattern*. 2004. https://martinfowler.com/articles/injection.html.
 
 ## A.5 质量模型、属性与可信性
 
 [95] Hitz, M. T.; Montazeri, B. A. Measuring the quality of object-oriented software. *ACM SIGSOFT Notices*, 1996, 31(8): 42–56.
+
 [96] Avizienis, A.; Laprie, J.-C.; Randell, B.; Landwehr, C. Basic concepts and taxonomy of dependable and secure computing. *IEEE Transactions on Dependable and Secure Computing*, 2004, 1(1): 11–33.
+
 [97] Hoare, C. A. R. An axiomatic basis for computer programming. *Communications of the ACM*, 1969, 12(10): 576–580.
+
 [98] Dijkstra, E. W. The humble programmer. *Communications of the ACM*, 1972, 15(10): 573–588.
+
 [99] Meyer, B. Applying "design by contract". *IEEE Computer*, 1992, 25(10): 40–51.
+
 [100] Meyer, B. *Object-Oriented Software Construction*. 2nd ed. Reading, MA: Addison-Wesley, 1997.
+
 [101] Liskov, B. H.; Wing, J. M. Violations of substitutability in object-oriented systems. *ACM SIGSOFT Notices*, 1990, 25(12): 40–48.
+
 [102] ISO/IEC 9126:1991. *Software product evaluation — Information technology and guidelines for their use*. Geneva: ISO, 1991.
+
 [103] 国家质量监督检验检疫总局，国家标准化管理委员会。*系统与软件工程 系统与软件质量要求和评价（SQuaRE）第 51 部分：就绪可用软件产品（RUSP）的质量要求和测试细则*：GB/T 25000.51–2016。北京：中国标准出版社，2016。
+
 [104] 国家市场监督管理总局，国家标准化管理委员会。*信息安全技术 网络安全等级保护基本要求*：GB/T 22239–2019。北京：中国标准出版社，2019。
+
 [105] GB/T 35273–2020. *信息安全技术 个人信息安全规范*.
+
 [106] ISO/IEC 27001:2022. *Information security, cybersecurity and privacy protection — Information security management systems — Requirements*.
+
 [107] Trusted Computing Group. *TPM 2.0 Library Specification*. Trusted Computing Group, 2014. https://trustedcomputinggroup.org/resource/tpm-library-specification/
+
 [108] Booch, G.; Jacobson, I.; Rumbaugh, J. *The Unified Modeling Language (UML): User’s Guide*. Reading, MA: Addison-Wesley, 1999.
+
 [109] Booch, G. *Object-Oriented Analysis and Design with Applications*. Redwood City: Addison-Wesley, 1991.
+
 [110] Roy, S.; Cordy, J. R.; Koschke, R. Comparison and evaluation of code clone detection techniques and tools: A qualitative approach. *Science of Computer Programming*, 2009, 74(7): 470–495.
+
 [111] Marinescu, R.; Ratiu, D. Quantifying the quality of object-oriented design: the factor-strategy model. In *Proceedings of the 11th Working Conference on Reverse Engineering (WCRE)*, 2004: 192–201.
+
 [112] Rothermel, R.; Glover, P.; Brenner, C. Evaluating software clone detection tools: an experimental comparison. In *Proceedings of the IEEE International Conference on Software Maintenance (ICSM)*, 1997.
+
 [113] GB/T 11457–2006. *信息技术 软件工程术语*. 北京：中国标准出版社，2006.
 
 ## A.6 实现、工具与文档
 
 [114] Mihancea, P.; Marinescu, R. Towards the optimization of automatic detection of design flaws in object-oriented software systems. In *Proceedings of the European Conference on Software Maintenance and Reengineering (EvoSM)*, 2005.
+
 [115] ArchAnalyzer 项目组。*语言前端设计报告（docs/zh/design/01-language-frontend-design.md）*。工程文献：ArchAnalyzer 仓库，2026。
+
 [116] ArchAnalyzer 项目组。*使用方式设计报告（docs/zh/design/04-usage-design.md）*。工程文献：ArchAnalyzer 仓库，2026。
+
 [117] ArchAnalyzer 项目组。*缺口清单（docs/zh/gap-list.md）*。工程文献：ArchAnalyzer 仓库，2026。
 
 ## A.7 其他文献
 
 [118] Wing, J. M.; Evans, E. Assumptions, bias, and the culture of information. *Communications of the ACM*, 1996, 39(12): 61–72.
+
 [119] Cunningham, W. The WyCash portfolio management system. In *Addendum to the Proceedings on Object-Oriented Programming Systems, Languages, and Applications (OOPSLA '92)*, 1992: 29–30. DOI: 10.1145/157709.157715.
+
 [120] Beyer, B.; Jones, C.; Petoff, J.; Murphy, N. R. *Site Reliability Engineering: How Google Runs Production Systems*. Sebastopol, CA: O'Reilly Media, 2016.
+
 [121] Ousterhout, J. *A Philosophy of Software Design*. Stanford University, 2002.
+
 [122] Liskov, B. H.; Wing, J. M. A behavioral notion of subtyping. *ACM Transactions on Programming Languages and Systems*, 1994, 16(6): 1811–1841.
+
 [123] Lehman, M. M.; Belady, L. L. *Programming Maintenance*. New York: McGraw-Hill, 1983.
+
 [124] Liskov, B. Programming Languages. 选自 Shaw, A. B. 编。*Advances in Programming Languages*. New York: Academic Press, 1968.
+
 [125] Liskov, B. H.; Wing, J. M. Specifications and Their Use in Defining Subtypes. *ACM SIGPLAN Notices*, 1993, 28(10): 16–28.
+
 [126] Fowler, M. *Dependency Injection*. 2005. https://martinfowler.com/bliki/DependencyInjection.html.
+
 [127] Fowler, M. *Is Design Dead?* 2014. https://martinfowler.com/articles/is-design-dead.html.
+
 [128] Halstead, M. H. *Elements of Software Structure*. New York: Elsevier, 1977.
+
 [129] Baker, B. S. On finding duplication and near-duplication in large software systems. *Proceedings of the 2nd Working Conference on Reverse Engineering*, 1995: 86–95.
+
 [130] Roy, S.; Cordy, J. R. *A survey on software clone detection research*. Technical Report, School of Computing and Information Science, McMaster University, 2008.
+
 [131] Williams, R. M.; Kessler, G. P. *Clone detection bibliography*. 2003.
+
 [132] Ghemawat, S. Robust software via API design. *ACM Queue*, 2000.
+
 [133] Wohlin, C.; Runeson, P.; Höst, M. An industrial study of two-sided software certification. *Journal of Systems and Software*, 2002, 63(2): 73–87.
+
 [134] Berg, R.; Jazayeri, M.; Schrettner, C.; Gall, N. FAMIX: An exchange format for object-oriented software models. In *Proceedings of the 6th International Workshop on Program Comprehension (IWPC)*, 2006.
 
 ## A.8 章 ↔ 参考文献编号映射
