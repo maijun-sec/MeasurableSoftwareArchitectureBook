@@ -94,10 +94,13 @@ def main():
         if status.startswith('D'):
             entries.append({'path': path, 'mode': '100644', 'type': 'blob', 'sha': None})
             continue
-        with open(os.path.join(ROOT, path.replace('/', os.sep)), 'rb') as f:
-            blob = api('POST', '/repos/%s/git/blobs' % REPO,
-                       {'content': base64.b64encode(f.read()).decode(),
-                        'encoding': 'base64'})
+        # 取 Git 对象库里已提交的字节，而不是工作区的字节：
+        # 工作区可能是 CRLF，而索引里存的是 LF，两者不是同一棵树。
+        content = subprocess.run(['git', 'cat-file', 'blob', 'HEAD:' + path],
+                                 cwd=ROOT, capture_output=True).stdout
+        blob = api('POST', '/repos/%s/git/blobs' % REPO,
+                   {'content': base64.b64encode(content).decode(),
+                    'encoding': 'base64'})
         entries.append({'path': path, 'mode': '100644', 'type': 'blob', 'sha': blob['sha']})
     new_tree = api('POST', '/repos/%s/git/trees' % REPO,
                    {'base_tree': base_tree, 'tree': entries})

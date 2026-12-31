@@ -42,9 +42,11 @@
 
 > 各度量族的一览表依次为：表 B.2（SIZE 族）、表 B.3（COHESION 族）、表 B.4（COUPLING 族）、表 B.5（INHERITANCE 族）、表 B.6（形态族）、表 B.7（关系族）、表 B.8（跨过程族）、表 B.9（包形态族）、表 B.10（系统族）、表 B.11（类型标记族）、表 B.12（可见性族）；每族的度量 id、中文名、英文全称、档位与出处见对应表。
 
-## B.2 全部 105 个度量 id
+## B.2 全部 113 个度量 id
 
 各度量按台账的分组分表列出。需要分清两件事：**分组**取自台账的分类，与该度量在判据中所起的**作用域**不是同一个概念——例如 `CLUMP_PARAMS` 在台账里归入包形态族，而使用它的数据泥团判据作用域是类级。
+
+本表覆盖的是工具度量注册表里的全部 113 个不重复度量 id，与台账逐条对应。注册表按**计算器**计数则是 117 个：`cyclo`、`loc`、`nloc`、`max_nesting` 这 4 个 id 同时属于方法作用域与类型作用域，各注册一个计算器，因此计算器数比 id 数多 4。按作用域分，方法作用域 15 个计算器、包作用域 17 个、系统作用域 15 个、类型作用域 70 个。
 
 表中涉及作用域的措辞按本书第 1 章 1.4.4 节的四级口径书写：工具中文文档里的「类型级」对应本书的「类级」，「模块级」对应本书的「包级」。
 
@@ -213,6 +215,8 @@
 | `MIF` | 包不稳定因子 | Modified Instability Factor | 本工具自定义 | 本工具自定义（**没有可核到的出处，已定案**；按 Martin 1994 的 `I = Ce/(Ce+CA)` 写，本度量等于 `1/(1+类型数/(CE+CA))`）（该条著录的卷期页码无法核实，本书不据以著录；本书的出处裁定见本节末段） | **没有可核到的出处，已定案**：第三轮检索（Crossref、Springer Link、arXiv，对照检索均有效）仍未找到可引用的原文。按 Martin 1994 的 `I = Ce / (Ce + CA)` 写，本度量等于 `1 / (1 + 类型数 / (CE + CA))`，即「按包归一化的不稳定度」；另 MOOD 家族里 `MIF` 指 Method Inheritance Factor，缩写有歧义。按工具自定义声明 |
 | `PACKAGE_LOC` | 包内代码行数 | Package Lines of Code | 本工具自定义 | 本工具自定义 | — |
 | `PACKAGE_CYCLO` | 包内圈复杂度 | Package Cyclomatic Complexity | 本工具自定义 | 本工具自定义 | — |
+| `PACKAGE_ATTRIBUTES` | 包内字段数 | Package Attribute Count | 本工具自定义 | 本工具自定义 | 包内各类型的字段数（含全局变量）；模块的「数据」那一半：包里持有什么 |
+| `PACKAGE_METHODS` | 包内方法数 | Package Method Count | 本工具自定义 | 本工具自定义 | 包内各类型的方法数（含自由函数）；模块的「行为」那一半：包做什么 |
 | `DUP_LINES_PACKAGE` |  |  | 本工具自定义 | 本工具自定义 | 重复块必须写在两个不同的包里；留在同一个包里的复制是那些类型自己的重复，由 `DUPLICATED_CODE` 报 |
 | `CLUMP_PARAMS` | 泥团参数数 | Clump Parameters | 文献 | Lanza & Marinescu 2006（Data Clumps） | 排除普遍类型；门槛为「≥3 个 owner」；细节见 §9 |
 
@@ -266,11 +270,11 @@
 
 包级几何的六个度量在本工具的出处台账里记作「Martin 1994」，其中 `MIF` 已被台账定案为**本工具自定义、且没有可核到的出处**（台账记载已检索过 Crossref、Springer Link 与 arXiv）。本书不单列「Martin 1994」这一条著录：本轮核对时 Crossref 无匹配、DBLP 返回反爬拦截、OpenAlex 与 Semantic Scholar 返回速率限制，其卷期页码无法核实，按本书「查不到即写无法核实」的纪律不予引用。本书对同一组几何量的出处裁定是：稳定抽象原则取自 Martin 1979，主序列的参数化形式取自 Martin 2002，见第 2 章 2.3.1 节与第 3 章 3.8 节。
 
-## B.3 全部 29 条规则
+## B.3 全部 38 类规则
 
-外加架构层的一条 `CYCLIC_DEPENDENCIES`，合计 **30 类**。
+九份语言规则集里的规则 id 合计 **37 类**（各语言的条数见表 B.15），架构层另有 `CYCLIC_DEPENDENCIES`，合计 **38 类**。
 
-全部 29 条完整规则集与架构层追加的一条，及其作用域、判定式、严重度、权重与所涉设计属性如下（见表 B.13）。
+这 38 类规则的作用域、判定式、严重度、权重与所涉设计属性如下（见表 B.13）。
 
 **表 B.13 全部规则及其判定式**
 
@@ -384,15 +388,15 @@
 
 | 规则集 | 条数 | 差异原因 |
 |---|---|---|
-| Java（核心仓库自带） | 28 | Java 没有全局变量，故无 `GLOBAL_DATA_ACCESS` |
+| Java（核心仓库自带） | 36 | Java 没有全局变量，故无 `GLOBAL_DATA_ACCESS` |
 | python | 37 | 完整规则集 |
 | typescript | 37 | 完整规则集 |
 | javascript | 37 | 完整规则集 |
 | arkts | 37 | 完整规则集 |
-| kotlin | 36 | 完整规则集 |
+| kotlin | 36 | Kotlin 为每个属性写出访问器，持有三个属性的包也持有三个方法，`DATA_MODULE` 的判据在该语言上永不成立 |
 | C/C++ | 36 | C/C++ 用 `#include` 而非 import，故无 `UNNECESSARY_COUPLING` |
 | Go | 35 | Go 未使用的 import 是编译错误；Go 没有实现继承 |
-| Rust | 36 | Rust 没有类继承；无 `UNNECESSARY_COUPLING` |
+| Rust | 36 | Rust 没有类继承，故无 `REFUSED_BEQUEST` |
 
 ## B.6 跨语言判据差异全表
 
@@ -468,7 +472,7 @@
 正文在各章首次使用某个度量缩写时给出中文名；本表把全部度量的缩写、中文名与英文全称集中列出（见表 B.19），
 供读者在读完正文后回查某一缩写的确切所指。「档」列的取法与表 B.2 各族表相同。
 
-全部 105 个度量 id 的中文名、英文全称与档位如下（见表 B.19）。
+全部 113 个度量 id 的中文名、英文全称与档位如下（见表 B.19）。
 
 **表 B.19 度量缩写与英文全称对照**
 
@@ -562,6 +566,8 @@
 | `MIF` | 包不稳定因子 | Modified Instability Factor | 本工具自定义 |
 | `PACKAGE_LOC` | 包内代码行数 | Package Lines of Code | 本工具自定义 |
 | `PACKAGE_CYCLO` | 包内圈复杂度 | Package Cyclomatic Complexity | 本工具自定义 |
+| `PACKAGE_ATTRIBUTES` | 包内字段数 | Package Attribute Count | 本工具自定义 |
+| `PACKAGE_METHODS` | 包内方法数 | Package Method Count | 本工具自定义 |
 | `DUP_LINES_PACKAGE` |  |  | 本工具自定义 |
 | `CLUMP_PARAMS` | 泥团参数数 | Clump Parameters | 文献 |
 | `SYS_TYPES` | 系统类型数 | System Number of Types | 派生 |
