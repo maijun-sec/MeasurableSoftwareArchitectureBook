@@ -63,6 +63,7 @@ def strip_old(html):
     html = re.sub(r'<div class="brand" data-msa-shell>.*?</button>', '', html, flags=re.S)
     html = re.sub(r'<div class="page-toc" data-msa-shell>.*?</div>', '', html, flags=re.S)
     html = re.sub(r'<script data-msa-shell>.*?</script>', '', html, flags=re.S)
+    html = re.sub(r'<nav class="chapter-nav[^>]*data-msa-shell>.*?</nav>', '', html, flags=re.S)
     return html
 
 
@@ -85,6 +86,45 @@ def toc_html(html, path=None):
         out.append('<a class="lv%s" href="#%s">%s</a>' % (lvl, hid, text))
     out.append('</div>')
     return '\n'.join(out)
+
+
+
+def _esc(t):
+    return t.replace('&amp;', '&').replace('&lt;', '<').replace('&gt;', '>').strip()
+
+
+NAV_LINK = (
+    r'<a href="([^"]+)" class="navigation navigation-%s[^>]*'
+    r'aria-label="[^"]*?[Pp]age:\s*([^"]*)"'
+)
+
+
+def chapter_nav(html):
+    """在正文末尾生成「上一章 / 下一章」页脚导航。"""
+    prev = re.search(NAV_LINK % 'prev', html)
+    nextm = re.search(NAV_LINK % 'next', html)
+    if not prev and not nextm:
+        return html
+    m = re.search(r'<section class="normal[^"]*"', html)
+    if not m:
+        return html
+    end = html.find('</section>', m.end())
+    if end < 0:
+        return html
+    items = []
+    if prev:
+        items.append('<a class="cn-prev" href="%s">'
+                      '<span class="cn-dir">&larr; 上一章</span>'
+                      '<span class="cn-title">%s</span></a>'
+                      % (prev.group(1), _esc(prev.group(2))))
+    if nextm:
+        items.append('<a class="cn-next" href="%s">'
+                      '<span class="cn-dir">下一章 &rarr;</span>'
+                      '<span class="cn-title">%s</span></a>'
+                      % (nextm.group(1), _esc(nextm.group(2))))
+    cls = 'chapter-nav' if len(items) == 2 else 'chapter-nav solo'
+    nav = '<nav class="%s" %s>%s</nav>' % (cls, MARK, ''.join(items))
+    return html[:end] + chr(10) + nav + chr(10) + html[end:]
 
 
 def mark_landing(html, path):
@@ -113,6 +153,7 @@ def process(path):
         idx = html.find('class="book-header"')
         cut = html.find('>', idx) + 1
         html = html[:cut] + '\n' + HEADER + html[cut:]
+    html = chapter_nav(html)
     toc = toc_html(html, path)
     if toc:
         html = html.replace('</body>', toc + '\n</body>')
