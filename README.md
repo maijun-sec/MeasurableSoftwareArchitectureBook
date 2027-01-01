@@ -128,7 +128,7 @@ book/            Markdown 源稿（GitBook 风格，HonKit 工程）
   book.json      站点配置
   chapters/      七章正文与两个附录
   images/        17 张 SVG 配图（由 tools/ 下的脚本生成）
-  styles/        自定义主题样式表 website.css
+  styles/        自定义主题样式表 website.css（纸张底色、印泥红强调、图注体例、深色模式）
 site/            构建好的静态站点（纯 HTML，入库并由 Actions 部署到 Pages）
 tools/
   build_site.py  站点构建与自检脚本

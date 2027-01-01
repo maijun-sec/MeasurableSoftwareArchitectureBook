@@ -285,3 +285,141 @@
     break-inside: avoid;
   }
 }
+
+
+/* ==========================================================================
+   落地页封面
+   ========================================================================== */
+.markdown-section > h1:first-child {
+  font-size: 2.1em;
+  letter-spacing: .04em;
+  line-height: 1.32;
+  margin-top: .3em;
+}
+
+.markdown-section .kicker {
+  margin: -.35em 0 1.25em;
+  padding-left: .72em;
+  border-left: 3px solid var(--accent-2);
+  font-size: .92em;
+  letter-spacing: .04em;
+  color: var(--ink-faint);
+}
+
+/* ==========================================================================
+   深色主题（跟随系统设置）
+   ========================================================================== */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink:        #e4e2dc;
+    --ink-soft:   #b5b2ab;
+    --ink-faint:  #8a8780;
+    --paper:      #14171a;
+    --paper-2:    #1b1f23;
+    --paper-3:    #23282d;
+    --rule:       #2c3238;
+    --rule-soft:  #242a2f;
+    --accent:     #e08a76;
+    --accent-2:   #6fb3ad;
+    --accent-soft:#2b1e1a;
+    --code-bg:    #1b1f23;
+  }
+
+  html, body, .book, .book-body,
+  .book .book-body .page-wrapper,
+  .book .book-body .page-wrapper .page-inner,
+  .book .book-body .page-wrapper .page-inner section.normal {
+    background: var(--paper) !important;
+    color: var(--ink) !important;
+  }
+
+  .book-summary {
+    background: #171a1d !important;
+    border-right-color: var(--rule) !important;
+  }
+  .book-summary ul.summary li a { color: var(--ink-soft) !important; }
+  .book-summary ul.summary li.active > a { color: var(--accent) !important; }
+  .book-summary ul.summary li a:hover { color: var(--accent) !important; }
+  .book-summary input[type="search"] {
+    background: var(--paper-2) !important;
+    color: var(--ink) !important;
+    border-color: var(--rule) !important;
+  }
+  #book-search-input,
+  #book-search-input input,
+  .book-summary #book-search-input {
+    background: var(--paper-2) !important;
+    color: var(--ink) !important;
+    border-color: var(--rule) !important;
+  }
+
+  .book-header {
+    background: rgba(20, 23, 26, .93) !important;
+    border-bottom-color: var(--rule) !important;
+  }
+  .book-header h1 { color: #eceae4 !important; }
+  .book-header .btn { color: var(--ink-soft) !important; }
+
+  .markdown-section h1 { color: #eceae4 !important; border-bottom-color: var(--accent) !important; }
+  .markdown-section h2 { color: #e6e4de !important; border-left-color: var(--accent-2) !important; }
+  .markdown-section h3 { color: #e2e0da !important; }
+  .markdown-section h4 { color: var(--ink-soft) !important; }
+  .markdown-section strong { color: #f1efe9 !important; }
+  .markdown-section p, .markdown-section li { color: var(--ink) !important; }
+
+  .markdown-section code {
+    background: var(--paper-2) !important;
+    color: #e5a692 !important;
+  }
+  .markdown-section pre {
+    background: var(--code-bg) !important;
+    border-color: var(--rule) !important;
+    border-left-color: var(--accent-2) !important;
+    color: #d9d7d1 !important;
+  }
+  .markdown-section pre code { color: inherit !important; }
+
+  .markdown-section table { border-color: var(--rule) !important; }
+  .markdown-section table th {
+    background: var(--paper-2) !important;
+    color: #e9e7e1 !important;
+    border-bottom-color: var(--rule) !important;
+  }
+  .markdown-section table td {
+    background: transparent !important;
+    border-bottom-color: var(--rule-soft) !important;
+  }
+  .markdown-section table tbody tr,
+  .markdown-section table tbody tr:nth-child(odd) {
+    background: transparent !important;
+  }
+  .markdown-section table tbody tr:nth-child(even) { background: #191d21 !important; }
+
+  .markdown-section blockquote {
+    background: #16211f !important;
+    border-left-color: var(--accent-2) !important;
+    color: var(--ink-soft) !important;
+  }
+
+  .markdown-section figure.fig img {
+    border-color: var(--rule) !important;
+  }
+
+  .markdown-section a { color: var(--accent) !important; }
+  .markdown-section .kicker { color: var(--ink-faint) !important; }
+
+  .navigation .navigation-prev,
+  .navigation .navigation-next,
+  .navigation .navigation-prev:hover,
+  .navigation .navigation-next:hover {
+    color: var(--ink-soft) !important;
+    background: var(--paper) !important;
+  }
+  .navigation .navigation-prev:hover,
+  .navigation .navigation-next:hover { color: var(--accent) !important; }
+
+  .js-toolbar, .book-summary .book-header, .book-header .js-toolbar {
+    background: transparent !important;
+    color: var(--ink-soft) !important;
+  }
+}
