@@ -17,6 +17,9 @@
 
 ## 协议
 
+[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
+[![语言](https://img.shields.io/badge/language-%E4%B8%AD%E6%96%87-blue.svg)](book/)
+
 本书正文与配套图表采用 **[知识共享 署名－非商业性使用 4.0 国际](https://creativecommons.org/licenses/by-nc/4.0/)（CC BY-NC 4.0）** 许可发布，
 完整条款见 [LICENSE](LICENSE)。
 
@@ -27,6 +30,15 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 ```
 
 许可全文另见 [creativecommons.org/licenses/by-nc/4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt)。
+
+## 快速开始
+
+| 形式 | 位置 |
+|---|---|
+| **在线阅读（GitHub Pages）** | **https://maijun-sec.github.io/MeasurableSoftwareArchitectureBook/** |
+| 本地静态站点 | [site/index.html](site/index.html) |
+| Markdown 源稿 | [book/](book/) |
+| 全书分节目录 | [book/SUMMARY.md](book/SUMMARY.md) |
 
 ## 这本书要处理的问题
 
@@ -48,15 +60,15 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 
 ## 目录
 
-- [第 0 章 前言](chapters/ch00-preface.md)
-- [第 1 章 概念基础：Clean Code、可信性与架构](chapters/ch01-concepts.md)
-- [第 2 章 架构原则、风格与质量属性](chapters/ch02-architecture-principles.md)
-- [第 3 章 软件度量：历史、口径与效度](chapters/ch03-metrics.md)
-- [第 4 章 设计坏味道：目录、批判与诊断](chapters/ch04-code-smells.md)
-- [第 5 章 架构演化、技术债与治理闭环](chapters/ch05-architecture-governance.md)
-- [第 6 章 架构分析度量的实现：ArchAnalyzer](chapters/ch06-archanalyzer.md)
-- [附录 A 参考文献总表](chapters/appendix-references.md)
-- [附录 B 度量与规则速查表](chapters/appendix-lookup.md)
+- [第 0 章 前言](book/chapters/ch00-preface.md)
+- [第 1 章 概念基础：Clean Code、可信性与架构](book/chapters/ch01-concepts.md)
+- [第 2 章 架构原则、风格与质量属性](book/chapters/ch02-architecture-principles.md)
+- [第 3 章 软件度量：历史、口径与效度](book/chapters/ch03-metrics.md)
+- [第 4 章 设计坏味道：目录、批判与诊断](book/chapters/ch04-code-smells.md)
+- [第 5 章 架构演化、技术债与治理闭环](book/chapters/ch05-architecture-governance.md)
+- [第 6 章 架构分析度量的实现：ArchAnalyzer](book/chapters/ch06-archanalyzer.md)
+- [附录 A 参考文献总表](book/chapters/appendix-references.md)
+- [附录 B 度量与规则速查表](book/chapters/appendix-lookup.md)
 
 完整的分节目录见 [SUMMARY.md](SUMMARY.md)。
 
@@ -111,16 +123,40 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 - `.work/_作业书_第4章.md`——第 26 轮教材化改写发给作业者的体例契约（四段模板样例、引注纪律、禁用清单）；
 - `.work/_merge_out.py`、`.work/_qa_refs.py`——作业产出并稿与逐段引注保全比对。
 
+## 仓库结构
+
+```
+book/            Markdown 源稿（GitBook 风格，HonKit 工程）
+  SUMMARY.md     全书分节目录
+  README.md      站点首页
+  book.json      站点配置
+  chapters/      七章正文与两个附录
+site/            构建好的静态站点（纯 HTML，入库并由 Actions 部署到 Pages）
+tools/
+  build_site.py  站点构建与自检脚本
+.github/workflows/pages.yml   构建并发布静态站点到 GitHub Pages
+LICENSE          许可协议（CC BY-NC 4.0）
+```
+
 ## 构建
 
-本书采用标准的 GitBook 目录结构（`book.json` + `SUMMARY.md` + `chapters/`），
+书稿放在 `book/` 目录，采用标准的 GitBook 目录结构（`book.json` + `SUMMARY.md` + `chapters/`），
 由 **HonKit**（GitBook 的活跃分支，兼容同一份 `SUMMARY.md`）构建：
 
 ```bash
 npm install          # 安装 honkit
-npm run book         # 本地预览 (http://localhost:4000)
-npm run build        # 构建静态站点到 _book/
+npm run serve        # 本地预览 (http://localhost:4000)
+npm run build        # 构建静态站点到 site/
 npm run pdf          # 导出 PDF
+```
+
+构建产物在 `site/` 目录，是纯静态 HTML，已随仓库入库，并由 `.github/workflows/pages.yml`
+在每次推送后重新构建并发布到 GitHub Pages。
+
+也可以用 Python 一键构建并自检：
+
+```bash
+python tools/build_site.py     # 构建到 site/ 并检查死链、题注与目录锚点
 ```
 
 > **关于 GitBook CLI**：官方 `gitbook-cli` 已停止维护，其 3.2.3 版需从 npm 官方源安装

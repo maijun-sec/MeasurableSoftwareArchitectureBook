@@ -1,0 +1,56 @@
+# -*- coding: utf-8 -*-
+"""构建静态站点到 site/，并做最小校验：页数、死链、题注与目录锚点。"""
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+B = Path(r'D:/workspace/archecture_analysis')
+SITE = B / 'site'
+
+
+def build():
+    cmd = ['npx.cmd', 'honkit', 'build', str(B / 'book'), str(B / 'site')]
+    r = subprocess.run(cmd, cwd=str(B), capture_output=True, text=True, encoding='utf-8', errors='replace')
+    out = (r.stdout or '') + (r.stderr or '')
+    for line in out.splitlines():
+        if 'generation finished' in line or 'rror' in line:
+            print('  ' + line.strip())
+    return r.returncode
+
+
+def audit():
+    pages = sorted(SITE.rglob('*.html'))
+    dead = 0
+    caps = 0
+    for p in pages:
+        s = p.read_text(encoding='utf-8')
+        ids = set(re.findall('id="([^"]+)"', s))
+        for href in re.findall('href="#([^"]*)"', s):
+            if href and href not in ids:
+                dead += 1
+                print('DEAD', p.name, href)
+        caps += len(re.findall('<strong>表 ', s))
+    print('pages=%d dead_links=%d rendered_captions=%d' % (len(pages), dead, caps))
+    sm = (B / 'book' / 'SUMMARY.md').read_text(encoding='utf-8')
+    entries = re.findall(r'\]\(([a-z0-9\-/]+\.md)#([^\)]+)\)', sm)
+    miss = []
+    for fn, anchor in entries:
+        html = SITE / fn.replace('.md', '.html')
+        if not html.exists():
+            miss.append(fn + ' (页面缺失)')
+            continue
+        if ('id="' + anchor + '"') not in html.read_text(encoding='utf-8'):
+            miss.append(fn + '#' + anchor)
+    print('summary_entries=%d hit=%d miss=%d' % (len(entries), len(entries) - len(miss), len(miss)))
+    for m in miss[:10]:
+        print('  MISS', m)
+    return 1 if (dead or miss) else 0
+
+
+if __name__ == '__main__':
+    rc = build()
+    if rc != 0:
+        print('BUILD FAILED rc=%d' % rc)
+        sys.exit(rc)
+    sys.exit(audit())

@@ -1,8 +1,10 @@
-# 构建产物
-_book/
-
 # 依赖
 node_modules/
+book/node_modules/
+
+# 本地构建中间产物
+_book/
+book/_book/
 
 # 内部工作区（审计台账、生成器与中间产物，不随仓库分发）
 .work/

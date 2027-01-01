@@ -1,0 +1,5585 @@
+
+<!DOCTYPE HTML>
+<html lang="zh-hans" >
+    <head>
+        <meta charset="UTF-8">
+        <title>Introduction · 可度量的软件架构</title>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="description" content="">
+        <meta name="generator" content="HonKit 8.1.0">
+        <meta name="author" content="ArchAnalyzer 项目组">
+        
+        
+    
+    <link rel="stylesheet" href="gitbook/style.css">
+
+    
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
+                
+            
+                
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-search/search.css">
+                
+            
+        
+
+    
+
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+
+        
+    
+    
+    <meta name="HandheldFriendly" content="true"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <link rel="apple-touch-icon-precomposed" sizes="152x152" href="gitbook/images/apple-touch-icon-precomposed-152.png">
+    <link rel="shortcut icon" href="gitbook/images/favicon.ico" type="image/x-icon">
+
+    
+    <link rel="next" href="chapters/ch00-preface.html" />
+    
+    
+
+    </head>
+    <body>
+        
+<div class="book honkit-cloak font-size-3 font-family-1">
+    <div class="book-summary">
+        
+            
+<div id="book-search-input" role="search">
+    <input type="text" placeholder="输入并搜索" />
+</div>
+
+            
+                <nav role="navigation">
+                
+
+
+<ul class="summary">
+    
+    
+
+    
+
+    
+        
+        
+    
+        <li class="chapter active" data-level="1.1" data-path="./">
+            
+                <a href="./">
+            
+                    
+                    Introduction
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html">
+            
+                    
+                    第 0 章 前言
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.1" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#01-%E6%9E%B6%E6%9E%84%E8%AF%84%E5%AE%A1%E7%9A%84%E7%BB%93%E8%AE%BA%E9%9A%BE%E4%BB%A5%E5%A4%8D%E6%A0%B8">
+            
+                    
+                    0.1 架构评审的结论难以复核
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.1.1" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#011-%E5%8F%AF%E5%BA%A6%E9%87%8F%E7%9A%84%E9%80%82%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E8%BE%B9%E7%95%8C">
+            
+                    
+                    0.1.1 「可度量」的适用范围与边界
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.1.2" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#012-%E5%8F%AF%E5%BA%A6%E9%87%8F%E7%9A%84%E6%93%8D%E4%BD%9C%E6%80%A7%E5%AE%9A%E4%B9%89">
+            
+                    
+                    0.1.2 「可度量」的操作性定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#02-%E5%85%A8%E4%B9%A6%E7%9A%84%E8%AE%BA%E8%AF%81%E8%B7%AF%E7%BA%BF">
+            
+                    
+                    0.2 全书的论证路线
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.2.1" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#021-%E8%B4%AF%E7%A9%BF%E5%85%A8%E4%B9%A6%E7%9A%84%E4%B8%89%E6%9D%A1%E7%BA%AA%E5%BE%8B">
+            
+                    
+                    0.2.1 贯穿全书的三条纪律
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.2" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#022-%E8%AF%81%E6%8D%AE%E9%93%BE%E4%B8%80%E6%9D%A1%E5%91%8A%E8%AD%A6%E5%A6%82%E4%BD%95%E9%80%90%E7%8E%AF%E5%8F%AF%E6%9F%A5">
+            
+                    
+                    0.2.2 证据链：一条告警如何逐环可查
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.2.3" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#023-%E5%B7%A5%E5%85%B7%E7%9A%84%E4%BA%A7%E5%87%BA%E6%98%AF%E6%8F%90%E9%97%AE%E4%B8%8D%E6%98%AF%E5%88%A4%E5%86%B3">
+            
+                    
+                    0.2.3 工具的产出是提问，不是判决
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.3" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#03-%E4%B8%89%E7%B1%BB%E8%AF%BB%E8%80%85%E4%B8%8E%E4%BB%96%E4%BB%AC%E7%9A%84%E5%85%B3%E5%88%87">
+            
+                    
+                    0.3 三类读者与他们的关切
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.3.1" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#031-%E5%89%8D%E7%BD%AE%E7%9F%A5%E8%AF%86">
+            
+                    
+                    0.3.1 前置知识
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.3.2" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#032-%E4%B8%89%E6%9D%A1%E9%98%85%E8%AF%BB%E8%B7%AF%E5%BE%84">
+            
+                    
+                    0.3.2 三条阅读路径
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.4" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#04-%E9%85%8D%E5%A5%97%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%9C%B0%E4%BD%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F">
+            
+                    
+                    0.4 配套实现的地位与使用方式
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.4.1" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#041-%E9%85%8D%E5%A5%97%E5%AE%9E%E7%8E%B0%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    0.4.1 配套实现是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.4.2" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#042-%E5%AE%9E%E7%8E%B0%E5%9B%9E%E7%AD%94%E7%9A%84%E4%B8%89%E7%B1%BB%E9%97%AE%E9%A2%98">
+            
+                    
+                    0.4.2 实现回答的三类问题
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.4.3" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#043-%E4%B8%89%E6%9D%A1%E4%BD%BF%E7%94%A8%E7%BA%AA%E5%BE%8B">
+            
+                    
+                    0.4.3 三条使用纪律
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.4.4" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#044-%E8%BF%99%E7%B1%BB%E5%B7%A5%E5%85%B7%E8%83%BD%E5%9B%9E%E7%AD%94%E4%BB%80%E4%B9%88%E4%B8%8D%E8%83%BD%E5%9B%9E%E7%AD%94%E4%BB%80%E4%B9%88">
+            
+                    
+                    0.4.4 这类工具能回答什么、不能回答什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.5" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#05-%E5%A6%82%E4%BD%95%E8%AF%BB%E8%BF%99%E6%9C%AC%E4%B9%A6">
+            
+                    
+                    0.5 如何读这本书
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.2.5.1" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#051-%E5%85%AD%E7%AB%A0%E5%90%84%E8%87%AA%E4%BA%A4%E4%BB%98%E4%BB%80%E4%B9%88">
+            
+                    
+                    0.5.1 六章各自交付什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.5.2" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#052-%E4%BB%A3%E7%A0%81%E8%A1%A8%E6%A0%BC%E4%B8%8E%E5%BC%95%E6%B3%A8%E7%9A%84%E4%BD%93%E4%BE%8B%E7%BA%A6%E5%AE%9A">
+            
+                    
+                    0.5.2 代码、表格与引注的体例约定
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.5.3" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#053-%E6%9C%AC%E4%B9%A6%E7%9A%84%E8%87%AA%E6%88%91%E7%BA%A6%E6%9D%9F">
+            
+                    
+                    0.5.3 本书的自我约束
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.5.4" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#054-%E5%A6%82%E4%BD%95%E5%A4%8D%E6%A0%B8%E6%9C%AC%E4%B9%A6%E7%9A%84%E4%B8%80%E6%9D%A1%E7%BB%93%E8%AE%BA">
+            
+                    
+                    0.5.4 如何复核本书的一条结论
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.2.6" data-path="chapters/ch00-preface.html">
+            
+                <a href="chapters/ch00-preface.html#06-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE">
+            
+                    
+                    0.6 参考文献
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html">
+            
+                    
+                    第 1 章 概念基础：Clean Code、可信性与架构
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.1" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#11-clean-code%E4%BB%8E%E9%A3%8E%E6%A0%BC%E5%88%B0%E4%B8%8D%E5%8F%98%E5%BC%8F">
+            
+                    
+                    1.1 Clean Code：从风格到不变式
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.1.1" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#111-clean-code%E8%BF%99%E4%B8%80%E8%AF%8D%E6%8C%87%E4%BB%80%E4%B9%88">
+            
+                    
+                    1.1.1 「Clean Code」这一词指什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.1.2" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#112-%E8%B0%81%E8%BF%99%E6%A0%B7%E7%94%A8%E5%9B%9B%E6%9D%A1%E8%A7%84%E5%88%99%E4%B8%8E%E5%AE%83%E4%BB%AC%E5%9C%A8%E6%80%9D%E6%83%B3%E5%8F%B2%E4%B8%8A%E7%9A%84%E4%BD%8D%E7%BD%AE">
+            
+                    
+                    1.1.2 谁这样用：四条规则与它们在思想史上的位置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.1.3" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#113-%E4%BB%8E%E9%A3%8E%E6%A0%BC%E5%88%B0%E4%B8%8D%E5%8F%98%E5%BC%8F%E6%8A%8A%E5%87%BD%E6%95%B0%E8%AF%BB%E4%BD%9C%E6%89%BF%E8%AF%BA">
+            
+                    
+                    1.1.3 从风格到不变式：把函数读作承诺
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.1.4" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#114-%E4%BA%94%E6%9D%A1%E5%8E%9F%E5%88%99%E5%90%84%E8%87%AA%E8%AF%B4%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    1.1.4 五条原则各自说的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.1.5" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#115-%E5%87%A0%E6%9D%A1%E9%9C%80%E8%A6%81%E8%AF%B4%E6%98%8E%E7%9A%84%E9%99%90%E5%BA%A6">
+            
+                    
+                    1.1.5 几条需要说明的限度
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.1.6" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#116-%E5%B0%8F%E7%BB%93%E6%9C%AC%E4%B9%A6%E9%87%87%E7%94%A8%E5%93%AA%E4%B8%80%E7%A7%8D%E7%94%A8%E6%B3%95">
+            
+                    
+                    1.1.6 小结：本书采用哪一种用法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#12-%E5%8F%AF%E4%BF%A1%E6%80%A7%E6%8A%8A%E5%BD%A2%E5%AE%B9%E8%AF%8D%E6%8B%86%E6%88%90%E5%B1%9E%E6%80%A7">
+            
+                    
+                    1.2 可信性：把形容词拆成属性
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.2.1" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#121-%E5%8F%AF%E4%BF%A1%E8%BF%99%E4%B8%80%E8%AF%8D%E6%8C%87%E4%BB%80%E4%B9%88%E4%BA%94%E6%9D%A1%E8%B0%B1%E7%B3%BB">
+            
+                    
+                    1.2.1 「可信」这一词指什么：五条谱系
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.2" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#122-%E5%AD%A6%E6%9C%AF%E4%B8%8A%E6%9C%80%E6%8E%A5%E8%BF%91%E7%9A%84%E6%A6%82%E5%BF%B5dependability-%E4%B8%8E%E5%AE%83%E7%9A%84%E5%9B%9B%E4%B8%AA%E5%B1%9E%E6%80%A7">
+            
+                    
+                    1.2.2 学术上最接近的概念：dependability 与它的四个属性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.3" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#123-%E5%90%84%E5%AE%B6%E5%AF%B9%E5%8F%AF%E4%BF%A1%E7%9A%84%E6%8B%86%E5%88%86%E6%96%B9%E5%BC%8F%E4%B8%8E%E5%B7%AE%E5%88%AB">
+            
+                    
+                    1.2.3 各家对「可信」的拆分方式与差别
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.4" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#124-%E5%93%AA%E4%BA%9B%E5%B1%9E%E6%80%A7%E5%8F%AF%E4%BB%A5%E5%BA%A6%E9%87%8F%E5%93%AA%E4%BA%9B%E9%9A%BE%E4%BB%A5%E5%BA%A6%E9%87%8F">
+            
+                    
+                    1.2.4 哪些属性可以度量，哪些难以度量
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.5" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#125-%E6%9E%B6%E6%9E%84%E5%AF%B9%E5%8F%AF%E4%BF%A1%E6%80%A7%E7%9A%84%E8%B4%A1%E7%8C%AE%E4%B8%8E%E5%AE%83%E7%9A%84%E5%B1%80%E9%99%90">
+            
+                    
+                    1.2.5 架构对可信性的贡献与它的局限
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.2.6" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#126-%E5%B0%8F%E7%BB%93%E6%9C%AC%E4%B9%A6%E9%87%87%E7%94%A8%E5%93%AA%E4%B8%80%E7%A7%8D%E7%94%A8%E6%B3%95">
+            
+                    
+                    1.2.6 小结：本书采用哪一种用法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#13-%E6%9E%B6%E6%9E%84%E8%BF%99%E4%B8%80%E8%AF%8D%E6%8C%87%E4%BB%80%E4%B9%88">
+            
+                    
+                    1.3 架构：这一词指什么
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.3.1" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#131-%E6%9E%B6%E6%9E%84%E7%9A%84%E5%87%A0%E7%A7%8D%E5%AE%9A%E4%B9%89">
+            
+                    
+                    1.3.1 架构的几种定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3.2" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#132-%E6%9E%B6%E6%9E%84%E7%9A%84%E4%B8%89%E4%B8%AA%E5%8F%AF%E8%A7%82%E5%AF%9F%E5%B1%9E%E6%80%A7">
+            
+                    
+                    1.3.2 架构的三个可观察属性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3.3" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#133-%E6%9E%B6%E6%9E%84%E4%BD%9C%E4%B8%BA%E4%B8%80%E7%BB%84%E5%8F%AF%E8%A2%AB%E6%A3%80%E9%AA%8C%E7%9A%84%E7%BB%93%E6%9E%84%E6%80%A7%E7%BA%A6%E6%9D%9F">
+            
+                    
+                    1.3.3 架构作为一组可被检验的结构性约束
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3.4" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#134-%E6%9E%B6%E6%9E%84%E4%B8%8E%E7%BB%84%E7%BB%87">
+            
+                    
+                    1.3.4 架构与组织
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3.5" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#135-%E6%9E%B6%E6%9E%84%E5%80%BA%E4%B8%8E%E7%BB%93%E6%9E%84%E5%80%BA">
+            
+                    
+                    1.3.5 架构债与结构债
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.3.6" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#136-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    1.3.6 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#14-%E8%AE%BE%E8%AE%A1%E4%B8%8E%E6%9E%B6%E6%9E%84%E7%9A%84%E8%BE%B9%E7%95%8C">
+            
+                    
+                    1.4 设计与架构的边界
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.3.4.1" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#141-%E4%B8%A4%E7%A7%8D%E5%B8%B8%E8%A7%81%E7%9A%84%E5%88%92%E5%88%86%E5%8F%8A%E5%85%B6%E5%B1%80%E9%99%90">
+            
+                    
+                    1.4.1 两种常见的划分及其局限
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4.2" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#142-%E5%88%A4%E5%AE%9A%E6%9E%B6%E6%9E%84%E5%86%B3%E7%AD%96%E7%9A%84%E4%B8%89%E4%B8%AA%E6%9D%A1%E4%BB%B6">
+            
+                    
+                    1.4.2 判定架构决策的三个条件
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4.3" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#143-%E8%BE%B9%E7%95%8C%E6%98%AF%E8%BF%9E%E7%BB%AD%E7%9A%84">
+            
+                    
+                    1.4.3 边界是连续的
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4.4" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#144-%E5%90%8C%E4%B8%80%E4%B8%AA%E8%AF%8D%E6%B1%87%E5%9C%A8%E4%B8%A4%E5%B1%82%E5%A4%8D%E7%94%A8">
+            
+                    
+                    1.4.4 同一个词汇在两层复用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4.5" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#145-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    1.4.5 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.4.6" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#146-%E5%B9%B2%E5%87%80%E5%8F%AF%E4%BF%A1%E4%B8%8E%E6%9E%B6%E6%9E%84%E4%B8%89%E8%80%85%E7%9A%84%E5%85%B3%E7%B3%BB">
+            
+                    
+                    1.4.6 干净、可信与架构：三者的关系
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.5" data-path="chapters/ch01-concepts.html">
+            
+                <a href="chapters/ch01-concepts.html#15-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE">
+            
+                    
+                    1.5 参考文献
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html">
+            
+                    
+                    第 2 章 架构原则、风格与质量属性
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#21-%E6%9E%B6%E6%9E%84%E5%8E%9F%E5%88%99%E7%9A%84%E4%B8%A4%E7%A7%8D%E6%9D%A5%E6%BA%90">
+            
+                    
+                    2.1 架构原则的两种来源
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.1.1" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#211-%E4%B8%A4%E6%94%AF%E6%9D%A5%E6%BA%90%E5%85%B1%E5%90%8C%E7%9A%84%E5%89%8D%E6%8F%90%E8%A7%84%E8%8C%83%E6%80%A7%E4%B8%BB%E5%BC%A0%E4%B8%8E%E6%8F%8F%E8%BF%B0%E6%80%A7%E4%B8%BB%E5%BC%A0">
+            
+                    
+                    2.1.1 两支来源共同的前提：规范性主张与描述性主张
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.1.2" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#212-%E4%B8%A4%E6%94%AF%E6%9D%A5%E6%BA%90%E7%BB%8F%E9%AA%8C%E6%80%A7%E5%8E%9F%E5%88%99%E4%B8%8E%E5%8F%AF%E5%88%A4%E5%AE%9A%E7%9A%84%E5%BD%A2%E5%BC%8F%E5%8C%96%E5%8E%9F%E5%88%99">
+            
+                    
+                    2.1.2 两支来源：经验性原则与可判定的形式化原则
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.1.3" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#213-%E4%B8%80%E6%9D%A1%E5%8E%9F%E5%88%99%E7%9A%84%E5%8F%AF%E8%AF%81%E4%BC%AA%E6%80%A7">
+            
+                    
+                    2.1.3 一条原则的可证伪性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.1.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#214-%E5%8F%AF%E6%A3%80%E6%9F%A5%E6%80%A7%E9%B8%BF%E6%B2%9F%E7%9A%84%E4%B8%89%E4%B8%AA%E7%BB%84%E6%88%90%E9%83%A8%E5%88%86">
+            
+                    
+                    2.1.4 可检查性鸿沟的三个组成部分
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.1.5" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#215-%E9%9A%BE%E4%BB%A5%E5%BD%A2%E5%BC%8F%E5%8C%96%E7%9A%84%E4%B8%89%E7%B1%BB%E5%8E%9F%E5%88%99%E5%8F%8A%E5%85%B6%E7%90%86%E7%94%B1">
+            
+                    
+                    2.1.5 难以形式化的三类原则及其理由
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.1.6" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#216-%E5%8E%9F%E5%88%99%E5%8F%AF%E8%A7%82%E6%B5%8B%E9%87%8F%E4%B8%8E%E5%88%A4%E6%8D%AE%E5%BD%A2%E6%80%81">
+            
+                    
+                    2.1.6 原则、可观测量与判据形态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.1.7" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#217-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    2.1.7 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#22-%E6%A8%A1%E5%9D%97%E5%8C%96%E5%8E%9F%E5%88%99%E4%BF%A1%E6%81%AF%E9%9A%90%E8%97%8F%E4%B8%8E-parnas-%E7%9A%84%E5%88%A4%E6%8D%AE">
+            
+                    
+                    2.2 模块化原则：信息隐藏与 Parnas 的判据
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.2.1" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#221-parnas-1972%E4%BD%9C%E4%B8%BA%E5%88%A4%E6%8D%AE%E7%9A%84%E4%BF%A1%E6%81%AF%E9%9A%90%E8%97%8F">
+            
+                    
+                    2.2.1 Parnas 1972：作为判据的信息隐藏
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2.2" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#222-parnas-1976%E5%AF%B9-1972-%E5%88%A4%E6%8D%AE%E7%9A%84%E4%BF%AE%E6%AD%A3%E4%B8%8E%E6%BE%84%E6%B8%85">
+            
+                    
+                    2.2.2 Parnas 1976：对 1972 判据的修正与澄清
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2.3" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#223-%E4%B8%8E-brooks-1987-%E5%B9%B4%E7%9A%84%E5%AF%B9%E6%8E%A5%E5%81%B6%E7%84%B6%E5%A4%8D%E6%9D%82%E6%80%A7%E4%B8%8E%E6%9C%AC%E8%B4%A8%E5%A4%8D%E6%9D%82%E6%80%A7">
+            
+                    
+                    2.2.3 与 Brooks 1987 年的对接：偶然复杂性与本质复杂性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#224-%E5%8C%85%E8%AE%BE%E8%AE%A1%E4%B8%89%E5%8E%9F%E5%88%99">
+            
+                    
+                    2.2.4 包设计三原则
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2.5" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#225-%E4%BF%A1%E6%81%AF%E9%9A%90%E8%97%8F%E5%9C%A8%E7%8E%B0%E4%BB%A3%E8%AF%AD%E8%A8%80%E4%B8%AD%E7%9A%84%E5%BD%A2%E6%80%81%E4%B8%8E%E4%BB%A3%E4%BB%B7">
+            
+                    
+                    2.2.5 信息隐藏在现代语言中的形态与代价
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.2.6" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#226-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    2.2.6 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#23-%E4%BE%9D%E8%B5%96%E5%8E%9F%E5%88%99sdpsap-%E4%B8%8E%E4%BE%9D%E8%B5%96%E5%80%92%E7%BD%AE">
+            
+                    
+                    2.3 依赖原则：SDP、SAP 与依赖倒置
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.3.1" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#231-martin-%E7%9A%84%E5%8C%85%E4%BE%9D%E8%B5%96%E5%87%A0%E4%BD%95%E4%B8%8E%E4%B8%BB%E5%BA%8F%E5%88%97">
+            
+                    
+                    2.3.1 Martin 的包依赖几何与主序列
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3.2" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#232-%E5%AE%B9%E5%B7%AE%E4%B8%BA%E4%BD%95%E5%BF%85%E8%A6%81">
+            
+                    
+                    2.3.2 容差为何必要
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3.3" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#233-sdp-%E4%B8%8E%E4%BE%9D%E8%B5%96%E5%80%92%E7%BD%AE%E7%9A%84%E5%85%B3%E7%B3%BB">
+            
+                    
+                    2.3.3 SDP 与依赖倒置的关系
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#234-%E6%8E%A5%E5%8F%A3%E4%B8%8E%E5%AE%9E%E7%8E%B0%E5%88%86%E7%A6%BB%E7%9A%84%E8%AF%AD%E4%B9%89%E5%90%8E%E6%9E%9C">
+            
+                    
+                    2.3.4 接口与实现分离的语义后果
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3.5" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#235-%E5%85%B3%E4%BA%8E-martin-%E5%8E%9F%E5%88%99%E4%BD%93%E7%B3%BB%E7%9A%84%E5%87%A0%E7%A7%8D%E8%AF%84%E4%BB%B7">
+            
+                    
+                    2.3.5 关于 Martin 原则体系的几种评价
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.3.6" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#236-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    2.3.6 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#24-%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99%E4%B8%8E%E5%90%AF%E5%8F%91%E5%BC%8F">
+            
+                    
+                    2.4 面向对象设计原则与启发式
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.4.1" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#241-solid-%E4%BA%94%E6%9D%A1%E7%B2%BE%E7%A1%AE%E9%99%88%E8%BF%B0%E8%AF%AF%E8%AF%BB%E4%B8%8E%E4%BB%A3%E4%BB%B7">
+            
+                    
+                    2.4.1 SOLID 五条：精确陈述、误读与代价
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4.2" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#242-%E9%87%8C%E6%B0%8F%E6%9B%BF%E6%8D%A2%E5%8E%9F%E5%88%99%E7%9A%84%E6%8A%80%E6%9C%AF%E8%A1%A8%E8%BF%B0">
+            
+                    
+                    2.4.2 里氏替换原则的技术表述
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4.3" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#243-grasp%E6%8A%8A%E8%81%8C%E8%B4%A3%E5%88%86%E9%85%8D%E9%97%AE%E9%A2%98%E9%97%AE%E5%87%BA%E6%9D%A5">
+            
+                    
+                    2.4.3 GRASP：把职责分配问题问出来
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#244-riel-%E5%90%AF%E5%8F%91%E5%BC%8F%E6%8A%8A%E5%8E%9F%E5%88%99%E5%8F%98%E6%88%90%E6%8F%90%E9%97%AE%E6%B8%85%E5%8D%95">
+            
+                    
+                    2.4.4 Riel 启发式：把原则变成提问清单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4.5" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#245-fowler-%E7%9A%84%E5%9D%8F%E5%91%B3%E9%81%93%E7%9B%AE%E5%BD%95%E5%8E%9F%E5%88%99%E7%9A%84%E5%8F%8D%E5%90%91%E7%B4%A2%E5%BC%95">
+            
+                    
+                    2.4.5 Fowler 的坏味道目录：原则的反向索引
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4.6" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#246-%E5%8E%9F%E5%88%99%E5%86%B2%E7%AA%81%E4%B8%8E%E5%87%A0%E7%A7%8D%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95">
+            
+                    
+                    2.4.6 原则冲突与几种处理办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.4.7" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#247-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    2.4.7 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#25-%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC%E4%B8%8E%E6%A8%A1%E5%BC%8F">
+            
+                    
+                    2.5 架构风格与模式
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.5.1" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#251-%E9%A3%8E%E6%A0%BC%E6%A8%A1%E5%BC%8F%E4%B8%8E%E9%87%8D%E6%9E%84%E6%89%8B%E6%B3%95%E5%88%86%E5%88%AB%E6%8C%87%E4%BB%80%E4%B9%88">
+            
+                    
+                    2.5.1 风格、模式与重构手法分别指什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5.2" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#252-%E9%A3%8E%E6%A0%BC%E7%9A%84%E4%BE%9D%E8%B5%96%E6%8B%93%E6%89%91%E7%89%B9%E5%BE%81">
+            
+                    
+                    2.5.2 风格的依赖拓扑特征
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5.3" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#253-%E9%A3%8E%E6%A0%BC%E5%88%86%E7%B1%BB%E5%AD%A6%E7%9A%84%E5%87%A0%E7%A7%8D%E4%B8%8D%E5%90%8C%E8%AF%84%E4%BB%B7">
+            
+                    
+                    2.5.3 风格分类学的几种不同评价
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#254-%E6%A8%A1%E5%9D%97%E5%8C%96%E5%8D%95%E4%BD%93%E4%B8%8E%E6%9C%8D%E5%8A%A1%E5%8C%96%E7%94%A8%E5%8F%98%E5%8C%96%E8%BD%B4%E4%B8%8E%E8%80%A6%E5%90%88%E9%9A%94%E7%A6%BB%E6%9D%A5%E8%AE%A8%E8%AE%BA">
+            
+                    
+                    2.5.4 模块化单体与服务化：用变化轴与耦合隔离来讨论
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5.5" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#255-%E9%A3%8E%E6%A0%BC%E4%B8%8E%E6%A8%A1%E5%BC%8F%E5%9C%A8%E7%8E%B0%E4%BB%A3%E5%AE%9E%E8%B7%B5%E4%B8%AD%E7%9A%84%E4%BD%8D%E7%BD%AE">
+            
+                    
+                    2.5.5 风格与模式在现代实践中的位置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.5.6" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#256-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    2.5.6 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#26-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E7%AD%96%E7%95%A5">
+            
+                    
+                    2.6 质量属性与架构策略
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.6.1" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#261-%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E5%9C%BA%E6%99%AF%E4%B8%8E%E7%AD%96%E7%95%A5%E5%88%86%E5%88%AB%E6%8C%87%E4%BB%80%E4%B9%88">
+            
+                    
+                    2.6.1 质量属性、场景与策略分别指什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6.2" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#262-%E8%B4%A8%E9%87%8F%E6%A8%A1%E5%9E%8B%E7%9A%84%E5%87%A0%E7%A7%8D%E6%9D%A5%E6%BA%90">
+            
+                    
+                    2.6.2 质量模型的几种来源
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6.3" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#263-%E5%B1%9E%E6%80%A7%E7%9A%84%E5%8F%AF%E5%BA%A6%E9%87%8F%E6%80%A7%E5%93%AA%E4%BA%9B%E8%83%BD%E4%BB%8E%E7%BB%93%E6%9E%84%E9%80%BC%E8%BF%91%E5%93%AA%E4%BA%9B%E4%B8%8D%E8%83%BD">
+            
+                    
+                    2.6.3 属性的可度量性：哪些能从结构逼近，哪些不能
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#264-%E5%B1%9E%E6%80%A7%E4%B9%8B%E9%97%B4%E7%9A%84%E6%9D%83%E8%A1%A1">
+            
+                    
+                    2.6.4 属性之间的权衡
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6.5" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#265-%E6%8A%8A%E5%A4%9A%E4%B8%AA%E5%B1%9E%E6%80%A7%E6%8A%98%E7%AE%97%E4%B8%BA%E4%B8%80%E4%B8%AA%E7%BB%BC%E5%90%88%E5%88%86%E6%95%B0%E4%BB%A3%E4%BB%B7%E4%B8%8E%E5%87%A0%E7%A7%8D%E8%AF%BB%E6%B3%95">
+            
+                    
+                    2.6.5 把多个属性折算为一个综合分数：代价与几种读法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.6.6" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#266-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    2.6.6 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#27-%E6%9E%B6%E6%9E%84%E5%86%B3%E7%AD%96%E7%9A%84%E8%AE%B0%E5%BD%95%E4%B8%8E%E9%AA%8C%E8%AF%81">
+            
+                    
+                    2.7 架构决策的记录与验证
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.4.7.1" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#271-%E6%9E%B6%E6%9E%84%E7%9F%A5%E8%AF%86%E7%9A%84%E4%B8%89%E7%B1%BB%E5%8F%8A%E5%85%B6%E5%AD%98%E6%94%BE%E6%96%B9%E5%BC%8F">
+            
+                    
+                    2.7.1 架构知识的三类及其存放方式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7.2" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#272-%E6%9E%B6%E6%9E%84%E5%86%B3%E7%AD%96%E8%AE%B0%E5%BD%95%E8%AE%B0%E5%BD%95%E4%BB%80%E4%B9%88">
+            
+                    
+                    2.7.2 架构决策记录：记录什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7.3" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#273-%E6%9E%B6%E6%9E%84%E6%8F%8F%E8%BF%B0%E8%AF%AD%E8%A8%80">
+            
+                    
+                    2.7.3 架构描述语言
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7.4" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#274-%E9%AA%8C%E8%AF%81%E7%9A%84%E5%87%A0%E7%A7%8D%E5%81%9A%E6%B3%95%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%A3%80%E6%9F%A5">
+            
+                    
+                    2.7.4 验证的几种做法与自动检查
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7.5" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#275-%E4%BB%8E%E5%86%B3%E7%AD%96%E5%88%B0%E5%8E%9F%E5%88%99%E5%88%B0%E5%8F%AF%E8%A7%82%E6%B5%8B%E5%90%8E%E6%9E%9C">
+            
+                    
+                    2.7.5 从决策到原则到可观测后果
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.7.6" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#276-%E5%B0%8F%E7%BB%93">
+            
+                    
+                    2.7.6 小结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.4.8" data-path="chapters/ch02-architecture-principles.html">
+            
+                <a href="chapters/ch02-architecture-principles.html#28-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE">
+            
+                    
+                    2.8 参考文献
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html">
+            
+                    
+                    第 3 章 软件度量：理论、口径与效度
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#31-%E5%BA%A6%E9%87%8F%E7%9A%84%E5%8E%86%E5%8F%B2%E4%BA%94%E6%9D%A1%E6%BA%90%E6%B5%81">
+            
+                    
+                    3.1 度量的历史：五条源流
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.1.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#311-%E7%AC%AC%E4%B8%80%E6%9D%A1%E6%BA%90%E6%B5%81%E6%8E%A7%E5%88%B6%E6%B5%81%E7%9A%84%E5%8F%AF%E8%AE%A1%E7%AE%97%E5%8C%96">
+            
+                    
+                    3.1.1 第一条源流：控制流的可计算化
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.1.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#312-%E7%AC%AC%E4%BA%8C%E6%9D%A1%E6%BA%90%E6%B5%81%E4%B8%BA%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E8%AE%BE%E8%AE%A1%E5%BB%BA%E7%AB%8B%E5%8F%AF%E5%88%A4%E5%AE%9A%E7%9A%84%E9%87%8F">
+            
+                    
+                    3.1.2 第二条源流：为面向对象设计建立可判定的量
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.1.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#313-%E7%AC%AC%E4%B8%89%E6%9D%A1%E6%BA%90%E6%B5%81%E7%BB%93%E6%9E%84%E5%8C%96%E5%88%86%E8%A7%A3%E4%B8%8E%E4%BF%A1%E6%81%AF%E6%B5%81">
+            
+                    
+                    3.1.3 第三条源流：结构化分解与信息流
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.1.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#314-%E7%AC%AC%E5%9B%9B%E6%9D%A1%E6%BA%90%E6%B5%81%E4%BB%8E%E5%BA%A6%E9%87%8F%E5%88%B0%E5%88%A4%E6%8D%AE">
+            
+                    
+                    3.1.4 第四条源流：从度量到判据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.1.5" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#315-%E7%AC%AC%E4%BA%94%E6%9D%A1%E6%BA%90%E6%B5%81%E6%95%88%E5%BA%A6%E7%A0%94%E7%A9%B6%E4%BD%9C%E4%B8%BA%E6%96%B9%E6%B3%95%E8%AE%BA%E4%BC%A0%E7%BB%9F">
+            
+                    
+                    3.1.5 第五条源流：效度研究作为方法论传统
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.1.6" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#316-%E5%BA%A6%E9%87%8F%E4%B8%80%E8%AF%8D%E7%9A%84%E4%B8%89%E7%A7%8D%E6%89%80%E6%8C%87">
+            
+                    
+                    3.1.6 「度量」一词的三种所指
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#32-%E5%BA%A6%E9%87%8F%E7%9A%84%E6%95%88%E5%BA%A6">
+            
+                    
+                    3.2 度量的效度
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.2.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#321-%E6%9E%84%E5%BF%B5%E6%95%88%E5%BA%A6%E4%BF%A1%E5%BA%A6%E4%B8%8E%E6%B5%8B%E9%87%8F%E6%9D%A1%E4%BB%B6">
+            
+                    
+                    3.2.1 构念、效度、信度与测量条件
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#322-%E5%BA%A6%E9%87%8F%E4%B8%8E%E6%9E%84%E5%BF%B5%E4%B9%8B%E9%97%B4%E7%9A%84%E8%B7%9D%E7%A6%BB">
+            
+                    
+                    3.2.2 度量与构念之间的距离
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#323-%E7%9B%B8%E5%85%B3%E4%B8%8D%E7%AD%89%E4%BA%8E%E8%A7%A3%E9%87%8A%E6%B7%B7%E6%9D%82%E5%8F%98%E9%87%8F">
+            
+                    
+                    3.2.3 相关不等于解释：混杂变量
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#324-%E5%8C%BA%E5%88%86%E6%95%88%E5%BA%A6%E4%B8%89%E4%B8%AA%E5%90%8C%E5%90%8D-lcom">
+            
+                    
+                    3.2.4 区分效度：三个同名 LCOM
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2.5" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#325-%E9%98%88%E5%80%BC%E7%9A%84%E5%88%86%E5%B8%83%E4%BE%9D%E8%B5%96">
+            
+                    
+                    3.2.5 阈值的分布依赖
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2.6" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#326-goodhart-%E5%AE%9A%E5%BE%8B%E4%B8%8E%E5%88%B6%E5%BA%A6%E5%90%8E%E6%9E%9C">
+            
+                    
+                    3.2.6 Goodhart 定律与制度后果
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2.7" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#327-%E6%9C%AC%E7%AB%A0%E7%9A%84%E4%B8%89%E6%9D%A1%E6%A3%80%E6%9F%A5%E9%A1%B9">
+            
+                    
+                    3.2.7 本章的三条检查项
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.2.8" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#328-%E6%95%88%E5%BA%A6%E8%AE%BA%E8%AF%81%E7%9A%84%E6%9C%80%E5%B0%8F%E5%BD%A2%E5%BC%8F">
+            
+                    
+                    3.2.8 效度论证的最小形式
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#33-%E8%A7%84%E6%A8%A1%E6%97%8Fsize">
+            
+                    
+                    3.3 规模族（SIZE）
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.3.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#331-%E8%BF%99%E4%B8%80%E6%97%8F%E9%87%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    3.3.1 这一族量的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#332-%E5%90%84%E5%AE%B6%E5%8F%A3%E5%BE%84%E4%B8%8E%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E5%AE%9A%E4%B9%89">
+            
+                    
+                    3.3.2 各家口径与文献中的定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#333-%E5%8F%A3%E5%BE%84%E4%B8%8A%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B7%AE%E5%BC%82">
+            
+                    
+                    3.3.3 口径上的几种差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.3.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#334-%E8%AF%BB%E6%95%B0%E6%97%B6%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E8%AF%AF%E7%94%A8">
+            
+                    
+                    3.3.4 读数时的几种常见误用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#34-%E5%86%85%E8%81%9A%E6%97%8Fcohesion">
+            
+                    
+                    3.4 内聚族（COHESION）
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.4.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#341-%E8%BF%99%E4%B8%80%E6%97%8F%E9%87%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    3.4.1 这一族量的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#342-%E5%90%84%E5%AE%B6%E5%8F%A3%E5%BE%84%E4%B8%8E%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E5%AE%9A%E4%B9%89">
+            
+                    
+                    3.4.2 各家口径与文献中的定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#343-%E5%8F%A3%E5%BE%84%E4%B8%8A%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B7%AE%E5%BC%82">
+            
+                    
+                    3.4.3 口径上的几种差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.4.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#344-%E8%AF%BB%E6%95%B0%E6%97%B6%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E8%AF%AF%E7%94%A8">
+            
+                    
+                    3.4.4 读数时的几种常见误用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#35-%E8%80%A6%E5%90%88%E6%97%8Fcoupling">
+            
+                    
+                    3.5 耦合族（COUPLING）
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.5.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#351-%E8%BF%99%E4%B8%80%E6%97%8F%E9%87%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    3.5.1 这一族量的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#352-%E5%90%84%E5%AE%B6%E5%8F%A3%E5%BE%84%E4%B8%8E%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E5%AE%9A%E4%B9%89">
+            
+                    
+                    3.5.2 各家口径与文献中的定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#353-%E5%8F%A3%E5%BE%84%E4%B8%8A%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B7%AE%E5%BC%82">
+            
+                    
+                    3.5.3 口径上的几种差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.5.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#354-%E8%AF%BB%E6%95%B0%E6%97%B6%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E8%AF%AF%E7%94%A8">
+            
+                    
+                    3.5.4 读数时的几种常见误用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#36-%E7%BB%A7%E6%89%BF%E6%97%8Finheritance">
+            
+                    
+                    3.6 继承族（INHERITANCE）
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.6.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#361-%E8%BF%99%E4%B8%80%E6%97%8F%E9%87%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    3.6.1 这一族量的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#362-%E5%90%84%E5%AE%B6%E5%8F%A3%E5%BE%84%E4%B8%8E%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E5%AE%9A%E4%B9%89">
+            
+                    
+                    3.6.2 各家口径与文献中的定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#363-%E5%8F%A3%E5%BE%84%E4%B8%8A%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B7%AE%E5%BC%82">
+            
+                    
+                    3.6.3 口径上的几种差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.6.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#364-%E8%AF%BB%E6%95%B0%E6%97%B6%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E8%AF%AF%E7%94%A8">
+            
+                    
+                    3.6.4 读数时的几种常见误用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#37-%E5%BD%A2%E6%80%81%E6%97%8F%E4%B8%8E%E5%85%B3%E7%B3%BB%E6%97%8F">
+            
+                    
+                    3.7 形态族与关系族
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.7.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#371-%E8%BF%99%E4%B8%80%E6%97%8F%E9%87%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    3.7.1 这一族量的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#372-%E5%90%84%E5%AE%B6%E5%8F%A3%E5%BE%84%E4%B8%8E%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E5%AE%9A%E4%B9%89">
+            
+                    
+                    3.7.2 各家口径与文献中的定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#373-%E5%8F%A3%E5%BE%84%E4%B8%8A%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B7%AE%E5%BC%82">
+            
+                    
+                    3.7.3 口径上的几种差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.7.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#374-%E8%AF%BB%E6%95%B0%E6%97%B6%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E8%AF%AF%E7%94%A8">
+            
+                    
+                    3.7.4 读数时的几种常见误用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#38-%E8%B7%A8%E8%BF%87%E7%A8%8B%E6%97%8F%E4%B8%8E%E5%8C%85%E5%BD%A2%E6%80%81%E6%97%8F">
+            
+                    
+                    3.8 跨过程族与包形态族
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.8.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#381-%E8%BF%99%E4%B8%80%E6%97%8F%E9%87%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    3.8.1 这一族量的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#382-%E5%90%84%E5%AE%B6%E5%8F%A3%E5%BE%84%E4%B8%8E%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E5%AE%9A%E4%B9%89">
+            
+                    
+                    3.8.2 各家口径与文献中的定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#383-%E5%8F%A3%E5%BE%84%E4%B8%8A%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B7%AE%E5%BC%82">
+            
+                    
+                    3.8.3 口径上的几种差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.8.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#384-%E8%AF%BB%E6%95%B0%E6%97%B6%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E8%AF%AF%E7%94%A8">
+            
+                    
+                    3.8.4 读数时的几种常见误用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#39-%E7%B3%BB%E7%BB%9F%E6%97%8F%E4%B8%8E%E9%87%91%E5%AD%97%E5%A1%94">
+            
+                    
+                    3.9 系统族与金字塔
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.9.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#391-%E8%BF%99%E4%B8%80%E6%97%8F%E9%87%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    3.9.1 这一族量的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#392-%E5%90%84%E5%AE%B6%E5%8F%A3%E5%BE%84%E4%B8%8E%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E5%AE%9A%E4%B9%89">
+            
+                    
+                    3.9.2 各家口径与文献中的定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#393-%E5%8F%A3%E5%BE%84%E4%B8%8A%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B7%AE%E5%BC%82">
+            
+                    
+                    3.9.3 口径上的几种差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.9.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#394-%E8%AF%BB%E6%95%B0%E6%97%B6%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E8%AF%AF%E7%94%A8">
+            
+                    
+                    3.9.4 读数时的几种常见误用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.10" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#310-%E5%8F%AF%E8%A7%81%E6%80%A7%E7%B1%BB%E5%9E%8B%E6%A0%87%E8%AE%B0%E4%B8%8E%E9%98%88%E5%80%BC%E5%B7%A5%E7%A8%8B">
+            
+                    
+                    3.10 可见性、类型标记与阈值工程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.5.10.1" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#3101-%E8%BF%99%E4%B8%80%E6%97%8F%E9%87%8F%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    3.10.1 这一族量的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.10.2" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#3102-%E5%90%84%E5%AE%B6%E5%8F%A3%E5%BE%84%E4%B8%8E%E6%96%87%E7%8C%AE%E4%B8%AD%E7%9A%84%E5%AE%9A%E4%B9%89">
+            
+                    
+                    3.10.2 各家口径与文献中的定义
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.10.3" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#3103-%E5%8F%A3%E5%BE%84%E4%B8%8A%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B7%AE%E5%BC%82">
+            
+                    
+                    3.10.3 口径上的几种差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.10.4" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#3104-%E8%AF%BB%E6%95%B0%E6%97%B6%E7%9A%84%E5%87%A0%E7%A7%8D%E5%B8%B8%E8%A7%81%E8%AF%AF%E7%94%A8">
+            
+                    
+                    3.10.4 读数时的几种常见误用
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.5.11" data-path="chapters/ch03-metrics.html">
+            
+                <a href="chapters/ch03-metrics.html#311-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE">
+            
+                    
+                    3.11 参考文献
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html">
+            
+                    
+                    第 4 章 设计坏味道：目录、批判与诊断
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#41-%E5%9D%8F%E5%91%B3%E9%81%93%E7%9B%AE%E5%BD%95%E4%B8%80%E4%BB%BD%E6%B8%85%E5%8D%95%E6%98%AF%E6%80%8E%E4%B9%88%E9%95%BF%E5%87%BA%E6%9D%A5%E7%9A%84">
+            
+                    
+                    4.1 坏味道目录：一份清单是怎么长出来的
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.1.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#411-%E5%9D%8F%E5%91%B3%E9%81%93%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    4.1.1 坏味道是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.1.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#412-%E4%B8%80%E6%9D%A1%E5%9D%8F%E5%91%B3%E9%81%93%E8%A6%81%E8%83%BD%E8%A2%AB%E5%88%A4%E5%AE%9A%E8%BF%98%E7%BC%BA%E4%B8%89%E6%A0%B7%E4%B8%9C%E8%A5%BF">
+            
+                    
+                    4.1.2 一条坏味道要能被判定，还缺三样东西
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.1.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#413-%E5%88%A4%E6%8D%AE%E8%A7%84%E5%88%99%E4%B8%8E%E5%91%8A%E8%AD%A6%E4%B8%89%E4%B8%AA%E5%AE%B9%E6%98%93%E6%B7%B7%E7%9A%84%E8%AF%8D">
+            
+                    
+                    4.1.3 判据、规则与告警：三个容易混的词
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.1.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#414-%E4%B8%80%E4%BB%BD%E7%9B%AE%E5%BD%95%E8%AF%A5%E6%9C%89%E5%A4%9A%E5%A4%A7">
+            
+                    
+                    4.1.4 一份目录该有多大
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.1.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#415-%E6%9C%AC%E8%8A%82%E8%A6%81%E7%82%B9">
+            
+                    
+                    4.1.5 本节要点
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#42-%E5%9D%8F%E5%91%B3%E9%81%93%E6%9C%89%E5%A4%9A%E5%8F%AF%E4%BF%A1">
+            
+                    
+                    4.2 坏味道有多可信
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.2.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#421-%E5%9D%8F%E5%91%B3%E9%81%93%E6%98%AF%E5%90%AF%E5%8F%91%E5%BC%8F%E4%B8%8D%E6%98%AF%E5%AE%9A%E7%90%86">
+            
+                    
+                    4.2.1 坏味道是启发式，不是定理
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#422-%E4%B8%80%E6%9D%A1%E8%AF%8A%E6%96%AD%E8%A6%81%E6%9C%89%E5%88%A4%E6%8D%AE%E5%A4%84%E6%96%B9%E5%92%8C%E9%AA%8C%E6%94%B6">
+            
+                    
+                    4.2.2 一条诊断要有判据、处方和验收
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#423-%E5%AE%9E%E8%AF%81%E7%A0%94%E7%A9%B6%E8%AF%B4%E4%BA%86%E4%BB%80%E4%B9%88">
+            
+                    
+                    4.2.3 实证研究说了什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#424-%E5%88%A4%E6%8D%AE%E6%9C%89%E4%B8%89%E7%A7%8D%E5%BD%A2%E6%80%81">
+            
+                    
+                    4.2.4 判据有三种形态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#425-%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E7%BB%99%E4%B8%A5%E9%87%8D%E5%BA%A6%E5%88%86%E6%A1%A3">
+            
+                    
+                    4.2.5 为什么要给严重度分档
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#426-%E7%9B%AE%E5%BD%95%E4%B8%8D%E8%AF%A5%E7%AE%A1%E9%A3%8E%E6%A0%BC">
+            
+                    
+                    4.2.6 目录不该管风格
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2.7" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#427-%E6%80%8E%E6%A0%B7%E6%A3%80%E9%AA%8C%E4%B8%80%E6%9D%A1%E5%88%A4%E6%8D%AE">
+            
+                    
+                    4.2.7 怎样检验一条判据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.2.8" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#428-%E6%9C%AC%E8%8A%82%E8%A6%81%E7%82%B9">
+            
+                    
+                    4.2.8 本节要点
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#43-%E7%B1%BB%E7%BA%A7%E5%9D%8F%E5%91%B3%E9%81%93">
+            
+                    
+                    4.3 类级坏味道
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.3.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#431-%E4%B8%8A%E5%B8%9D%E7%B1%BBgod-class">
+            
+                    
+                    4.3.1 上帝类（God Class）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#432-%E8%87%83%E8%82%BF%E7%B1%BBblob-class">
+            
+                    
+                    4.3.2 臃肿类（Blob Class）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#433-%E6%95%B0%E6%8D%AE%E7%B1%BBdata-class">
+            
+                    
+                    4.3.3 数据类（Data Class）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#434-%E7%B2%BE%E7%A5%9E%E5%88%86%E8%A3%82%E7%9A%84%E7%B1%BBschizophrenic-class">
+            
+                    
+                    4.3.4 精神分裂的类（Schizophrenic Class）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#435-%E6%89%AD%E6%9B%B2%E7%9A%84%E5%B1%82%E6%AC%A1distorted-hierarchy">
+            
+                    
+                    4.3.5 扭曲的层次（Distorted Hierarchy）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#436-%E5%A4%9A%E4%BD%99%E8%80%A6%E5%90%88unnecessary-coupling">
+            
+                    
+                    4.3.6 多余耦合（Unnecessary Coupling）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.7" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#437-%E6%9C%AA%E5%85%85%E5%88%86%E5%88%A9%E7%94%A8%E7%9A%84%E6%8E%A5%E5%8F%A3underutilized-interface">
+            
+                    
+                    4.3.7 未充分利用的接口（Underutilized Interface）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.8" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#438-%E8%BF%87%E5%BA%A6%E8%80%A6%E5%90%88excessive-coupling">
+            
+                    
+                    4.3.8 过度耦合（Excessive Coupling）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.9" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#439-%E6%95%B0%E6%8D%AE%E6%B3%A5%E5%9B%A2data-clumps">
+            
+                    
+                    4.3.9 数据泥团（Data Clumps）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.10" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4310-%E8%A2%AB%E6%8B%92%E7%BB%9D%E7%9A%84%E7%BB%A7%E6%89%BFrefused-bequest">
+            
+                    
+                    4.3.10 被拒绝的继承（Refused Bequest）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.11" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4311-%E4%BC%A0%E7%BB%9F%E7%A0%B4%E5%9D%8F%E8%80%85tradition-breaker">
+            
+                    
+                    4.3.11 传统破坏者（Tradition Breaker）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.12" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4312-%E4%B8%AD%E9%97%B4%E4%BA%BAmiddle-man">
+            
+                    
+                    4.3.12 中间人（Middle Man）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.13" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4313-%E5%B7%A5%E5%85%B7%E7%B1%BButility-class">
+            
+                    
+                    4.3.13 工具类（Utility Class）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.14" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4314-%E9%87%8D%E5%A4%8D%E4%BB%A3%E7%A0%81duplicated-code">
+            
+                    
+                    4.3.14 重复代码（Duplicated Code）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.15" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4315-%E5%85%84%E5%BC%9F%E5%9E%8B%E9%87%8D%E5%A4%8Dsignificant-sibling-duplication">
+            
+                    
+                    4.3.15 兄弟型重复（Significant Sibling Duplication）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.16" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4316-%E5%8F%91%E6%95%A3%E5%BC%8F%E4%BF%AE%E6%94%B9divergent-change">
+            
+                    
+                    4.3.16 发散式修改（Divergent Change）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.17" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4317-%E5%A4%B8%E5%A4%B8%E5%85%B6%E8%B0%88%E7%9A%84%E9%80%9A%E7%94%A8%E6%80%A7speculative-generality">
+            
+                    
+                    4.3.17 夸夸其谈的通用性（Speculative Generality）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.18" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4318-%E9%9C%B0%E5%BC%B9%E5%BC%8F%E4%BF%AE%E6%94%B9shotgun-surgery">
+            
+                    
+                    4.3.18 霰弹式修改（Shotgun Surgery）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.19" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4319-%E5%85%A8%E5%B1%80%E6%95%B0%E6%8D%AE%E8%AE%BF%E9%97%AEglobal-access-of-global-data%E7%AE%80%E7%A7%B0-gagd">
+            
+                    
+                    4.3.19 全局数据访问（Global Access of Global Data，简称 GAGD）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.20" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4320-%E4%B8%80%E6%9D%A1%E7%B1%BB%E4%B8%8A%E5%90%8C%E6%97%B6%E5%91%BD%E4%B8%AD%E5%A4%9A%E6%9D%A1%E5%88%A4%E6%8D%AE%E6%97%B6%E6%80%8E%E4%B9%88%E8%AF%BB">
+            
+                    
+                    4.3.20 一条类上同时命中多条判据时怎么读
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.21" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4321-%E7%B1%BB%E7%BA%A7%E5%88%A4%E6%8D%AE%E4%B8%AD%E7%9A%84%E4%B8%A4%E6%9D%A1%E5%85%B1%E5%90%8C%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9">
+            
+                    
+                    4.3.21 类级判据中的两条共同注意事项
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.3.22" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#4322-%E6%9C%AC%E8%8A%82%E8%A6%81%E7%82%B9">
+            
+                    
+                    4.3.22 本节要点
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#44-%E6%96%B9%E6%B3%95%E7%BA%A7%E5%9D%8F%E5%91%B3%E9%81%93">
+            
+                    
+                    4.4 方法级坏味道
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.4.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#441-%E7%89%B9%E6%80%A7%E4%BE%9D%E6%81%8Bfeature-envy">
+            
+                    
+                    4.4.1 特性依恋（Feature Envy）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#442-%E8%BF%87%E5%BA%A6%E7%B4%A7%E5%AF%86%E8%80%A6%E5%90%88intensive-coupling">
+            
+                    
+                    4.4.2 过度紧密耦合（Intensive Coupling）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#443-%E8%BF%87%E9%95%BF%E6%96%B9%E6%B3%95long-method">
+            
+                    
+                    4.4.3 过长方法（Long Method）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#444-%E5%A4%8D%E6%9D%82%E6%96%B9%E6%B3%95complex-method">
+            
+                    
+                    4.4.4 复杂方法（Complex Method）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#445-%E8%BF%87%E9%95%BF%E5%8F%82%E6%95%B0%E5%88%97%E8%A1%A8long-parameter-list">
+            
+                    
+                    4.4.5 过长参数列表（Long Parameter List）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#446-%E8%BF%87%E9%95%BF%E7%9A%84%E6%B6%88%E6%81%AF%E9%93%BEmessage-chains">
+            
+                    
+                    4.4.6 过长的消息链（Message Chains）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4.7" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#447-%E8%BF%87%E6%B7%B1%E7%9A%84%E5%B5%8C%E5%A5%97deep-nesting">
+            
+                    
+                    4.4.7 过深的嵌套（Deep Nesting）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4.8" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#448-%E6%96%B9%E6%B3%95%E7%BA%A7%E5%88%A4%E6%8D%AE%E7%9A%84%E7%BB%84%E5%90%88%E6%95%88%E5%BA%94">
+            
+                    
+                    4.4.8 方法级判据的组合效应
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.4.9" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#449-%E6%9C%AC%E8%8A%82%E8%A6%81%E7%82%B9">
+            
+                    
+                    4.4.9 本节要点
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#45-%E5%8C%85%E7%BA%A7%E4%B8%8E%E6%9E%B6%E6%9E%84%E7%BA%A7%E5%9D%8F%E5%91%B3%E9%81%93">
+            
+                    
+                    4.5 包级与架构级坏味道
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.5.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#451-%E7%A0%B4%E5%9D%8F%E7%A8%B3%E5%AE%9A%E6%8A%BD%E8%B1%A1%E5%8E%9F%E5%88%99sap-breaker">
+            
+                    
+                    4.5.1 破坏稳定抽象原则（SAP Breaker）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#452-%E4%B8%8D%E7%A8%B3%E5%AE%9A%E4%BE%9D%E8%B5%96unstable-dependencies">
+            
+                    
+                    4.5.2 不稳定依赖（Unstable Dependencies）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#453-%E5%BE%AA%E7%8E%AF%E4%BE%9D%E8%B5%96cyclic-dependencies">
+            
+                    
+                    4.5.3 循环依赖（Cyclic Dependencies）
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#454-%E5%8C%85%E7%BA%A7%E5%88%A4%E6%8D%AE%E7%9A%84%E5%88%86%E5%B7%A5%E4%B8%8E%E8%AF%BB%E5%9B%BE%E6%AC%A1%E5%BA%8F">
+            
+                    
+                    4.5.4 包级判据的分工与读图次序
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#455-%E5%8C%85%E8%BE%B9%E7%95%8C%E7%9A%84%E5%8F%A3%E5%BE%84%E4%BE%9D%E8%B5%96">
+            
+                    
+                    4.5.5 包边界的口径依赖
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#456-%E5%90%8C%E4%B8%80%E6%9E%84%E5%BF%B5%E5%9C%A8%E4%B8%8D%E5%90%8C%E5%B1%82%E6%AC%A1%E7%9A%84%E8%BD%AC%E8%AF%91">
+            
+                    
+                    4.5.6 同一构念在不同层次的转译
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.5.7" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#457-%E6%9C%AC%E8%8A%82%E8%A6%81%E7%82%B9">
+            
+                    
+                    4.5.7 本节要点
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#46-%E5%88%A4%E6%8D%AE%E7%9A%84%E6%A0%87%E5%AE%9A%E4%B8%8E%E8%B7%A8%E8%AF%AD%E8%A8%80%E5%8F%AF%E7%A7%BB%E6%A4%8D%E6%80%A7">
+            
+                    
+                    4.6 判据的标定与跨语言可移植性
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.6.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#461-%E5%88%A4%E6%8D%AE%E7%9A%84%E5%8F%AF%E7%A7%BB%E6%A4%8D%E6%80%A7%E6%8C%87%E7%9A%84%E6%98%AF%E4%BB%80%E4%B9%88">
+            
+                    
+                    4.6.1 判据的可移植性指的是什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.6.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#462-%E4%B8%8E%E5%88%A4%E6%8D%AE%E7%9B%B8%E5%85%B3%E7%9A%84%E5%85%AD%E7%B1%BB%E8%AF%AD%E8%A8%80%E4%BA%8B%E5%AE%9E%E5%B7%AE%E5%BC%82">
+            
+                    
+                    4.6.2 与判据相关的六类语言事实差异
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.6.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#463-%E8%AF%AD%E4%B9%89%E5%B1%82%E4%B8%8E%E5%BD%A2%E6%80%81%E5%B1%82%E5%87%A0%E7%A7%8D%E5%A4%84%E7%BD%AE%E5%8A%9E%E6%B3%95">
+            
+                    
+                    4.6.3 语义层与形态层：几种处置办法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.6.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#464-%E9%98%88%E5%80%BC%E7%9A%84%E8%AF%AD%E8%A8%80%E7%9B%B8%E5%85%B3%E6%80%A7%E5%8F%8A%E5%85%B6%E6%A0%87%E5%AE%9A">
+            
+                    
+                    4.6.4 阈值的语言相关性及其标定
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.6.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#465-%E6%A0%87%E5%AE%9A%E7%9A%84%E4%BA%94%E6%AD%A5%E6%93%8D%E4%BD%9C%E9%A1%BA%E5%BA%8F">
+            
+                    
+                    4.6.5 标定的五步操作顺序
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.6.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#466-%E5%B7%A5%E7%A8%8B%E5%8C%96%E7%9A%84%E8%BE%B9%E7%95%8C">
+            
+                    
+                    4.6.6 工程化的边界
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.6.7" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#467-%E6%9C%AC%E8%8A%82%E8%A6%81%E7%82%B9">
+            
+                    
+                    4.6.7 本节要点
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#47-%E4%BB%8E%E5%9D%8F%E5%91%B3%E9%81%93%E5%88%B0%E9%87%8D%E6%9E%84%E6%89%8B%E6%B3%95">
+            
+                    
+                    4.7 从坏味道到重构手法
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.7.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#471-%E4%BB%A5%E5%BA%A6%E9%87%8F%E7%9A%84%E5%8F%AF%E8%A7%82%E5%AF%9F%E5%8F%98%E5%8C%96%E4%BD%9C%E4%B8%BA%E9%AA%8C%E6%94%B6%E6%A0%87%E5%87%86">
+            
+                    
+                    4.7.1 以度量的可观察变化作为验收标准
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#472-%E5%AF%B9%E7%85%A7%E8%A1%A8%E5%9D%8F%E5%91%B3%E9%81%93%E6%89%8B%E6%B3%95%E4%B8%8E%E9%A2%84%E6%9C%9F%E5%BA%A6%E9%87%8F%E5%8F%98%E5%8C%96">
+            
+                    
+                    4.7.2 对照表：坏味道、手法与预期度量变化
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#473-%E8%BF%99%E6%9D%A1%E9%AA%8C%E6%94%B6%E8%A7%84%E5%88%99%E7%9A%84%E5%9B%9B%E7%A7%8D%E5%B1%80%E9%99%90">
+            
+                    
+                    4.7.3 这条验收规则的四种局限
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#474-%E6%88%90%E6%9C%AC%E4%B8%8E%E6%94%B6%E7%9B%8A%E4%B8%80%E6%AC%A1%E5%8F%AA%E6%94%B9%E4%B8%80%E4%B8%AA%E7%BB%B4%E5%BA%A6">
+            
+                    
+                    4.7.4 成本与收益：一次只改一个维度
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#475-%E5%A4%84%E7%BD%AE%E7%9A%84%E8%BF%9E%E5%B8%A6%E5%BD%B1%E5%93%8D%E4%B8%8E%E6%A3%80%E6%9F%A5%E6%B8%85%E5%8D%95">
+            
+                    
+                    4.7.5 处置的连带影响与检查清单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#476-%E8%AF%84%E5%AE%A1%E8%AE%AE%E7%A8%8B%E4%B8%8E%E5%B7%A5%E5%85%B7%E7%9A%84%E5%88%86%E5%B7%A5">
+            
+                    
+                    4.7.6 评审议程与工具的分工
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7.7" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#477-%E6%89%B9%E6%AC%A1%E7%9A%84%E7%BB%84%E7%BB%87%E4%B8%8E%E6%88%90%E6%9C%AC%E4%BC%B0%E8%AE%A1">
+            
+                    
+                    4.7.7 批次的组织与成本估计
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.7.8" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#478-%E6%9C%AC%E8%8A%82%E8%A6%81%E7%82%B9">
+            
+                    
+                    4.7.8 本节要点
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.8" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#48-%E6%9C%AC%E7%AB%A0%E8%A6%81%E7%82%B9%E4%B8%8E%E5%B8%B8%E8%A7%81%E8%AF%AF%E5%8C%BA">
+            
+                    
+                    4.8 本章要点与常见误区
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.9" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#49-%E8%87%AA%E6%B5%8B%E9%A2%98">
+            
+                    
+                    4.9 自测题
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.10" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#410-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E4%B8%8E%E5%BB%B6%E4%BC%B8%E9%98%85%E8%AF%BB">
+            
+                    
+                    4.10 参考文献与延伸阅读
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.6.10.1" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#%E5%9D%8F%E5%91%B3%E9%81%93%E7%9B%AE%E5%BD%95%E4%B8%8E%E9%87%8D%E6%9E%84%E6%89%8B%E6%B3%95">
+            
+                    
+                    坏味道目录与重构手法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.10.2" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#%E5%88%A4%E6%8D%AE%E8%A7%84%E5%88%99%E4%B8%8E%E8%87%AA%E5%8A%A8%E6%A3%80%E6%B5%8B">
+            
+                    
+                    判据、规则与自动检测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.10.3" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#%E5%BA%A6%E9%87%8F%E4%B8%8E%E5%BA%A6%E9%87%8F%E5%AD%A6">
+            
+                    
+                    度量与度量学
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.10.4" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#%E5%AE%9E%E8%AF%81%E7%A0%94%E7%A9%B6%E4%B8%8E%E5%B7%A5%E5%85%B7%E8%AF%84%E4%BC%B0">
+            
+                    
+                    实证研究与工具评估
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.10.5" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#%E6%9E%B6%E6%9E%84%E5%8E%9F%E5%88%99%E4%B8%8E%E6%A8%A1%E5%9D%97%E5%8C%96">
+            
+                    
+                    架构原则与模块化
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.6.10.6" data-path="chapters/ch04-code-smells.html">
+            
+                <a href="chapters/ch04-code-smells.html#%E8%B4%A8%E9%87%8F%E6%A8%A1%E5%9E%8B%E8%AE%A4%E8%AF%81%E4%B8%8E%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5">
+            
+                    
+                    质量模型、认证与工程实践
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html">
+            
+                    
+                    第 5 章 架构演化、技术债与治理闭环
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.1" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#51-%E6%BC%94%E5%8C%96%E6%98%AF%E5%B8%B8%E6%80%81">
+            
+                    
+                    5.1 演化是常态
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.1.1" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#511-%E6%A8%A1%E5%9D%97%E5%88%92%E5%88%86%E5%8F%98%E5%8C%96%E8%BD%B4%E7%9A%84%E9%A2%84%E6%B5%8B">
+            
+                    
+                    5.1.1 模块划分：变化轴的预测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.1.2" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#512-%E6%B7%B1%E6%A8%A1%E5%9D%97%E4%B8%8E%E6%B5%85%E6%A8%A1%E5%9D%97">
+            
+                    
+                    5.1.2 深模块与浅模块
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.1.3" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#513-%E6%BC%94%E5%8C%96%E7%9A%84%E4%B8%89%E7%A7%8D%E5%8E%8B%E5%8A%9B">
+            
+                    
+                    5.1.3 演化的三种压力
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.1.4" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#514-%E6%9E%B6%E6%9E%84%E9%A3%8E%E6%A0%BC%E4%B8%8E%E6%BC%94%E5%8C%96%E6%88%90%E6%9C%AC">
+            
+                    
+                    5.1.4 架构风格与演化成本
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.1.5" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#515-%E6%9E%B6%E6%9E%84%E9%80%80%E5%8C%96%E7%9A%84%E8%A7%82%E6%B5%8B%E5%93%AA%E4%BA%9B%E9%87%8F%E5%80%BC%E5%BE%97%E9%9A%8F%E6%97%B6%E9%97%B4%E7%9C%8B">
+            
+                    
+                    5.1.5 架构退化的观测：哪些量值得随时间看
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.2" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#52-%E6%8A%80%E6%9C%AF%E5%80%BA%E6%A6%82%E5%BF%B5%E5%BA%A6%E9%87%8F%E4%B8%8E%E5%AE%9E%E8%AF%81">
+            
+                    
+                    5.2 技术债：概念、度量与实证
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.2.1" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#521-%E6%8A%80%E6%9C%AF%E5%80%BA%E8%BF%99%E4%B8%AA%E8%AF%8D%E6%8C%87%E4%BB%80%E4%B9%88">
+            
+                    
+                    5.2.1 技术债这个词指什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.2.2" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#522-%E5%AE%9E%E8%AF%81%E7%A0%94%E7%A9%B6%E7%BB%99%E5%87%BA%E7%9A%84%E5%87%A0%E7%82%B9%E6%8F%90%E9%86%92">
+            
+                    
+                    5.2.2 实证研究给出的几点提醒
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.2.3" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#523-%E6%8A%80%E6%9C%AF%E5%80%BA%E7%9A%84%E5%87%A0%E7%A7%8D%E5%88%86%E7%B1%BB%E4%B8%8E%E5%90%84%E8%87%AA%E7%9A%84%E8%AF%81%E6%8D%AE%E5%BC%BA%E5%BA%A6">
+            
+                    
+                    5.2.3 技术债的几种分类与各自的证据强度
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.2.4" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#524-%E6%8A%80%E6%9C%AF%E5%80%BA%E4%B8%80%E8%AF%8D%E8%A2%AB%E6%89%A9%E5%A4%A7%E4%BD%BF%E7%94%A8%E4%B9%8B%E5%90%8E">
+            
+                    
+                    5.2.4 「技术债」一词被扩大使用之后
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.2.5" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#525-%E5%88%A9%E6%81%AF%E8%83%BD%E4%B8%8D%E8%83%BD%E7%AE%97%E5%87%BA%E6%9D%A5">
+            
+                    
+                    5.2.5 利息能不能算出来
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.3" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#53-%E4%BB%8E%E5%BA%A6%E9%87%8F%E5%88%B0%E6%8A%80%E6%9C%AF%E5%80%BA%E7%9A%84%E6%A1%A5">
+            
+                    
+                    5.3 从度量到技术债的桥
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.3.1" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#531-%E4%B8%A4%E6%9C%AC%E8%B4%A6%E7%BB%93%E6%9E%84%E8%B4%A6%E4%B8%8E%E5%86%B3%E7%AD%96%E8%B4%A6">
+            
+                    
+                    5.3.1 两本账：结构账与决策账
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.3.2" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#532-%E7%BB%93%E6%9E%84%E8%B4%A6%E5%BA%A6%E9%87%8F%E8%83%BD%E7%9C%8B%E8%A7%81%E4%BB%80%E4%B9%88%E7%9C%8B%E4%B8%8D%E8%A7%81%E4%BB%80%E4%B9%88">
+            
+                    
+                    5.3.2 结构账：度量能看见什么，看不见什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.3.3" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#533-%E5%86%B3%E7%AD%96%E8%B4%A6%E5%B7%A5%E5%85%B7%E7%9C%8B%E4%B8%8D%E8%A7%81%E4%BB%80%E4%B9%88">
+            
+                    
+                    5.3.3 决策账：工具看不见什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.3.4" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#534-%E4%B8%A4%E6%9C%AC%E8%B4%A6%E5%90%88%E8%B5%B7%E6%9D%A5%E4%BC%98%E5%85%88%E7%BA%A7%E6%A8%A1%E5%9E%8B">
+            
+                    
+                    5.3.4 两本账合起来：优先级模型
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.3.5" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#535-%E4%B8%80%E4%B8%AA%E5%85%B7%E4%BD%93%E7%9A%84%E6%8E%92%E5%BA%8F%E7%A4%BA%E4%BE%8B">
+            
+                    
+                    5.3.5 一个具体的排序示例
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#54-%E6%9E%B6%E6%9E%84%E6%B2%BB%E7%90%86%E7%9A%84%E5%88%B6%E5%BA%A6%E8%AE%BE%E8%AE%A1">
+            
+                    
+                    5.4 架构治理的制度设计
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.4.1" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#541-%E5%88%B6%E5%BA%A6%E8%A6%81%E8%A7%A3%E5%86%B3%E7%9A%84%E9%97%AE%E9%A2%98%E4%B8%8E%E4%B8%89%E7%A7%8D%E6%B2%BB%E7%90%86%E6%A8%A1%E5%BC%8F">
+            
+                    
+                    5.4.1 制度要解决的问题与三种治理模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4.2" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#542-%E5%AE%88%E6%8A%A4%E8%80%85%E6%A8%A1%E5%9E%8B%E7%9A%84%E4%B8%89%E7%A7%8D%E8%A7%92%E8%89%B2%E5%BD%A2%E6%80%81">
+            
+                    
+                    5.4.2 守护者模型的三种角色形态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4.3" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#543-%E6%9E%B6%E6%9E%84%E5%86%B3%E7%AD%96%E8%AE%B0%E5%BD%95%E6%8A%8A%E5%86%B3%E7%AD%96%E5%8F%98%E6%88%90%E5%8F%AF%E9%AA%8C%E8%AF%81%E7%9A%84%E5%81%87%E8%AE%BE">
+            
+                    
+                    5.4.3 架构决策记录：把决策变成可验证的假设
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4.4" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#544-%E9%97%A8%E7%A6%81%E8%A7%A3%E5%86%B3%E4%BB%80%E4%B9%88%E4%BB%A5%E5%8F%8A%E5%AE%83%E5%B8%A6%E6%9D%A5%E7%9A%84%E4%BB%A3%E4%BB%B7">
+            
+                    
+                    5.4.4 门禁解决什么，以及它带来的代价
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4.5" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#545-%E5%91%8A%E8%AD%A6%E7%9A%84%E5%8F%AF%E5%A4%84%E7%BD%AE%E6%80%A7">
+            
+                    
+                    5.4.5 告警的可处置性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4.6" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#546-%E6%8A%8A%E6%BF%80%E5%8A%B1%E4%BB%8E%E6%95%B0%E5%AD%97%E4%B8%8A%E7%A7%BB%E5%BC%80">
+            
+                    
+                    5.4.6 把激励从数字上移开
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4.7" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#547-%E4%BE%8B%E5%A4%96%E7%AE%A1%E7%90%86%E9%97%A8%E7%A6%81%E7%9A%84%E6%9C%80%E5%90%8E%E4%B8%80%E5%85%AC%E9%87%8C">
+            
+                    
+                    5.4.7 例外管理：门禁的最后一公里
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4.8" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#548-%E4%B8%80%E6%AC%A1%E6%9C%89%E5%87%86%E5%A4%87%E7%9A%84%E6%9E%B6%E6%9E%84%E8%AF%84%E5%AE%A1%E6%8A%8A%E5%B7%A5%E5%85%B7%E6%8E%A5%E8%BF%9B%E4%BC%9A%E8%AE%AE%E6%B5%81%E7%A8%8B">
+            
+                    
+                    5.4.8 一次有准备的架构评审：把工具接进会议流程
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.4.9" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#549-%E8%A7%84%E5%88%99%E9%9B%86%E7%9A%84%E6%89%80%E6%9C%89%E6%9D%83%E5%88%A4%E6%8D%AE%E7%9A%84%E6%B2%BB%E7%90%86">
+            
+                    
+                    5.4.9 规则集的所有权：判据的治理
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#55-%E5%BA%A6%E9%87%8F%E9%A9%B1%E5%8A%A8%E7%9A%84%E9%87%8D%E6%9E%84%E5%9F%BA%E7%BA%BF%E9%97%A8%E7%A6%81%E4%B8%8E%E8%B6%8B%E5%8A%BF">
+            
+                    
+                    5.5 度量驱动的重构：基线、门禁与趋势
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.5.1" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#551-%E4%B8%89%E5%B1%82%E5%9F%BA%E7%BA%BF%E5%90%84%E8%87%AA%E7%9A%84%E7%94%A8%E9%80%94">
+            
+                    
+                    5.5.1 三层基线各自的用途
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5.2" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#552-%E5%BF%AB%E7%85%A7%E6%8A%8A%E7%BB%9D%E5%AF%B9%E5%80%BC%E5%8F%98%E6%88%90%E5%8F%98%E5%8C%96%E7%8E%87">
+            
+                    
+                    5.5.2 快照：把绝对值变成变化率
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5.3" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#553-%E9%97%A8%E7%A6%81%E7%9A%84%E4%B8%A4%E7%A7%8D%E5%BD%A2%E6%80%81%E4%B8%8E%E6%9C%AC%E4%B9%A6%E7%9A%84%E5%8F%96%E8%88%8D">
+            
+                    
+                    5.5.3 门禁的两种形态与本书的取舍
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5.4" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#554-%E8%B6%8B%E5%8A%BF%E7%9A%84%E4%B8%89%E7%A7%8D%E8%AF%BB%E6%B3%95">
+            
+                    
+                    5.5.4 趋势的三种读法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5.5" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#555-%E9%87%8D%E6%9E%84%E7%9A%84%E9%AA%8C%E6%94%B6%E6%A0%87%E5%87%86">
+            
+                    
+                    5.5.5 重构的验收标准
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5.6" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#556-%E5%BA%A6%E9%87%8F%E9%A9%B1%E5%8A%A8%E9%87%8D%E6%9E%84%E7%9A%84%E5%BE%AA%E7%8E%AF">
+            
+                    
+                    5.5.6 度量驱动重构的循环
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5.7" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#557-%E9%98%88%E5%80%BC%E5%86%8D%E6%A0%87%E5%AE%9A%E7%9A%84%E8%A7%A6%E5%8F%91%E6%9D%A1%E4%BB%B6">
+            
+                    
+                    5.5.7 阈值再标定的触发条件
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5.8" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#558-%E5%BF%AB%E7%85%A7%E7%9A%84%E8%AF%AD%E4%B9%89%E4%BB%80%E4%B9%88%E8%AF%A5%E8%AE%B0%E4%BB%80%E4%B9%88%E4%B8%8D%E8%AF%A5%E8%AE%B0">
+            
+                    
+                    5.5.8 快照的语义：什么该记、什么不该记
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.5.9" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#559-%E6%95%88%E5%8A%9B%E6%9C%AA%E8%A2%AB%E8%AF%81%E5%AE%9E%E6%97%B6%E5%93%AA%E4%BA%9B%E7%94%A8%E6%B3%95%E4%BB%8D%E7%84%B6%E6%88%90%E7%AB%8B">
+            
+                    
+                    5.5.9 效力未被证实时，哪些用法仍然成立
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.6" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#56-%E5%B7%A5%E5%85%B7%E9%93%BE%E8%90%BD%E5%9C%B0%E4%B8%8E%E5%B8%B8%E8%A7%81%E5%8F%8D%E6%A8%A1%E5%BC%8F">
+            
+                    
+                    5.6 工具链落地与常见反模式
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.7.6.1" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#561-%E8%90%BD%E5%9C%B0%E7%9A%84%E5%9B%9B%E4%B8%AA%E9%98%B6%E6%AE%B5">
+            
+                    
+                    5.6.1 落地的四个阶段
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.6.2" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#562-%E5%85%AB%E7%A7%8D%E5%B8%B8%E8%A7%81%E5%8F%8D%E6%A8%A1%E5%BC%8F">
+            
+                    
+                    5.6.2 八种常见反模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.6.3" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#563-%E4%B8%80%E4%BB%BD%E8%90%BD%E5%9C%B0%E6%A3%80%E6%9F%A5%E6%B8%85%E5%8D%95">
+            
+                    
+                    5.6.3 一份落地检查清单
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.6.4" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#564-%E6%9C%AC%E7%AB%A0%E5%9C%A8%E5%85%A8%E4%B9%A6%E4%B8%BB%E7%BA%BF%E4%B8%AD%E7%9A%84%E4%BD%8D%E7%BD%AE">
+            
+                    
+                    5.6.4 本章在全书主线中的位置
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.6.5" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#565-%E4%B8%89%E7%A7%8D%E5%B8%B8%E8%A7%81%E7%9A%84%E5%A4%B1%E8%B4%A5%E5%8F%99%E4%BA%8B">
+            
+                    
+                    5.6.5 三种常见的失败叙事
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.6.6" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#566-%E5%B0%8F%E7%BB%93%E4%B8%8E%E5%90%91%E7%AC%AC-6-%E7%AB%A0%E7%9A%84%E8%BF%87%E6%B8%A1">
+            
+                    
+                    5.6.6 小结与向第 6 章的过渡
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.7.7" data-path="chapters/ch05-architecture-governance.html">
+            
+                <a href="chapters/ch05-architecture-governance.html#57-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE">
+            
+                    
+                    5.7 参考文献
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html">
+            
+                    
+                    第 6 章 架构分析度量的实现：ArchAnalyzer
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#61-%E5%B7%A5%E5%85%B7%E8%A6%81%E8%A7%A3%E5%86%B3%E7%9A%84%E9%97%AE%E9%A2%98">
+            
+                    
+                    6.1 工具要解决的问题
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.1.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#611-%E4%BB%8E%E7%90%86%E8%AE%BA%E5%88%B0%E7%A8%8B%E5%BA%8F%E5%9B%9B%E9%81%93%E8%BD%AC%E6%8D%A2">
+            
+                    
+                    6.1.1 从理论到程序：四道转换
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.1.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#612-%E4%BA%94%E6%A0%B7%E4%B8%9C%E8%A5%BF%E5%90%84%E8%87%AA%E5%9B%9E%E7%AD%94%E4%BB%80%E4%B9%88%E9%97%AE%E9%A2%98">
+            
+                    
+                    6.1.2 五样东西各自回答什么问题
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.1.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#613-%E8%BF%99%E4%BB%B6%E4%BA%8B%E4%B8%8D%E5%B9%B3%E5%87%A1%E7%9A%84%E5%9B%9B%E5%A4%84">
+            
+                    
+                    6.1.3 这件事不平凡的四处
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.1.4" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#614-%E5%B7%A5%E5%85%B7%E8%A7%A3%E5%86%B3%E4%B8%8D%E4%BA%86%E7%9A%84%E4%B8%89%E4%BB%B6%E4%BA%8B">
+            
+                    
+                    6.1.4 工具解决不了的三件事
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#62-%E6%80%BB%E4%BD%93%E6%9E%B6%E6%9E%84%E4%B8%8E%E5%88%86%E5%B1%82">
+            
+                    
+                    6.2 总体架构与分层
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.2.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#621-%E5%88%86%E5%B1%82%E4%B8%8E%E4%BE%9D%E8%B5%96%E6%96%B9%E5%90%91">
+            
+                    
+                    6.2.1 分层与依赖方向
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.2.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#622-%E5%89%8D%E7%AB%AF%E5%8F%AA%E4%BA%A7%E5%87%BA%E6%A8%A1%E5%9E%8B%E5%BA%A6%E9%87%8F%E4%B8%8E%E5%88%A4%E5%AE%9A%E4%B8%BA%E4%BB%80%E4%B9%88%E9%83%BD%E7%95%99%E5%9C%A8%E6%A0%B8%E5%86%85">
+            
+                    
+                    6.2.2 前端只产出模型：度量与判定为什么都留在核内
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.2.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#623-%E5%8A%A0%E4%B8%80%E7%A7%8D%E8%AF%AD%E8%A8%80%E7%9A%84%E4%BB%A3%E4%BB%B7%E6%89%A9%E5%B1%95%E6%80%A7%E7%9A%84%E8%AE%BA%E8%AF%81">
+            
+                    
+                    6.2.3 加一种语言的代价：扩展性的论证
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.2.4" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#624-%E6%A8%A1%E5%9D%97%E4%B9%8B%E9%97%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E4%BA%92%E7%9B%B8%E5%BC%95%E7%94%A8">
+            
+                    
+                    6.2.4 模块之间为什么不互相引用
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.2.5" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#625-%E6%8A%A5%E5%91%8A%E5%B1%82%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B9%9F%E5%9C%A8%E6%A0%B8%E9%87%8C">
+            
+                    
+                    6.2.5 报告层为什么也在核里
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.2.6" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#626-%E4%BD%9C%E4%B8%BA%E5%BA%93%E5%B5%8C%E5%85%A5%E5%B7%A5%E5%85%B7%E7%9A%84%E8%BE%B9%E7%95%8C%E6%98%AF%E5%A5%91%E7%BA%A6">
+            
+                    
+                    6.2.6 作为库嵌入：工具的边界是契约
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#63-%E4%B8%AD%E9%97%B4%E6%A8%A1%E5%9E%8Bfamix-%E9%A3%8E%E6%A0%BC%E7%9A%84%E4%BA%8B%E5%AE%9E%E5%A5%91%E7%BA%A6">
+            
+                    
+                    6.3 中间模型：FAMIX 风格的事实契约
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.3.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#631-%E5%9B%9B%E7%B1%BB%E5%AE%9E%E4%BD%93%E4%B8%8E%E4%BA%94%E7%B1%BB%E5%85%B3%E7%B3%BB%E8%BE%B9">
+            
+                    
+                    6.3.1 四类实体与五类关系边
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#632-%E6%A8%A1%E5%9E%8B%E8%AE%B0%E5%BD%95%E4%BA%8B%E5%AE%9E%E5%BA%A6%E9%87%8F%E6%98%AF%E4%BA%8B%E5%AE%9E%E7%9A%84%E5%87%BD%E6%95%B0">
+            
+                    
+                    6.3.2 模型记录事实，度量是事实的函数
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#633-%E5%A5%91%E7%BA%A6%E7%9A%84%E7%89%88%E6%9C%AC%E6%97%A0%E6%8D%9F%E5%BE%80%E8%BF%94%E4%B8%8E%E6%B4%BE%E7%94%9F">
+            
+                    
+                    6.3.3 契约的版本、无损往返与派生
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3.4" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#634-%E5%8F%AF%E8%A7%81%E6%80%A7%E4%B8%8E%E8%BF%94%E5%9B%9E%E7%B1%BB%E5%9E%8B%E8%BF%99%E4%B8%A4%E7%B1%BB%E4%BA%8B%E5%AE%9E%E4%B8%BA%E4%BD%95%E7%94%B1%E5%89%8D%E7%AB%AF%E6%8F%90%E4%BE%9B">
+            
+                    
+                    6.3.4 可见性与返回类型：这两类事实为何由前端提供
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3.5" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#635-%E5%8F%96%E8%88%8D%E4%B8%80%E6%8A%8A-getter-%E8%B0%83%E7%94%A8%E4%B8%8E%E5%AD%97%E6%AE%B5%E7%9B%B4%E8%AF%BB%E7%BB%9F%E4%B8%80%E5%BB%BA%E6%A8%A1%E4%B8%BA%E5%90%8C%E4%B8%80%E7%A7%8D%E8%BE%B9">
+            
+                    
+                    6.3.5 取舍一：把 getter 调用与字段直读统一建模为同一种边
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3.6" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#636-%E5%8F%96%E8%88%8D%E4%BA%8C%E6%A8%A1%E5%9E%8B%E9%87%8C%E4%B8%8D%E8%AE%B0%E5%BD%95%E8%A7%A3%E9%87%8A%E5%8F%AA%E8%AE%B0%E5%BD%95%E4%BA%8B%E5%AE%9E">
+            
+                    
+                    6.3.6 取舍二：模型里不记录解释，只记录事实
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3.7" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#637-%E8%87%AA%E7%94%B1%E5%87%BD%E6%95%B0%E4%B8%8E%E5%85%A8%E5%B1%80%E5%8F%98%E9%87%8F%E6%8C%82%E5%8C%85">
+            
+                    
+                    6.3.7 自由函数与全局变量挂包
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3.8" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#638-%E5%90%8C%E4%B8%80%E5%AE%9E%E4%BD%93%E8%A2%AB%E5%A4%9A%E4%B8%AA%E7%BF%BB%E8%AF%91%E5%8D%95%E5%85%83%E6%8A%A5%E5%91%8A%E6%97%B6%E5%8F%96%E5%A4%A7%E8%80%85%E8%80%8C%E9%9D%9E%E5%8F%96%E5%B9%B6%E9%9B%86">
+            
+                    
+                    6.3.8 同一实体被多个翻译单元报告时：取大者而非取并集
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.3.9" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#639-%E5%8F%96%E8%88%8D%E4%B8%89%E5%B1%82%E6%AC%A1%E8%BE%B9%E4%B8%8E%E5%AE%88%E7%BA%A6%E8%BE%B9%E5%88%86%E5%BC%80%E8%AE%B0">
+            
+                    
+                    6.3.9 取舍三：层次边与守约边分开记
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.4" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#64-%E4%B9%9D%E7%A7%8D%E8%AF%AD%E8%A8%80%E5%89%8D%E7%AB%AF">
+            
+                    
+                    6.4 九种语言前端
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.4.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#641-%E4%B8%A4%E7%A7%8D%E5%89%8D%E7%AB%AF%E5%BD%A2%E6%80%81">
+            
+                    
+                    6.4.1 两种前端形态
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.4.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#642-%E4%B8%80%E6%9D%A1%E6%A0%B8%E5%BF%83%E8%AE%BA%E6%96%AD%E7%94%A8%E7%B1%BB%E5%9E%8B%E4%BF%A1%E6%81%AF%E5%BD%93%E5%AE%83%E5%AD%98%E5%9C%A8%E6%B0%B8%E4%B8%8D%E7%8C%9C%E6%B5%8B">
+            
+                    
+                    6.4.2 一条核心论断：用类型信息当它存在，永不猜测
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.4.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#643-%E8%83%BD%E5%8A%9B%E5%AF%B9%E7%85%A7%E8%A1%A8">
+            
+                    
+                    6.4.3 能力对照表
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#65-%E8%A7%84%E5%88%99%E5%BC%95%E6%93%8E%E4%B8%8E%E8%A1%A8%E8%BE%BE%E5%BC%8F%E8%AF%AD%E8%A8%80">
+            
+                    
+                    6.5 规则引擎与表达式语言
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.5.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#651-%E8%A7%84%E5%88%99%E5%A4%96%E7%BD%AE%E7%9A%84%E5%9B%9B%E4%B8%AA%E7%90%86%E7%94%B1">
+            
+                    
+                    6.5.1 规则外置的四个理由
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#652-%E4%B8%80%E6%9D%A1%E8%A7%84%E5%88%99%E7%9A%84%E5%AE%8C%E6%95%B4%E5%BD%A2%E6%80%81%E4%B8%A4%E4%B8%AA%E5%87%BA%E5%A4%84%E5%AD%97%E6%AE%B5">
+            
+                    
+                    6.5.2 一条规则的完整形态：两个出处字段
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#653-%E8%A1%A8%E8%BE%BE%E5%BC%8F%E8%AF%AD%E8%A8%80%E7%9A%84%E8%83%BD%E5%8A%9B%E8%BE%B9%E7%95%8C%E4%B8%8E%E8%84%9A%E6%9C%AC%E5%BC%95%E6%93%8E%E7%9A%84%E5%8F%96%E8%88%8D">
+            
+                    
+                    6.5.3 表达式语言的能力边界：与脚本引擎的取舍
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.4" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#654-%E5%90%8C%E4%B8%80%E4%B8%AA-id-%E5%9C%A8%E4%B8%8D%E5%90%8C%E4%BD%9C%E7%94%A8%E5%9F%9F%E5%8F%96%E4%B8%8D%E5%90%8C%E5%AE%9E%E7%8E%B0">
+            
+                    
+                    6.5.4 同一个 id 在不同作用域取不同实现
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.5" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#655-%E4%B8%A5%E9%87%8D%E5%BA%A6%E5%B8%A6%E4%B8%8E%E5%88%A4%E5%AE%9A%E8%BD%A8%E8%BF%B9">
+            
+                    
+                    6.5.5 严重度带与判定轨迹
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.6" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#656-%E8%A7%84%E5%88%99%E9%9B%86%E7%9A%84%E6%9D%A5%E6%BA%90%E4%BB%A5%E5%8F%8A%E5%88%A0%E9%99%A4%E4%B9%9F%E6%98%AF%E5%90%88%E6%B3%95%E6%93%8D%E4%BD%9C">
+            
+                    
+                    6.5.6 规则集的来源，以及「删除」也是合法操作
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.5.7" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#657-%E5%B1%80%E9%83%A8%E5%B8%B8%E9%87%8F%E4%B8%8E%E5%9F%BA%E7%BA%BF%E5%B8%B8%E9%87%8F%E7%9A%84%E8%BE%B9%E7%95%8C">
+            
+                    
+                    6.5.7 局部常量与基线常量的边界
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.6" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#66-%E9%98%88%E5%80%BC%E5%9F%BA%E7%BA%BF%E5%B7%A5%E7%A8%8B">
+            
+                    
+                    6.6 阈值基线工程
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.6.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#661-%E4%B8%89%E5%B1%82%E5%9F%BA%E7%BA%BF%E5%90%84%E8%87%AA%E7%9A%84%E7%94%A8%E9%80%94%E4%B8%8E%E5%90%84%E8%87%AA%E7%9A%84%E5%A4%B1%E6%95%88%E6%A8%A1%E5%BC%8F">
+            
+                    
+                    6.6.1 三层基线：各自的用途与各自的失效模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.6.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#662-%E9%98%88%E5%80%BC%E4%BD%8F%E5%9C%A8%E6%96%87%E4%BB%B6%E9%87%8C%E8%A7%84%E5%88%99%E6%8C%89%E5%90%8D%E5%BC%95%E7%94%A8%E7%9A%84%E4%B8%89%E4%B8%AA%E5%A5%BD%E5%A4%84">
+            
+                    
+                    6.6.2 阈值住在文件里、规则按名引用的三个好处
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.6.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#663-%E4%BD%95%E6%97%B6%E9%9C%80%E8%A6%81%E5%86%8D%E6%A0%87%E5%AE%9A%E5%9B%9B%E4%B8%AA%E8%A7%A6%E5%8F%91%E6%9D%A1%E4%BB%B6">
+            
+                    
+                    6.6.3 何时需要再标定：四个触发条件
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.6.4" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#664-%E9%9B%B6%E7%95%8C%E4%B8%8D%E6%98%AF%E6%A0%87%E5%AE%9A%E4%B8%80%E6%AC%A1%E8%87%AA%E9%80%82%E5%BA%94%E5%9F%BA%E7%BA%BF%E7%9A%84%E5%A4%B1%E8%B4%A5">
+            
+                    
+                    6.6.4 零界不是标定：一次自适应基线的失败
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.6.5" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#665-%E6%A0%87%E5%AE%9A%E8%AE%B0%E5%BD%95%E6%9C%AC%E8%BA%AB%E4%B9%9F%E6%98%AF%E4%B8%80%E4%BB%BD%E8%AF%81%E6%8D%AE">
+            
+                    
+                    6.6.5 标定记录本身也是一份证据
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.7" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#67-%E8%B4%A8%E9%87%8F%E6%A8%A1%E5%9E%8B%E4%B8%8E%E8%B4%A8%E9%87%8F%E6%8C%87%E6%95%B0">
+            
+                    
+                    6.7 质量模型与质量指数
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.7.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#671-%E8%AE%BE%E8%AE%A1%E5%B1%9E%E6%80%A7%E5%88%B0%E8%B4%A8%E9%87%8F%E5%B1%9E%E6%80%A7%E4%B8%80%E7%A7%8D%E5%81%9A%E6%B3%95">
+            
+                    
+                    6.7.1 设计属性到质量属性：一种做法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.7.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#672-%E8%B4%A8%E9%87%8F%E6%8C%87%E6%95%B0%E7%9A%84%E7%AE%97%E6%B3%95">
+            
+                    
+                    6.7.2 质量指数的算法
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.7.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#673-%E8%B4%A8%E9%87%8F%E6%8C%87%E6%95%B0%E7%9A%84%E4%BA%94%E6%9D%A1%E6%89%B9%E5%88%A4">
+            
+                    
+                    6.7.3 质量指数的五条批判
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.7.4" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#674-%E4%B8%89%E4%B8%AA%E5%88%86%E7%BB%84%E8%A7%86%E5%9B%BE%E7%9A%84%E6%AD%A3%E7%A1%AE%E7%94%A8%E6%B3%95">
+            
+                    
+                    6.7.4 三个分组视图的正确用法
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.8" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#68-%E6%8A%A5%E5%91%8A%E5%AE%A1%E8%AE%A1%E4%B8%8E-ci-%E9%97%A8%E7%A6%81">
+            
+                    
+                    6.8 报告、审计与 CI 门禁
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.8.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#681-%E4%B8%A4%E5%A5%97%E6%8A%A5%E5%91%8A%E4%B8%80%E4%BB%BD%E6%95%B0%E6%8D%AE">
+            
+                    
+                    6.8.1 两套报告，一份数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.8.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#682-%E6%A0%B8%E6%9F%A5%E5%91%BD%E4%BB%A4%E4%B8%8E%E7%BC%BA%E9%99%B7%E6%8A%A5%E5%91%8A%E7%9A%84%E5%88%86%E5%B7%A5">
+            
+                    
+                    6.8.2 核查命令与缺陷报告的分工
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.8.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#683-ci-%E9%97%A8%E7%A6%81%E5%88%86%E7%BA%A7%E5%8F%AA%E9%98%BB%E5%A1%9E%E6%96%B0%E5%A2%9E%E4%B8%8E%E5%9F%BA%E7%BA%BF%E5%86%BB%E7%BB%93">
+            
+                    
+                    6.8.3 CI 门禁：分级、只阻塞新增与基线冻结
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.9" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#69-%E5%AE%9E%E8%AF%81%E6%95%B0%E6%8D%AE%E4%B8%8E%E5%B7%B2%E7%9F%A5%E5%B1%80%E9%99%90">
+            
+                    
+                    6.9 实证数据与已知局限
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.8.9.1" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#691-%E9%AA%8C%E8%AF%81%E4%BD%93%E7%B3%BB%E6%AF%8F%E4%B8%80%E5%B1%82%E5%90%84%E8%87%AA%E9%92%89%E4%BD%8F%E4%BA%86%E4%BB%80%E4%B9%88">
+            
+                    
+                    6.9.1 验证体系：每一层各自钉住了什么
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.9.2" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#692-%E5%AE%9E%E8%AF%81%E6%95%B0%E6%8D%AE">
+            
+                    
+                    6.9.2 实证数据
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.9.3" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#693-%E5%B7%B2%E7%9F%A5%E5%B1%80%E9%99%90%E5%9B%9B%E7%B1%BB">
+            
+                    
+                    6.9.3 已知局限：四类
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.9.4" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#694-%E5%B7%A5%E5%85%B7%E7%9A%84%E4%BA%A7%E5%87%BA%E6%98%AF%E6%8F%90%E9%97%AE">
+            
+                    
+                    6.9.4 工具的产出是提问
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.8.10" data-path="chapters/ch06-archanalyzer.html">
+            
+                <a href="chapters/ch06-archanalyzer.html#610-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE">
+            
+                    
+                    6.10 参考文献
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html">
+            
+                    
+                    附录 A 参考文献总表
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.9.1" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a1-%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B%E4%B8%8E%E6%9E%B6%E6%9E%84%E9%80%9A%E8%AE%BA">
+            
+                    
+                    A.1 软件工程与架构通论
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.2" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a2-%E5%BA%A6%E9%87%8F%E4%B8%8E%E5%BA%A6%E9%87%8F%E5%AD%A6">
+            
+                    
+                    A.2 度量与度量学
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.3" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a3-%E5%9D%8F%E5%91%B3%E9%81%93%E4%B8%8E%E9%87%8D%E6%9E%84">
+            
+                    
+                    A.3 坏味道与重构
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.4" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a4-%E6%9E%B6%E6%9E%84%E5%8E%9F%E5%88%99%E9%A3%8E%E6%A0%BC%E4%B8%8E%E6%A8%A1%E5%BC%8F">
+            
+                    
+                    A.4 架构原则、风格与模式
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.5" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a5-%E8%B4%A8%E9%87%8F%E6%A8%A1%E5%9E%8B%E5%B1%9E%E6%80%A7%E4%B8%8E%E5%8F%AF%E4%BF%A1%E6%80%A7">
+            
+                    
+                    A.5 质量模型、属性与可信性
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.6" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a6-%E5%AE%9E%E7%8E%B0%E5%B7%A5%E5%85%B7%E4%B8%8E%E6%96%87%E6%A1%A3">
+            
+                    
+                    A.6 实现、工具与文档
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.7" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a7-%E5%85%B6%E4%BB%96%E6%96%87%E7%8C%AE">
+            
+                    
+                    A.7 其他文献
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.8" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a8-%E7%AB%A0--%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE%E7%BC%96%E5%8F%B7%E6%98%A0%E5%B0%84">
+            
+                    
+                    A.8 章 ↔ 参考文献编号映射
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.9.9" data-path="chapters/appendix-references.html">
+            
+                <a href="chapters/appendix-references.html#a9-%E5%85%A8%E5%B1%80%E7%BC%96%E5%8F%B7%E7%9A%84%E8%A2%AB%E5%BC%95%E6%AC%A1%E6%95%B0%E4%B8%8E%E8%A2%AB%E5%BC%95%E7%AB%A0%E5%8F%B7">
+            
+                    
+                    A.9 全局编号的被引次数与被引章号
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html">
+            
+                    
+                    附录 B 度量与规则速查表
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.10.1" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b1-%E5%AD%A6%E6%9C%AF%E5%9F%BA%E7%BA%BF%E7%9A%84%E5%8D%81%E5%9B%9B%E4%B8%AA%E5%B8%B8%E9%87%8F">
+            
+                    
+                    B.1 学术基线的十四个常量
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b2-%E5%85%A8%E9%83%A8-105-%E4%B8%AA%E5%BA%A6%E9%87%8F-id">
+            
+                    
+                    B.2 全部 105 个度量 id
+            
+                </a>
+            
+
+            
+            <ul class="articles">
+                
+    
+        <li class="chapter " data-level="1.10.2.1" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b21-size-%E6%97%8F">
+            
+                    
+                    B.2.1 SIZE 族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.2" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b22-cohesion-%E6%97%8F">
+            
+                    
+                    B.2.2 COHESION 族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.3" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b23-coupling-%E6%97%8F">
+            
+                    
+                    B.2.3 COUPLING 族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.4" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b24-inheritance-%E6%97%8F">
+            
+                    
+                    B.2.4 INHERITANCE 族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.5" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b25-%E5%BD%A2%E6%80%81%E6%97%8F">
+            
+                    
+                    B.2.5 形态族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.6" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b26-%E5%85%B3%E7%B3%BB%E6%97%8F">
+            
+                    
+                    B.2.6 关系族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.7" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b27-%E8%B7%A8%E8%BF%87%E7%A8%8B%E6%97%8F">
+            
+                    
+                    B.2.7 跨过程族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.8" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b28-%E5%8C%85%E5%BD%A2%E6%80%81%E6%97%8F">
+            
+                    
+                    B.2.8 包形态族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.9" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b29-%E7%B3%BB%E7%BB%9F%E6%97%8F">
+            
+                    
+                    B.2.9 系统族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.10" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b210-%E7%B1%BB%E5%9E%8B%E6%A0%87%E8%AE%B0%E6%97%8F">
+            
+                    
+                    B.2.10 类型标记族
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.2.11" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b211-%E5%8F%AF%E8%A7%81%E6%80%A7%E6%97%8F">
+            
+                    
+                    B.2.11 可见性族
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.3" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b3-%E5%85%A8%E9%83%A8-29-%E6%9D%A1%E8%A7%84%E5%88%99">
+            
+                    
+                    B.3 全部 29 条规则
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.4" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b4-%E6%AF%8F%E6%9D%A1%E8%A7%84%E5%88%99%E7%9A%84%E5%87%BA%E5%A4%84%E4%B8%8E%E9%98%88%E5%80%BC%E5%87%BA%E5%A4%84">
+            
+                    
+                    B.4 每条规则的出处与阈值出处
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.5" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b5-%E5%90%84%E8%AF%AD%E8%A8%80%E8%A7%84%E5%88%99%E9%9B%86%E7%9A%84%E6%9D%A1%E6%95%B0">
+            
+                    
+                    B.5 各语言规则集的条数
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.6" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b6-%E8%B7%A8%E8%AF%AD%E8%A8%80%E5%88%A4%E6%8D%AE%E5%B7%AE%E5%BC%82%E5%85%A8%E8%A1%A8">
+            
+                    
+                    B.6 跨语言判据差异全表
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.7" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b7-%E8%B4%A8%E9%87%8F%E6%A8%A1%E5%9E%8B">
+            
+                    
+                    B.7 质量模型
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.10.8" data-path="chapters/appendix-lookup.html">
+            
+                <a href="chapters/appendix-lookup.html#b8-%E5%BA%A6%E9%87%8F%E7%BC%A9%E5%86%99%E4%B8%8E%E8%8B%B1%E6%96%87%E5%85%A8%E7%A7%B0%E5%AF%B9%E7%85%A7%E8%A1%A8">
+            
+                    
+                    B.8 度量缩写与英文全称对照表
+            
+                </a>
+            
+
+            
+        </li>
+    
+
+            </ul>
+            
+        </li>
+    
+
+    
+
+    <li class="divider"></li>
+
+    <li>
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            本书使用 HonKit 发布
+        </a>
+    </li>
+</ul>
+
+
+                </nav>
+            
+        
+    </div>
+
+    <div class="book-body">
+        
+            <div class="body-inner">
+                
+                    
+
+<div class="book-header" role="navigation">
+    
+
+    <!-- Title -->
+    <h1>
+        <i class="fa fa-circle-o-notch fa-spin"></i>
+        <a href="." >Introduction</a>
+    </h1>
+</div>
+
+
+
+
+                    <div class="page-wrapper" tabindex="-1" role="main">
+                        <div class="page-inner">
+                            
+<div id="book-search-results">
+    <div class="search-noresults">
+    
+                                <section class="normal markdown-section">
+                                
+                                <h1 id="可度量的软件架构">可度量的软件架构</h1>
+<blockquote>
+<p>原则、度量、坏味道与治理闭环——面向学生与一线工程师的教材兼参考书。</p>
+</blockquote>
+<p>从 Clean Code 与可信性出发，经由架构原则、软件度量、设计坏味道与治理，
+落到一个可以自动执行、可以复核、可以回归的架构分析实现。</p>
+<p>全书前五章是<strong>理论</strong>：每一章都独立于任何具体工具而成立，论证只依赖公开文献；
+第 6 章是这些理论的<strong>实现</strong>。</p>
+<h2 id="这本书怎么读">这本书怎么读</h2>
+<table>
+<thead>
+<tr>
+<th>你的情况</th>
+<th>建议路径</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>第一次系统接触这个领域</td>
+<td>按第 0 章到第 4 章顺读，它们不依赖任何具体工具</td>
+</tr>
+<tr>
+<td>已经在做架构评审</td>
+<td>查第 4 章的判据与表 4.3、第 5 章的基线与门禁</td>
+</tr>
+<tr>
+<td>想知道怎么落地</td>
+<td>第 6 章给出实现，第 6 章与附录 B 是配套工具的说明书</td>
+</tr>
+<tr>
+<td>只想找度量口径</td>
+<td>第 3 章与附录 B</td>
+</tr>
+</tbody></table>
+<p>全书分节目录见 <a href="SUMMARY.md">SUMMARY.md</a>。</p>
+<table>
+<thead>
+<tr>
+<th>章</th>
+<th>主题</th>
+<th>读完能带走的</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>第 0 章</td>
+<td>前言：评审结论为何难以复核</td>
+<td>一套可复核的论证要求与阅读路径</td>
+</tr>
+<tr>
+<td>第 1 章</td>
+<td>概念基础：Clean Code、可信性与架构</td>
+<td>三组概念的精确边界与它们之间的张力</td>
+</tr>
+<tr>
+<td>第 2 章</td>
+<td>架构原则、风格与质量属性</td>
+<td>原则的来源与各家口径；原则到可观测量的映射</td>
+</tr>
+<tr>
+<td>第 3 章</td>
+<td>软件度量：理论、口径与效度</td>
+<td>各度量族的口径、文献出处、学术分歧与效度论证</td>
+</tr>
+<tr>
+<td>第 4 章</td>
+<td>设计坏味道：目录、批判与诊断</td>
+<td>坏味道目录怎么用、几组实证结果、判据标定与处置绑定</td>
+</tr>
+<tr>
+<td>第 5 章</td>
+<td>架构演化、技术债与治理闭环</td>
+<td>演化成本、技术债的两本账、治理模式与门禁代价</td>
+</tr>
+<tr>
+<td>第 6 章</td>
+<td>架构分析度量的实现</td>
+<td>事实—量—据—权—证的构造；模型契约与基线工程</td>
+</tr>
+<tr>
+<td>附录 A</td>
+<td>参考文献总表</td>
+<td>全书合并去重后的 134 条文献</td>
+</tr>
+<tr>
+<td>附录 B</td>
+<td>度量与规则速查表</td>
+<td>实现侧的全量度量与规则台账</td>
+</tr>
+</tbody></table>
+<h2 id="许可协议">许可协议</h2>
+<p>本书采用 <strong><a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">知识共享 署名－非商业性使用 4.0 国际</a>（CC BY-NC 4.0）</strong> 许可发布。
+SPDX 标识：<code>CC-BY-NC-4.0</code>。可自由分享与改编，需保留署名、不得用于商业目的；改编后的版本须以相同协议发布。
+完整条款见仓库根目录的 <a href="https://github.com/maijun-sec/MeasurableSoftwareArchitectureBook/blob/main/LICENSE" target="_blank">LICENSE</a>。</p>
+
+                                
+                                </section>
+                            
+    </div>
+    <div class="search-results">
+        <div class="has-results">
+            
+            <h1 class="search-results-title"><span class='search-results-count'></span> results matching "<span class='search-query'></span>"</h1>
+            <ul class="search-results-list"></ul>
+            
+        </div>
+        <div class="no-results">
+            
+            <h1 class="search-results-title">No results matching "<span class='search-query'></span>"</h1>
+            
+        </div>
+    </div>
+</div>
+
+                        </div>
+                    </div>
+                
+            </div>
+
+            
+                
+                
+                <a href="chapters/ch00-preface.html" class="navigation navigation-next navigation-unique" aria-label="Next page: 第 0 章 前言">
+                    <i class="fa fa-angle-right"></i>
+                </a>
+                
+            
+        
+    </div>
+
+    
+    <script type="application/json" id="honkit-page-context">{"page":{"title":"Introduction","level":"1.1","depth":1,"next":{"title":"第 0 章 前言","level":"1.2","depth":1,"path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md","articles":[{"title":"0.1 架构评审的结论难以复核","level":"1.2.1","depth":2,"anchor":"#01-%E6%9E%B6%E6%9E%84%E8%AF%84%E5%AE%A1%E7%9A%84%E7%BB%93%E8%AE%BA%E9%9A%BE%E4%BB%A5%E5%A4%8D%E6%A0%B8","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#01-%E6%9E%B6%E6%9E%84%E8%AF%84%E5%AE%A1%E7%9A%84%E7%BB%93%E8%AE%BA%E9%9A%BE%E4%BB%A5%E5%A4%8D%E6%A0%B8","articles":[{"title":"0.1.1 「可度量」的适用范围与边界","level":"1.2.1.1","depth":3,"anchor":"#011-%E5%8F%AF%E5%BA%A6%E9%87%8F%E7%9A%84%E9%80%82%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E8%BE%B9%E7%95%8C","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#011-%E5%8F%AF%E5%BA%A6%E9%87%8F%E7%9A%84%E9%80%82%E7%94%A8%E8%8C%83%E5%9B%B4%E4%B8%8E%E8%BE%B9%E7%95%8C","articles":[]},{"title":"0.1.2 「可度量」的操作性定义","level":"1.2.1.2","depth":3,"anchor":"#012-%E5%8F%AF%E5%BA%A6%E9%87%8F%E7%9A%84%E6%93%8D%E4%BD%9C%E6%80%A7%E5%AE%9A%E4%B9%89","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#012-%E5%8F%AF%E5%BA%A6%E9%87%8F%E7%9A%84%E6%93%8D%E4%BD%9C%E6%80%A7%E5%AE%9A%E4%B9%89","articles":[]}]},{"title":"0.2 全书的论证路线","level":"1.2.2","depth":2,"anchor":"#02-%E5%85%A8%E4%B9%A6%E7%9A%84%E8%AE%BA%E8%AF%81%E8%B7%AF%E7%BA%BF","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#02-%E5%85%A8%E4%B9%A6%E7%9A%84%E8%AE%BA%E8%AF%81%E8%B7%AF%E7%BA%BF","articles":[{"title":"0.2.1 贯穿全书的三条纪律","level":"1.2.2.1","depth":3,"anchor":"#021-%E8%B4%AF%E7%A9%BF%E5%85%A8%E4%B9%A6%E7%9A%84%E4%B8%89%E6%9D%A1%E7%BA%AA%E5%BE%8B","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#021-%E8%B4%AF%E7%A9%BF%E5%85%A8%E4%B9%A6%E7%9A%84%E4%B8%89%E6%9D%A1%E7%BA%AA%E5%BE%8B","articles":[]},{"title":"0.2.2 证据链：一条告警如何逐环可查","level":"1.2.2.2","depth":3,"anchor":"#022-%E8%AF%81%E6%8D%AE%E9%93%BE%E4%B8%80%E6%9D%A1%E5%91%8A%E8%AD%A6%E5%A6%82%E4%BD%95%E9%80%90%E7%8E%AF%E5%8F%AF%E6%9F%A5","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#022-%E8%AF%81%E6%8D%AE%E9%93%BE%E4%B8%80%E6%9D%A1%E5%91%8A%E8%AD%A6%E5%A6%82%E4%BD%95%E9%80%90%E7%8E%AF%E5%8F%AF%E6%9F%A5","articles":[]},{"title":"0.2.3 工具的产出是提问，不是判决","level":"1.2.2.3","depth":3,"anchor":"#023-%E5%B7%A5%E5%85%B7%E7%9A%84%E4%BA%A7%E5%87%BA%E6%98%AF%E6%8F%90%E9%97%AE%E4%B8%8D%E6%98%AF%E5%88%A4%E5%86%B3","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#023-%E5%B7%A5%E5%85%B7%E7%9A%84%E4%BA%A7%E5%87%BA%E6%98%AF%E6%8F%90%E9%97%AE%E4%B8%8D%E6%98%AF%E5%88%A4%E5%86%B3","articles":[]}]},{"title":"0.3 三类读者与他们的关切","level":"1.2.3","depth":2,"anchor":"#03-%E4%B8%89%E7%B1%BB%E8%AF%BB%E8%80%85%E4%B8%8E%E4%BB%96%E4%BB%AC%E7%9A%84%E5%85%B3%E5%88%87","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#03-%E4%B8%89%E7%B1%BB%E8%AF%BB%E8%80%85%E4%B8%8E%E4%BB%96%E4%BB%AC%E7%9A%84%E5%85%B3%E5%88%87","articles":[{"title":"0.3.1 前置知识","level":"1.2.3.1","depth":3,"anchor":"#031-%E5%89%8D%E7%BD%AE%E7%9F%A5%E8%AF%86","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#031-%E5%89%8D%E7%BD%AE%E7%9F%A5%E8%AF%86","articles":[]},{"title":"0.3.2 三条阅读路径","level":"1.2.3.2","depth":3,"anchor":"#032-%E4%B8%89%E6%9D%A1%E9%98%85%E8%AF%BB%E8%B7%AF%E5%BE%84","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#032-%E4%B8%89%E6%9D%A1%E9%98%85%E8%AF%BB%E8%B7%AF%E5%BE%84","articles":[]}]},{"title":"0.4 配套实现的地位与使用方式","level":"1.2.4","depth":2,"anchor":"#04-%E9%85%8D%E5%A5%97%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%9C%B0%E4%BD%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#04-%E9%85%8D%E5%A5%97%E5%AE%9E%E7%8E%B0%E7%9A%84%E5%9C%B0%E4%BD%8D%E4%B8%8E%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F","articles":[{"title":"0.4.1 配套实现是什么","level":"1.2.4.1","depth":3,"anchor":"#041-%E9%85%8D%E5%A5%97%E5%AE%9E%E7%8E%B0%E6%98%AF%E4%BB%80%E4%B9%88","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#041-%E9%85%8D%E5%A5%97%E5%AE%9E%E7%8E%B0%E6%98%AF%E4%BB%80%E4%B9%88","articles":[]},{"title":"0.4.2 实现回答的三类问题","level":"1.2.4.2","depth":3,"anchor":"#042-%E5%AE%9E%E7%8E%B0%E5%9B%9E%E7%AD%94%E7%9A%84%E4%B8%89%E7%B1%BB%E9%97%AE%E9%A2%98","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#042-%E5%AE%9E%E7%8E%B0%E5%9B%9E%E7%AD%94%E7%9A%84%E4%B8%89%E7%B1%BB%E9%97%AE%E9%A2%98","articles":[]},{"title":"0.4.3 三条使用纪律","level":"1.2.4.3","depth":3,"anchor":"#043-%E4%B8%89%E6%9D%A1%E4%BD%BF%E7%94%A8%E7%BA%AA%E5%BE%8B","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#043-%E4%B8%89%E6%9D%A1%E4%BD%BF%E7%94%A8%E7%BA%AA%E5%BE%8B","articles":[]},{"title":"0.4.4 这类工具能回答什么、不能回答什么","level":"1.2.4.4","depth":3,"anchor":"#044-%E8%BF%99%E7%B1%BB%E5%B7%A5%E5%85%B7%E8%83%BD%E5%9B%9E%E7%AD%94%E4%BB%80%E4%B9%88%E4%B8%8D%E8%83%BD%E5%9B%9E%E7%AD%94%E4%BB%80%E4%B9%88","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#044-%E8%BF%99%E7%B1%BB%E5%B7%A5%E5%85%B7%E8%83%BD%E5%9B%9E%E7%AD%94%E4%BB%80%E4%B9%88%E4%B8%8D%E8%83%BD%E5%9B%9E%E7%AD%94%E4%BB%80%E4%B9%88","articles":[]}]},{"title":"0.5 如何读这本书","level":"1.2.5","depth":2,"anchor":"#05-%E5%A6%82%E4%BD%95%E8%AF%BB%E8%BF%99%E6%9C%AC%E4%B9%A6","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#05-%E5%A6%82%E4%BD%95%E8%AF%BB%E8%BF%99%E6%9C%AC%E4%B9%A6","articles":[{"title":"0.5.1 六章各自交付什么","level":"1.2.5.1","depth":3,"anchor":"#051-%E5%85%AD%E7%AB%A0%E5%90%84%E8%87%AA%E4%BA%A4%E4%BB%98%E4%BB%80%E4%B9%88","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#051-%E5%85%AD%E7%AB%A0%E5%90%84%E8%87%AA%E4%BA%A4%E4%BB%98%E4%BB%80%E4%B9%88","articles":[]},{"title":"0.5.2 代码、表格与引注的体例约定","level":"1.2.5.2","depth":3,"anchor":"#052-%E4%BB%A3%E7%A0%81%E8%A1%A8%E6%A0%BC%E4%B8%8E%E5%BC%95%E6%B3%A8%E7%9A%84%E4%BD%93%E4%BE%8B%E7%BA%A6%E5%AE%9A","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#052-%E4%BB%A3%E7%A0%81%E8%A1%A8%E6%A0%BC%E4%B8%8E%E5%BC%95%E6%B3%A8%E7%9A%84%E4%BD%93%E4%BE%8B%E7%BA%A6%E5%AE%9A","articles":[]},{"title":"0.5.3 本书的自我约束","level":"1.2.5.3","depth":3,"anchor":"#053-%E6%9C%AC%E4%B9%A6%E7%9A%84%E8%87%AA%E6%88%91%E7%BA%A6%E6%9D%9F","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#053-%E6%9C%AC%E4%B9%A6%E7%9A%84%E8%87%AA%E6%88%91%E7%BA%A6%E6%9D%9F","articles":[]},{"title":"0.5.4 如何复核本书的一条结论","level":"1.2.5.4","depth":3,"anchor":"#054-%E5%A6%82%E4%BD%95%E5%A4%8D%E6%A0%B8%E6%9C%AC%E4%B9%A6%E7%9A%84%E4%B8%80%E6%9D%A1%E7%BB%93%E8%AE%BA","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#054-%E5%A6%82%E4%BD%95%E5%A4%8D%E6%A0%B8%E6%9C%AC%E4%B9%A6%E7%9A%84%E4%B8%80%E6%9D%A1%E7%BB%93%E8%AE%BA","articles":[]}]},{"title":"0.6 参考文献","level":"1.2.6","depth":2,"anchor":"#06-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE","path":"chapters/ch00-preface.md","ref":"chapters/ch00-preface.md#06-%E5%8F%82%E8%80%83%E6%96%87%E7%8C%AE","articles":[]}]},"dir":"ltr"},"config":{"plugins":[],"root":".","styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"fontsettings":{"theme":"white","family":"sans","size":3},"pdf":{"toc":true,"pageNumbers":true,"fontSize":11,"paperSize":"a4","margin":{"right":62,"left":62,"top":56,"bottom":56}},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","author":"ArchAnalyzer 项目组","markdown":{},"pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{"name":"ArchAnalyzer"},"title":"可度量的软件架构","language":"zh-hans","gitbook":"*","description":"从 Clean Code 与可信性出发，经由软件度量、坏味道、架构原则与治理，落到可自动执行、可复核、可回归的架构分析实现。"},"file":{"path":"README.md","mtime":"2027-01-01T00:36:47.599Z","type":"markdown"},"gitbook":{"version":"8.1.0","time":"2027-01-01T00:39:56.409Z"},"basePath":".","book":{"language":""}}</script>
+</div>
+
+        
+    <noscript>
+        <link rel="stylesheet" href="gitbook/noscript.css">
+    </noscript>
+    
+    <script src="gitbook/boot.js"></script>
+    
+    <script src="gitbook/gitbook.js" defer></script>
+    <script src="gitbook/theme.js" defer></script>
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-search/search-engine.js" defer></script>
+        
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-search/search.js" defer></script>
+        
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-lunr/lunr.min.js" defer></script>
+        
+    
+        
+        <script src="gitbook/@honkit/honkit-plugin-lunr/search-lunr.js" defer></script>
+        
+    
+
+    </body>
+</html>
+
