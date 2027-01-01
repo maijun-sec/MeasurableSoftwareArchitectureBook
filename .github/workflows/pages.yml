@@ -40,6 +40,9 @@ jobs:
       - name: 构建静态站点到 site/
         run: npm run build
 
+      - name: 注入站点外壳（顶栏、本页目录、深浅色切换）
+        run: python3 tools/post_shell.py
+
       - uses: actions/configure-pages@v5
 
       - name: 上传 site/ 作为 Pages 制品

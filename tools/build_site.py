@@ -73,6 +73,19 @@ def check_svgs():
     return 1 if (bad or missing) else 0
 
 
+def shell():
+    """注入站点外壳（顶栏、本页目录、深浅色切换）。"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('post_shell', str(B / 'tools' / 'post_shell.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    n = 0
+    for p in sorted(SITE.rglob('*.html')):
+        mod.process(p)
+        n += 1
+    print('shell injected into %d pages' % n)
+
+
 if __name__ == '__main__':
     rc = build()
     if rc != 0:
@@ -80,4 +93,5 @@ if __name__ == '__main__':
         sys.exit(rc)
     rc = audit()
     rc = check_svgs() or rc
+    shell()
     sys.exit(rc)

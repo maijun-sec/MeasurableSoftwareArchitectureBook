@@ -1,425 +1,561 @@
 /* ==========================================================================
    《可度量的软件架构》站点样式
-   叠加在 HonKit 默认主题之上：纸张底色、宋体标题、印泥红强调、表格与图注规整。
+   现代文档站版式：白底、软灰侧栏、圆角卡片、深色代码块、固定顶栏、右侧目录。
+   强调色沿用印章红与青绿，与全书 17 张配图保持同一套配色。
    ========================================================================== */
 
 :root {
-  --ink:        #1f2328;
-  --ink-soft:   #4b525b;
-  --ink-faint:  #7c848e;
-  --paper:      #fbfaf7;
-  --paper-2:    #f4f1ea;
-  --paper-3:    #eeebe3;
-  --rule:       #e2ded4;
-  --rule-soft:  #eeebe4;
-  --accent:     #9c3d2e;
-  --accent-2:   #2f6f6b;
-  --accent-soft:#f7ece9;
-  --code-bg:    #f5f2ec;
-  --sans: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Hiragino Sans GB", sans-serif;
-  --serif: "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", "SimSun", Georgia, serif;
+  --bg:          #ffffff;
+  --bg-soft:     #f8fafc;
+  --bg-soft-2:   #f1f4f8;
+  --bg-code:     #0f172a;
+  --sidebar:     #f7f8fa;
+  --text:        #1f2937;
+  --text-soft:   #4b5563;
+  --text-faint:  #8b95a4;
+  --border:      #e5e7eb;
+  --border-soft: #eef1f5;
+  --accent:      #b0392a;
+  --accent-2:    #2f6f6b;
+  --accent-soft: #fdf1ee;
+  --teal-soft:   #eef5f4;
+  --shadow:      0 1px 2px rgba(16, 24, 40, .05), 0 8px 24px rgba(16, 24, 40, .06);
+  --shadow-sm:   0 1px 2px rgba(16, 24, 40, .05);
+  --radius:      10px;
+  --radius-sm:   7px;
+  --font: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Hiragino Sans GB", sans-serif;
   --mono: "Cascadia Mono", "JetBrains Mono", Consolas, "DejaVu Sans Mono", monospace;
+  --topbar-h: 58px;
 }
 
-/* ---------- 正文容器 ---------- */
-.book .book-body .page-wrapper .page-inner section.normal .markdown-section,
-.markdown-section {
-  color: var(--ink);
-  font-family: var(--sans);
-  font-size: 16.5px;
-  line-height: 1.95;
-  letter-spacing: .01em;
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
 }
 
-.book .book-body .page-wrapper .page-inner section.normal .markdown-section {
-  max-width: 44em;
-  padding: 0 22px 80px;
+/* ==========================================================================
+   固定顶栏（品牌、搜索、深浅色切换由 tools/post_shell.py 注入页头）
+   ========================================================================== */
+.book-header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: var(--topbar-h);
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 20px;
+  background: rgba(255, 255, 255, .88);
+  backdrop-filter: saturate(180%) blur(12px);
+  border-bottom: 1px solid var(--border);
 }
-
-.markdown-section p {
-  margin-bottom: 1.05em;
-  text-align: justify;
-  text-justify: inter-ideograph;
-  overflow-wrap: break-word;
-}
-
-/* 长链接无法断行时，两端对齐会把它前面的短行撑开 */
-.markdown-section p a,
-.markdown-section p strong a {
-  overflow-wrap: anywhere;
-  word-break: break-all;
-}
-
-.markdown-section strong {
+.book-header .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   font-weight: 700;
-  color: #23272c;
-}
-
-/* ---------- 标题 ---------- */
-.markdown-section h1 {
-  font-family: var(--serif);
-  font-size: 1.95em;
-  font-weight: 700;
-  letter-spacing: .02em;
-  line-height: 1.45;
-  margin: .2em 0 .9em;
-  padding-bottom: .45em;
-  border-bottom: 2px solid var(--accent);
-  color: #17191c;
-}
-
-.markdown-section h2 {
-  font-family: var(--serif);
-  font-size: 1.42em;
-  font-weight: 700;
-  line-height: 1.5;
-  margin: 1.9em 0 .75em;
-  padding-left: .55em;
-  border-left: 4px solid var(--accent-2);
-  color: #1c2025;
-}
-
-.markdown-section h3 {
-  font-size: 1.14em;
-  font-weight: 700;
-  line-height: 1.6;
-  margin: 1.7em 0 .6em;
-  color: #252a30;
-}
-
-.markdown-section h3::before {
-  content: "";
-  display: inline-block;
-  width: .32em;
-  height: .32em;
-  margin-right: .45em;
-  border-radius: 50%;
-  background: var(--accent);
-  vertical-align: .08em;
-}
-
-.markdown-section h4 {
-  font-size: 1.02em;
-  font-weight: 700;
-  margin: 1.4em 0 .5em;
-  color: var(--ink-soft);
-}
-
-/* ---------- 表格 ---------- */
-.markdown-section table {
-  width: 100%;
-  margin: 1.3em 0 1.5em;
-  font-size: .92em;
-  line-height: 1.65;
-  border-collapse: collapse;
-  border: 1px solid var(--rule);
-  border-radius: 6px;
-  overflow: hidden;
-}
-
-.markdown-section table th {
-  background: var(--paper-2);
-  color: #2b3036;
-  font-weight: 700;
-  text-align: left;
-  padding: .55em .75em;
-  border-bottom: 1.5px solid var(--rule);
+  font-size: 15px;
+  color: var(--text);
   white-space: nowrap;
 }
+.book-header .brand .logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #b0392a, #2f6f6b);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}
+.book-header .spacer { flex: 1; }
+.book-header .btn {
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--text-soft);
+  border-radius: 8px;
+  padding: 6px 11px;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+  transition: .15s;
+  line-height: 1.4;
+}
+.book-header .btn:hover { color: var(--accent); border-color: var(--accent); }
+.book-header .btn.icon { width: 34px; padding: 6px 0; text-align: center; font-weight: 700; }
+.book-header .searchbox { position: relative; width: 260px; }
+.book-header .searchbox input {
+  width: 100%;
+  padding: 7px 12px 7px 30px;
+  font-size: 13px;
+  font-family: inherit;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--text);
+}
+.book-header .searchbox input:focus {
+  outline: none;
+  border-color: var(--accent);
+  background: var(--bg);
+}
+.book-header .searchbox .ico {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-faint);
+  font-size: 13px;
+  pointer-events: none;
+}
 
+/* ==========================================================================
+   正文容器
+   ========================================================================== */
+.book .book-body {
+  top: var(--topbar-h);
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+.book .book-body .page-wrapper { padding-top: 0; }
+.book .book-body .page-wrapper .page-inner { padding: 0; }
+.book .book-body .page-wrapper .page-inner section.normal {
+  padding: 34px 40px 90px;
+  max-width: none;
+}
+.markdown-section {
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.85;
+  max-width: 44em;
+  margin: 0 auto;
+}
+.markdown-section p { margin: 12px 0; }
+.markdown-section ul, .markdown-section ol { padding-left: 24px; margin: 12px 0; }
+.markdown-section li { margin: 5px 0; }
+.markdown-section strong { font-weight: 700; color: #111827; }
+.markdown-section hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 34px 0;
+}
+
+/* ==========================================================================
+   标题
+   ========================================================================== */
+.markdown-section h1 {
+  font-family: var(--font);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -.3px;
+  line-height: 1.4;
+  margin: 0 0 22px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--accent);
+  color: var(--text);
+}
+.markdown-section h2 {
+  font-family: var(--font);
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -.2px;
+  margin: 46px 0 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+.markdown-section h3 {
+  font-family: var(--font);
+  font-size: 17.5px;
+  font-weight: 700;
+  margin: 30px 0 10px;
+  color: var(--text);
+}
+.markdown-section h3::before { content: none; }
+.markdown-section h4 {
+  font-size: 15.5px;
+  font-weight: 700;
+  margin: 22px 0 8px;
+  color: var(--text-soft);
+}
+
+/* ==========================================================================
+   表格
+   ========================================================================== */
+.markdown-section table {
+  width: 100%;
+  margin: 18px 0;
+  font-size: 14px;
+  line-height: 1.7;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--bg);
+}
+.markdown-section table th {
+  background: var(--bg-soft);
+  color: #111827;
+  font-weight: 700;
+  text-align: left;
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
 .markdown-section table td {
-  padding: .5em .75em;
-  border-bottom: 1px solid var(--rule-soft);
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border-soft);
   vertical-align: top;
 }
+.markdown-section table tbody tr:nth-child(even) { background: #fafbfc; }
+.markdown-section table tbody tr:last-child td { border-bottom: none; }
 
-.markdown-section table tbody tr:nth-child(even) {
-  background: #faf9f5;
-}
-
-.markdown-section table tbody tr:last-child td {
-  border-bottom: none;
-}
-
-/* ---------- 代码 ---------- */
-.markdown-section pre {
-  background: var(--code-bg);
-  border: 1px solid var(--rule);
-  border-left: 3px solid var(--accent-2);
-  border-radius: 7px;
-  padding: .9em 1.1em;
-  margin: 1.2em 0 1.5em;
-  font-family: var(--mono);
-  font-size: .88em;
-  line-height: 1.62;
-  color: #333941;
-  overflow-x: auto;
-}
-
+/* ==========================================================================
+   代码
+   ========================================================================== */
 .markdown-section code {
   font-family: var(--mono);
-  font-size: .88em;
-  color: #8c3b2a;
-  background: var(--paper-2);
-  padding: .1em .34em;
-  border-radius: 4px;
-}
-
-.markdown-section pre code {
-  color: inherit;
-  background: none;
-  padding: 0;
-  font-size: 1em;
-}
-
-/* ---------- 引用块（书中用作提示与组说明）---------- */
-.markdown-section blockquote {
-  margin: 1.2em 0 1.5em;
-  padding: .65em 1.1em;
-  background: #f1f6f5;
-  border-left: 3px solid var(--accent-2);
-  border-radius: 0 6px 6px 0;
-  color: var(--ink-soft);
-  font-size: .97em;
-}
-
-.markdown-section blockquote p:last-child {
-  margin-bottom: 0;
-}
-
-/* ---------- 图与图注 ---------- */
-.markdown-section figure.fig {
-  margin: 1.8em 0 1.9em;
-  text-align: center;
-}
-
-.markdown-section figure.fig img {
-  max-width: 100%;
-  border: 1px solid var(--rule);
-  border-radius: 8px;
-  background: #fff;
-  padding: 8px;
-}
-
-.markdown-section figure.fig figcaption {
-  margin-top: .6em;
-  font-size: .86em;
-  line-height: 1.6;
-  color: var(--ink-faint);
-  text-align: center;
-}
-
-.markdown-section figure.fig figcaption strong {
+  font-size: 13px;
+  background: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 1px 5px;
   color: var(--accent);
 }
-
-/* ---------- 列表与链接 ---------- */
-.markdown-section ul, .markdown-section ol {
-  padding-left: 1.4em;
-  margin-bottom: 1.05em;
+.markdown-section pre {
+  background: var(--bg-code);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  overflow-x: auto;
+  margin: 16px 0;
+  position: relative;
+}
+.markdown-section pre code {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: #e2e8f0;
+  font-size: 13px;
+  line-height: 1.65;
 }
 
-.markdown-section li {
-  margin-bottom: .3em;
+/* ==========================================================================
+   引用块
+   ========================================================================== */
+.markdown-section blockquote {
+  margin: 18px 0;
+  padding: 12px 16px;
+  border-left: 3px solid var(--accent-2);
+  background: var(--teal-soft);
+  border-radius: 0 8px 8px 0;
+  color: var(--text-soft);
 }
+.markdown-section blockquote p { margin: 4px 0; }
+.markdown-section blockquote strong { color: var(--text); }
 
+/* ==========================================================================
+   图与图注
+   ========================================================================== */
+.markdown-section figure.fig {
+  margin: 22px 0;
+  text-align: center;
+}
+.markdown-section figure.fig img {
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  padding: 10px;
+  box-shadow: var(--shadow-sm);
+}
+.markdown-section figure.fig figcaption {
+  margin-top: 9px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--text-faint);
+  text-align: center;
+}
+.markdown-section figure.fig figcaption strong { color: var(--accent); }
+
+/* ==========================================================================
+   链接
+   ========================================================================== */
 .markdown-section a {
   color: var(--accent);
   text-decoration: none;
-  border-bottom: 1px solid rgba(156, 61, 46, .3);
+  border-bottom: 1px solid rgba(176, 57, 42, .28);
 }
+.markdown-section a:hover { border-bottom-color: var(--accent); }
 
-.markdown-section a:hover {
-  border-bottom-color: var(--accent);
-}
-
-/* ---------- 侧栏目录 ---------- */
+/* ==========================================================================
+   侧栏目录
+   ========================================================================== */
 .book-summary {
-  background: #f7f5f0;
-  border-right: 1px solid var(--rule);
-  font-family: var(--sans);
+  background: var(--sidebar);
+  border-right: 1px solid var(--border);
+  font-family: var(--font);
+  top: var(--topbar-h);
+  bottom: 0;
+  padding-top: 10px;
 }
-
+.book-summary ul.summary { padding-left: 14px; }
 .book-summary ul.summary li a {
-  color: var(--ink-soft);
+  color: var(--text-soft);
   font-size: 13.5px;
+  padding: 3px 0;
+  border-bottom: none;
 }
-
+.book-summary ul.summary li a:hover { color: var(--accent); }
 .book-summary ul.summary li.active > a {
   color: var(--accent);
   font-weight: 600;
-  box-shadow: inset 2px 0 0 var(--accent);
+  box-shadow: none;
+}
+.book-summary #book-search-input {
+  padding: 6px 0 10px;
+  background: transparent;
+}
+.book-summary #book-search-input input {
+  width: calc(100% - 28px);
+  margin: 0 14px;
+  padding: 7px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
 }
 
-.book-summary ul.summary li a:hover {
+/* ==========================================================================
+   右侧本文目录（由 tools/post_shell.py 注入）
+   ========================================================================== */
+.page-toc {
+  position: fixed;
+  top: calc(var(--topbar-h) + 28px);
+  right: 20px;
+  width: 190px;
+  max-height: calc(100vh - var(--topbar-h) - 56px);
+  overflow-y: auto;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--text-faint);
+  border-left: 1px solid var(--border);
+  padding-left: 14px;
+}
+.page-toc .toc-title {
+  font-weight: 700;
+  color: var(--text-soft);
+  font-size: 11.5px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.page-toc a {
+  display: block;
+  color: var(--text-faint);
+  text-decoration: none;
+  padding: 2px 0;
+  border: none;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.page-toc a:hover { color: var(--accent); }
+.page-toc a.lv2 { padding-left: 10px; }
+.page-toc a.lv3 { padding-left: 22px; font-size: 12px; }
+@media (max-width: 1239px) { .page-toc { display: none; } }
+
+/* ==========================================================================
+   落地页组件
+   ========================================================================== */
+.landing-hero { max-width: 52em; margin: 0 0 30px; }
+.landing-hero .kicker {
+  display: inline-block;
+  margin: 0 0 14px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+.landing-hero h1 {
+  font-size: 40px;
+  font-weight: 800;
+  letter-spacing: -.6px;
+  line-height: 1.25;
+  margin: 0 0 14px;
+  padding: 0;
+  border: none;
+}
+.landing-hero .lead {
+  font-size: 16.5px;
+  color: var(--text-soft);
+  margin: 0 0 20px;
+  line-height: 1.8;
+}
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 20px;
+}
+.tag-row .tag {
+  padding: 4px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-soft);
+  color: var(--text-soft);
+  font-size: 12.5px;
+}
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 32px; }
+.cta {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none !important;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-soft);
+}
+.cta:hover { color: var(--accent); border-color: var(--accent); }
+.cta.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+.cta.primary:hover { color: #fff; opacity: .92; }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 0 0 34px;
+}
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  padding: 16px 18px;
+  box-shadow: var(--shadow-sm);
+}
+.card h3 {
+  font-size: 15.5px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  padding: 0;
+  color: var(--text);
+}
+.card p {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--text-soft);
+}
+.card a { color: var(--accent); text-decoration: none; border: none; }
+.card a:hover { text-decoration: underline; }
+
+.part-list { margin: 0 0 34px; }
+.part-list .part-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 26px 0 8px;
+}
+.part-list .part-title .count {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--text-faint);
+  margin-left: 8px;
+}
+.part-list ul { margin: 0; padding-left: 0; list-style: none; }
+.part-list ul li { margin: 5px 0; font-size: 15px; }
+.part-list ul li .num {
+  color: var(--text-faint);
+  margin-right: 10px;
+  font-size: 13px;
+  display: inline-block;
+  min-width: 18px;
+}
+.part-list ul li a {
+  color: var(--text);
+  border-bottom: 1px solid transparent;
+}
+.part-list ul li a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+body.is-landing .markdown-section { max-width: 1000px; }
+
+/* ==========================================================================
+   深色主题
+   ========================================================================== */
+[data-theme="dark"] {
+  --bg:          #0f172a;
+  --bg-soft:     #131c30;
+  --bg-soft-2:   #172033;
+  --bg-code:     #0b1120;
+  --sidebar:     #0b1220;
+  --text:        #e2e8f0;
+  --text-soft:   #9aa7bb;
+  --text-faint:  #6b7a90;
+  --border:      #1e293b;
+  --border-soft: #172033;
+  --accent:      #e08472;
+  --accent-2:    #6fb3ad;
+  --accent-soft: #2a1a17;
+  --teal-soft:   #132326;
+  --shadow:      0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .35);
+  --shadow-sm:   0 1px 2px rgba(0, 0, 0, .3);
+}
+[data-theme="dark"] .book-header { background: rgba(15, 23, 42, .88); }
+[data-theme="dark"] .markdown-section strong,
+[data-theme="dark"] .markdown-section h1,
+[data-theme="dark"] .markdown-section h2,
+[data-theme="dark"] .markdown-section h3 { color: #e8edf5; }
+[data-theme="dark"] .markdown-section code {
+  background: var(--bg-soft);
   color: var(--accent);
 }
+[data-theme="dark"] .markdown-section pre code { color: #e2e8f0; }
+[data-theme="dark"] .markdown-section table tbody tr:nth-child(even) { background: #121b2e; }
+[data-theme="dark"] .markdown-section table { background: transparent; }
+[data-theme="dark"] .markdown-section figure.fig img { border-color: var(--border); }
+[data-theme="dark"] .card { background: #121b2e; }
 
-/* ---------- 页眉（章名条） ---------- */
-.book-header {
-  background: rgba(251, 250, 247, .92);
-  border-bottom: 1px solid var(--rule);
-  backdrop-filter: saturate(160%) blur(8px);
-}
-
-.book-header h1 {
-  font-family: var(--serif);
-  font-weight: 700;
-  color: #1b1e22;
-}
-
-/* ---------- 打印（导出 PDF 时用） ---------- */
+/* ==========================================================================
+   打印
+   ========================================================================== */
 @media print {
-  .book-summary, .book-header, .navigation, .book-header .btn {
+  .book-header, .book-summary, .book-header, .navigation, .page-toc {
     display: none !important;
   }
-  .book .book-body .page-wrapper .page-inner section.normal .markdown-section {
+  .book .book-body .page-wrapper .page-inner section.normal {
     max-width: none;
     padding: 0;
-    font-size: 11pt;
   }
-  .markdown-section h1, .markdown-section h2, .markdown-section h3 {
-    break-after: avoid;
-  }
+  .markdown-section { max-width: none; }
   .markdown-section pre, .markdown-section table, .markdown-section figure.fig {
     break-inside: avoid;
   }
 }
 
-
-/* ==========================================================================
-   落地页封面
-   ========================================================================== */
-.markdown-section > h1:first-child {
-  font-size: 2.1em;
-  letter-spacing: .04em;
-  line-height: 1.32;
-  margin-top: .3em;
+.book-header .fa {
+  color: var(--text-soft);
+  font-size: 15px;
+  cursor: pointer;
+  margin-right: 6px;
 }
-
-.markdown-section .kicker {
-  margin: -.35em 0 1.25em;
-  padding-left: .72em;
-  border-left: 3px solid var(--accent-2);
-  font-size: .92em;
-  letter-spacing: .04em;
-  color: var(--ink-faint);
-}
-
-/* ==========================================================================
-   深色主题（跟随系统设置）
-   ========================================================================== */
-@media (prefers-color-scheme: dark) {
-  :root {
-    --ink:        #e4e2dc;
-    --ink-soft:   #b5b2ab;
-    --ink-faint:  #8a8780;
-    --paper:      #14171a;
-    --paper-2:    #1b1f23;
-    --paper-3:    #23282d;
-    --rule:       #2c3238;
-    --rule-soft:  #242a2f;
-    --accent:     #e08a76;
-    --accent-2:   #6fb3ad;
-    --accent-soft:#2b1e1a;
-    --code-bg:    #1b1f23;
-  }
-
-  html, body, .book, .book-body,
-  .book .book-body .page-wrapper,
-  .book .book-body .page-wrapper .page-inner,
-  .book .book-body .page-wrapper .page-inner section.normal {
-    background: var(--paper) !important;
-    color: var(--ink) !important;
-  }
-
-  .book-summary {
-    background: #171a1d !important;
-    border-right-color: var(--rule) !important;
-  }
-  .book-summary ul.summary li a { color: var(--ink-soft) !important; }
-  .book-summary ul.summary li.active > a { color: var(--accent) !important; }
-  .book-summary ul.summary li a:hover { color: var(--accent) !important; }
-  .book-summary input[type="search"] {
-    background: var(--paper-2) !important;
-    color: var(--ink) !important;
-    border-color: var(--rule) !important;
-  }
-  #book-search-input,
-  #book-search-input input,
-  .book-summary #book-search-input {
-    background: var(--paper-2) !important;
-    color: var(--ink) !important;
-    border-color: var(--rule) !important;
-  }
-
-  .book-header {
-    background: rgba(20, 23, 26, .93) !important;
-    border-bottom-color: var(--rule) !important;
-  }
-  .book-header h1 { color: #eceae4 !important; }
-  .book-header .btn { color: var(--ink-soft) !important; }
-
-  .markdown-section h1 { color: #eceae4 !important; border-bottom-color: var(--accent) !important; }
-  .markdown-section h2 { color: #e6e4de !important; border-left-color: var(--accent-2) !important; }
-  .markdown-section h3 { color: #e2e0da !important; }
-  .markdown-section h4 { color: var(--ink-soft) !important; }
-  .markdown-section strong { color: #f1efe9 !important; }
-  .markdown-section p, .markdown-section li { color: var(--ink) !important; }
-
-  .markdown-section code {
-    background: var(--paper-2) !important;
-    color: #e5a692 !important;
-  }
-  .markdown-section pre {
-    background: var(--code-bg) !important;
-    border-color: var(--rule) !important;
-    border-left-color: var(--accent-2) !important;
-    color: #d9d7d1 !important;
-  }
-  .markdown-section pre code { color: inherit !important; }
-
-  .markdown-section table { border-color: var(--rule) !important; }
-  .markdown-section table th {
-    background: var(--paper-2) !important;
-    color: #e9e7e1 !important;
-    border-bottom-color: var(--rule) !important;
-  }
-  .markdown-section table td {
-    background: transparent !important;
-    border-bottom-color: var(--rule-soft) !important;
-  }
-  .markdown-section table tbody tr,
-  .markdown-section table tbody tr:nth-child(odd) {
-    background: transparent !important;
-  }
-  .markdown-section table tbody tr:nth-child(even) { background: #191d21 !important; }
-
-  .markdown-section blockquote {
-    background: #16211f !important;
-    border-left-color: var(--accent-2) !important;
-    color: var(--ink-soft) !important;
-  }
-
-  .markdown-section figure.fig img {
-    border-color: var(--rule) !important;
-  }
-
-  .markdown-section a { color: var(--accent) !important; }
-  .markdown-section .kicker { color: var(--ink-faint) !important; }
-
-  .navigation .navigation-prev,
-  .navigation .navigation-next,
-  .navigation .navigation-prev:hover,
-  .navigation .navigation-next:hover {
-    color: var(--ink-soft) !important;
-    background: var(--paper) !important;
-  }
-  .navigation .navigation-prev:hover,
-  .navigation .navigation-next:hover { color: var(--accent) !important; }
-
-  .js-toolbar, .book-summary .book-header, .book-header .js-toolbar {
-    background: transparent !important;
-    color: var(--ink-soft) !important;
-  }
-}
+.book-header .fa:hover { color: var(--accent); }
+.book-header h1 { display: none; }
