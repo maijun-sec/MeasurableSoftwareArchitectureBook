@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="64" width="280" height="262" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="40" y="64" width="280" height="58" rx="10" fill="#9c3d2e"/>
+<rect x="40" y="106" width="280" height="16" fill="#9c3d2e"/>
+<text x="180.0" y="88.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">第一档</text>
+<text x="180.0" y="107.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">可由结构度量较好地逼近</text>
+<text x="58" y="152" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 可维护性：内聚、耦合、复杂度、</text>
+<text x="58" y="169" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">  依赖方向、封装面</text>
+<text x="58" y="186" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 可理解性：规模、嵌套深度、</text>
+<text x="58" y="203" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">  重复、命名一致性</text>
+<text x="58" y="220" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 可复用性：抽象度、接口使用情况、</text>
+<text x="58" y="237" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">  继承结构</text>
+<text x="58" y="254" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 可测试性：耦合度、依赖是否可替换、</text>
+<text x="58" y="271" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">  状态是否可隔离</text>
+<line x1="58" y1="286" x2="302" y2="286" stroke="#e2ded4" stroke-width="1"/>
+<text x="58" y="302" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">证据来源</text>
+<text x="302" y="302" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#1f2328" text-anchor="end" font-weight="600">静态度量</text>
+<rect x="350" y="64" width="280" height="262" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="350" y="64" width="280" height="58" rx="10" fill="#1f2328"/>
+<rect x="350" y="106" width="280" height="16" fill="#1f2328"/>
+<text x="490.0" y="88.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">第二档</text>
+<text x="490.0" y="107.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">部分可度量</text>
+<text x="368" y="152" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 性能：需要运行期观测；静态度量</text>
+<text x="368" y="169" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">  至多给出「可能的复杂度」</text>
+<text x="368" y="186" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 安全性：可部分依靠静态分析</text>
+<text x="368" y="203" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">  （依赖、读写全局状态、暴露面）</text>
+<text x="368" y="220" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">  最终取决于部署环境与信任边界</text>
+<line x1="368" y1="286" x2="612" y2="286" stroke="#e2ded4" stroke-width="1"/>
+<text x="368" y="302" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">证据来源</text>
+<text x="612" y="302" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#1f2328" text-anchor="end" font-weight="600">静态度量 ＋ 运行期观测</text>
+<rect x="660" y="64" width="280" height="262" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="660" y="64" width="280" height="58" rx="10" fill="#2f6f6b"/>
+<rect x="660" y="106" width="280" height="16" fill="#2f6f6b"/>
+<text x="800.0" y="88.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">第三档</text>
+<text x="800.0" y="107.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">基本不可由代码结构度量</text>
+<text x="678" y="152" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 可用性</text>
+<text x="678" y="169" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 部署性</text>
+<text x="678" y="186" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 可运维性</text>
+<text x="678" y="203" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">· 可观测性</text>
+<text x="678" y="220" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400"></text>
+<text x="678" y="237" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">这些属性描述运行与运维过程中的</text>
+<text x="678" y="254" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">表现，代码结构至多提供先验条件</text>
+<line x1="678" y1="286" x2="922" y2="286" stroke="#e2ded4" stroke-width="1"/>
+<text x="678" y="302" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">证据来源</text>
+<text x="922" y="302" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#1f2328" text-anchor="end" font-weight="600">运行与运维观测</text>
+<rect x="40" y="344" width="880" height="62" rx="7" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="480.0" y="370.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">第二、三档属性的名义不为一档度量提供背书：把一档指标支撑的结论写进「本系统高可用」，</text>
+<text x="480.0" y="389.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">是架构文档中最常见的一种不诚实。</text>
+</svg>

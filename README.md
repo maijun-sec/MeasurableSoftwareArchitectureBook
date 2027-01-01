@@ -15,21 +15,17 @@
 第 6 章是这些理论的**实现**，它说明的是「这样一套分析应当如何被构造出来」，
 而不是某个软件的说明书。
 
-## 协议
+## 许可协议
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](LICENSE)
 [![语言](https://img.shields.io/badge/language-%E4%B8%AD%E6%96%87-blue.svg)](book/)
 
-本书正文与配套图表采用 **[知识共享 署名－非商业性使用 4.0 国际](https://creativecommons.org/licenses/by-nc/4.0/)（CC BY-NC 4.0）** 许可发布，
-完整条款见 [LICENSE](LICENSE)。
+本作品采用 **[知识共享 署名-非商业性使用 4.0 国际（CC BY-NC 4.0）](LICENSE)** 协议发布。
+SPDX 标识：`CC-BY-NC-4.0`。
 
-可以自由分享与改编，需保留署名、不得用于商业目的；改编后的版本须以相同协议发布。
-
-```text
-SPDX-License-Identifier: CC-BY-NC-4.0
-```
-
-许可全文另见 [creativecommons.org/licenses/by-nc/4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt)。
+- **署名（Attribution）**：转载、改编或再分发本作品（含书稿、站点与配图）时，请注明作者与出处，并链接到本仓库。
+- **非商业性（NonCommercial）**：不得用于商业目的。
+- 协议全文见 [LICENSE](LICENSE)，也可在 <https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans> 查看中文版说明。
 
 ## 快速开始
 
@@ -85,7 +81,7 @@ SPDX-License-Identifier: CC-BY-NC-4.0
 | 第 6 章 | 架构分析度量的实现 | 事实—量—据—权—证的构造；模型契约与基线工程 |
 | 附录 A / B | 参考文献总表与度量规则速查表 | 全书合并后的文献总表；实现侧的全量速查 |
 
-全书正文约 19.5 万字（连同两个附录约 20.4 万），引注文献在附录 A 合并去重后为 134 条（去重键为「题名 + 年份 + 著者 + 文献类型」，同一文献的不同版次与不同文献的同名不同年分别列出）。
+全书正文约 19.5 万字（连同两个附录约 20.4 万），配图 17 张（全部由仓库内的脚本生成），引注文献在附录 A 合并去重后为 134 条（去重键为「题名 + 年份 + 著者 + 文献类型」，同一文献的不同版次与不同文献的同名不同年分别列出）。
 
 ## 内部工作区
 
@@ -131,9 +127,12 @@ book/            Markdown 源稿（GitBook 风格，HonKit 工程）
   README.md      站点首页
   book.json      站点配置
   chapters/      七章正文与两个附录
+  images/        17 张 SVG 配图（由 tools/ 下的脚本生成）
+  styles/        自定义主题样式表 website.css
 site/            构建好的静态站点（纯 HTML，入库并由 Actions 部署到 Pages）
 tools/
   build_site.py  站点构建与自检脚本
+  figures.py / figures_extra.py   配图生成脚本（SVG）
 .github/workflows/pages.yml   构建并发布静态站点到 GitHub Pages
 LICENSE          许可协议（CC BY-NC 4.0）
 ```

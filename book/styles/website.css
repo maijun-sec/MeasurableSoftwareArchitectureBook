@@ -1,0 +1,287 @@
+/* ==========================================================================
+   《可度量的软件架构》站点样式
+   叠加在 HonKit 默认主题之上：纸张底色、宋体标题、印泥红强调、表格与图注规整。
+   ========================================================================== */
+
+:root {
+  --ink:        #1f2328;
+  --ink-soft:   #4b525b;
+  --ink-faint:  #7c848e;
+  --paper:      #fbfaf7;
+  --paper-2:    #f4f1ea;
+  --paper-3:    #eeebe3;
+  --rule:       #e2ded4;
+  --rule-soft:  #eeebe4;
+  --accent:     #9c3d2e;
+  --accent-2:   #2f6f6b;
+  --accent-soft:#f7ece9;
+  --code-bg:    #f5f2ec;
+  --sans: "Segoe UI", "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Hiragino Sans GB", sans-serif;
+  --serif: "Songti SC", "Source Han Serif SC", "Noto Serif CJK SC", "SimSun", Georgia, serif;
+  --mono: "Cascadia Mono", "JetBrains Mono", Consolas, "DejaVu Sans Mono", monospace;
+}
+
+/* ---------- 正文容器 ---------- */
+.book .book-body .page-wrapper .page-inner section.normal .markdown-section,
+.markdown-section {
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16.5px;
+  line-height: 1.95;
+  letter-spacing: .01em;
+}
+
+.book .book-body .page-wrapper .page-inner section.normal .markdown-section {
+  max-width: 44em;
+  padding: 0 22px 80px;
+}
+
+.markdown-section p {
+  margin-bottom: 1.05em;
+  text-align: justify;
+  text-justify: inter-ideograph;
+  overflow-wrap: break-word;
+}
+
+/* 长链接无法断行时，两端对齐会把它前面的短行撑开 */
+.markdown-section p a,
+.markdown-section p strong a {
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.markdown-section strong {
+  font-weight: 700;
+  color: #23272c;
+}
+
+/* ---------- 标题 ---------- */
+.markdown-section h1 {
+  font-family: var(--serif);
+  font-size: 1.95em;
+  font-weight: 700;
+  letter-spacing: .02em;
+  line-height: 1.45;
+  margin: .2em 0 .9em;
+  padding-bottom: .45em;
+  border-bottom: 2px solid var(--accent);
+  color: #17191c;
+}
+
+.markdown-section h2 {
+  font-family: var(--serif);
+  font-size: 1.42em;
+  font-weight: 700;
+  line-height: 1.5;
+  margin: 1.9em 0 .75em;
+  padding-left: .55em;
+  border-left: 4px solid var(--accent-2);
+  color: #1c2025;
+}
+
+.markdown-section h3 {
+  font-size: 1.14em;
+  font-weight: 700;
+  line-height: 1.6;
+  margin: 1.7em 0 .6em;
+  color: #252a30;
+}
+
+.markdown-section h3::before {
+  content: "";
+  display: inline-block;
+  width: .32em;
+  height: .32em;
+  margin-right: .45em;
+  border-radius: 50%;
+  background: var(--accent);
+  vertical-align: .08em;
+}
+
+.markdown-section h4 {
+  font-size: 1.02em;
+  font-weight: 700;
+  margin: 1.4em 0 .5em;
+  color: var(--ink-soft);
+}
+
+/* ---------- 表格 ---------- */
+.markdown-section table {
+  width: 100%;
+  margin: 1.3em 0 1.5em;
+  font-size: .92em;
+  line-height: 1.65;
+  border-collapse: collapse;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.markdown-section table th {
+  background: var(--paper-2);
+  color: #2b3036;
+  font-weight: 700;
+  text-align: left;
+  padding: .55em .75em;
+  border-bottom: 1.5px solid var(--rule);
+  white-space: nowrap;
+}
+
+.markdown-section table td {
+  padding: .5em .75em;
+  border-bottom: 1px solid var(--rule-soft);
+  vertical-align: top;
+}
+
+.markdown-section table tbody tr:nth-child(even) {
+  background: #faf9f5;
+}
+
+.markdown-section table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ---------- 代码 ---------- */
+.markdown-section pre {
+  background: var(--code-bg);
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent-2);
+  border-radius: 7px;
+  padding: .9em 1.1em;
+  margin: 1.2em 0 1.5em;
+  font-family: var(--mono);
+  font-size: .88em;
+  line-height: 1.62;
+  color: #333941;
+  overflow-x: auto;
+}
+
+.markdown-section code {
+  font-family: var(--mono);
+  font-size: .88em;
+  color: #8c3b2a;
+  background: var(--paper-2);
+  padding: .1em .34em;
+  border-radius: 4px;
+}
+
+.markdown-section pre code {
+  color: inherit;
+  background: none;
+  padding: 0;
+  font-size: 1em;
+}
+
+/* ---------- 引用块（书中用作提示与组说明）---------- */
+.markdown-section blockquote {
+  margin: 1.2em 0 1.5em;
+  padding: .65em 1.1em;
+  background: #f1f6f5;
+  border-left: 3px solid var(--accent-2);
+  border-radius: 0 6px 6px 0;
+  color: var(--ink-soft);
+  font-size: .97em;
+}
+
+.markdown-section blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+/* ---------- 图与图注 ---------- */
+.markdown-section figure.fig {
+  margin: 1.8em 0 1.9em;
+  text-align: center;
+}
+
+.markdown-section figure.fig img {
+  max-width: 100%;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: #fff;
+  padding: 8px;
+}
+
+.markdown-section figure.fig figcaption {
+  margin-top: .6em;
+  font-size: .86em;
+  line-height: 1.6;
+  color: var(--ink-faint);
+  text-align: center;
+}
+
+.markdown-section figure.fig figcaption strong {
+  color: var(--accent);
+}
+
+/* ---------- 列表与链接 ---------- */
+.markdown-section ul, .markdown-section ol {
+  padding-left: 1.4em;
+  margin-bottom: 1.05em;
+}
+
+.markdown-section li {
+  margin-bottom: .3em;
+}
+
+.markdown-section a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(156, 61, 46, .3);
+}
+
+.markdown-section a:hover {
+  border-bottom-color: var(--accent);
+}
+
+/* ---------- 侧栏目录 ---------- */
+.book-summary {
+  background: #f7f5f0;
+  border-right: 1px solid var(--rule);
+  font-family: var(--sans);
+}
+
+.book-summary ul.summary li a {
+  color: var(--ink-soft);
+  font-size: 13.5px;
+}
+
+.book-summary ul.summary li.active > a {
+  color: var(--accent);
+  font-weight: 600;
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+.book-summary ul.summary li a:hover {
+  color: var(--accent);
+}
+
+/* ---------- 页眉（章名条） ---------- */
+.book-header {
+  background: rgba(251, 250, 247, .92);
+  border-bottom: 1px solid var(--rule);
+  backdrop-filter: saturate(160%) blur(8px);
+}
+
+.book-header h1 {
+  font-family: var(--serif);
+  font-weight: 700;
+  color: #1b1e22;
+}
+
+/* ---------- 打印（导出 PDF 时用） ---------- */
+@media print {
+  .book-summary, .book-header, .navigation, .book-header .btn {
+    display: none !important;
+  }
+  .book .book-body .page-wrapper .page-inner section.normal .markdown-section {
+    max-width: none;
+    padding: 0;
+    font-size: 11pt;
+  }
+  .markdown-section h1, .markdown-section h2, .markdown-section h3 {
+    break-after: avoid;
+  }
+  .markdown-section pre, .markdown-section table, .markdown-section figure.fig {
+    break-inside: avoid;
+  }
+}

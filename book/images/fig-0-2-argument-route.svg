@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 430" width="980" height="430" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="30" y="234" width="172" height="96" fill="#f5f2ec" stroke="#e2ded4" stroke-width="1"/>
+<rect x="216" y="184" width="172" height="146" fill="#f5f2ec" stroke="#e2ded4" stroke-width="1"/>
+<rect x="402" y="134" width="172" height="196" fill="#f5f2ec" stroke="#e2ded4" stroke-width="1"/>
+<rect x="588" y="84" width="172" height="246" fill="#f5f2ec" stroke="#e2ded4" stroke-width="1"/>
+<rect x="774" y="34" width="172" height="296" fill="#f5f2ec" stroke="#e2ded4" stroke-width="1"/>
+<rect x="30" y="234" width="172" height="96" rx="9" fill="#f7ece9" stroke="#9c3d2e" stroke-width="1.4"/>
+<text x="116.0" y="287.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="116.0" y="260" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13.5" fill="#1f2328" text-anchor="middle" font-weight="700">愿望</text>
+<text x="116.0" y="286" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">「干净」「可信」「可维护」</text>
+<text x="116.0" y="301" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">这些词各自指什么？</text>
+<text x="116.0" y="321" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#7c848e" text-anchor="middle" font-weight="400">第 1 章</text>
+<text x="209" y="252" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="20" fill="#7c848e" text-anchor="middle" font-weight="700">›</text>
+<rect x="216" y="184" width="172" height="96" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="302.0" y="237.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="302.0" y="210" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13.5" fill="#1f2328" text-anchor="middle" font-weight="700">结构</text>
+<text x="302.0" y="236" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">模块如何划分、依赖如何定向、</text>
+<text x="302.0" y="251" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">边界如何守住？</text>
+<text x="302.0" y="271" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#7c848e" text-anchor="middle" font-weight="400">第 2 章</text>
+<text x="395" y="202" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="20" fill="#7c848e" text-anchor="middle" font-weight="700">›</text>
+<rect x="402" y="134" width="172" height="96" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="488.0" y="187.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="488.0" y="160" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13.5" fill="#1f2328" text-anchor="middle" font-weight="700">量化</text>
+<text x="488.0" y="186" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">什么可以测、怎么测、</text>
+<text x="488.0" y="201" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">测出来的东西何时会骗人？</text>
+<text x="488.0" y="221" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#7c848e" text-anchor="middle" font-weight="400">第 3 章</text>
+<text x="581" y="152" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="20" fill="#7c848e" text-anchor="middle" font-weight="700">›</text>
+<rect x="588" y="84" width="172" height="96" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="674.0" y="137.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="674.0" y="110" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13.5" fill="#1f2328" text-anchor="middle" font-weight="700">判别</text>
+<text x="674.0" y="136" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">哪些组合构成一条缺陷？</text>
+<text x="674.0" y="151" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">缺陷有多严重？</text>
+<text x="674.0" y="171" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#7c848e" text-anchor="middle" font-weight="400">第 4 章</text>
+<text x="767" y="102" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="20" fill="#7c848e" text-anchor="middle" font-weight="700">›</text>
+<rect x="774" y="34" width="172" height="96" rx="9" fill="#eef4f3" stroke="#2f6f6b" stroke-width="1.4"/>
+<text x="860.0" y="87.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="860.0" y="60" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13.5" fill="#1f2328" text-anchor="middle" font-weight="700">制度与工具</text>
+<text x="860.0" y="86" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">如何标定、如何门禁、</text>
+<text x="860.0" y="101" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="middle" font-weight="400">如何防止指标被博弈？</text>
+<text x="860.0" y="121" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#7c848e" text-anchor="middle" font-weight="400">第 5、6 章</text>
+<rect x="30" y="348" width="920" height="60" rx="7" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="490.0" y="373.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">五段各自回答一个问题；把它们混在一起谈，是软件工程论述中最常见的失焦方式。</text>
+<text x="490.0" y="392.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">方向性：架构原则并不先于度量而存在，但只有被写成可判定形式的原则才配得上被检查。</text>
+</svg>

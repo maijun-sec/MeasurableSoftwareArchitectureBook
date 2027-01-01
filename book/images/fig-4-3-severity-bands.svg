@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 412" width="960" height="412" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="64" width="215" height="232" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="40" y="64" width="215" height="54" rx="10" fill="#e8d5cf"/>
+<rect x="40" y="102" width="215" height="16" fill="#e8d5cf"/>
+<text x="147.5" y="96.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">LOW　低</text>
+<text x="56" y="142" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">证据强度</text>
+<text x="56" y="164" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">形状可疑</text>
+<line x1="56" y1="192" x2="239" y2="192" stroke="#e2ded4" stroke-width="1"/>
+<text x="56" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">违反规模</text>
+<text x="239" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#1f2328" text-anchor="end" font-weight="600">小</text>
+<text x="56" y="240" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">潜在后果</text>
+<text x="239" y="240" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#1f2328" text-anchor="end" font-weight="600">有限</text>
+<text x="56" y="278" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10" fill="#7c848e" text-anchor="start" font-weight="400">分档不改变启发式的性质</text>
+<rect x="275" y="64" width="215" height="232" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="275" y="64" width="215" height="54" rx="10" fill="#d9aca2"/>
+<rect x="275" y="102" width="215" height="16" fill="#d9aca2"/>
+<text x="382.5" y="96.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">MEDIUM　中</text>
+<text x="291" y="142" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">证据强度</text>
+<text x="291" y="164" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">刚越线</text>
+<line x1="291" y1="192" x2="474" y2="192" stroke="#e2ded4" stroke-width="1"/>
+<text x="291" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">违反规模</text>
+<text x="474" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#1f2328" text-anchor="end" font-weight="600">中</text>
+<text x="291" y="240" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">潜在后果</text>
+<text x="474" y="240" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#1f2328" text-anchor="end" font-weight="600">有限</text>
+<text x="291" y="278" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10" fill="#7c848e" text-anchor="start" font-weight="400">分档不改变启发式的性质</text>
+<rect x="510" y="64" width="215" height="232" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="510" y="64" width="215" height="54" rx="10" fill="#c47f6e"/>
+<rect x="510" y="102" width="215" height="16" fill="#c47f6e"/>
+<text x="617.5" y="96.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">HIGH　高</text>
+<text x="526" y="142" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">证据强度</text>
+<text x="526" y="164" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">多个独立的可疑特征同时出现</text>
+<line x1="526" y1="192" x2="709" y2="192" stroke="#e2ded4" stroke-width="1"/>
+<text x="526" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">违反规模</text>
+<text x="709" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#1f2328" text-anchor="end" font-weight="600">大</text>
+<text x="526" y="240" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">潜在后果</text>
+<text x="709" y="240" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#1f2328" text-anchor="end" font-weight="600">较大</text>
+<text x="526" y="278" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10" fill="#7c848e" text-anchor="start" font-weight="400">分档不改变启发式的性质</text>
+<rect x="745" y="64" width="215" height="232" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="745" y="64" width="215" height="54" rx="10" fill="#9c3d2e"/>
+<rect x="745" y="102" width="215" height="16" fill="#9c3d2e"/>
+<text x="852.5" y="96.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">CRITICAL　致命</text>
+<text x="761" y="142" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">证据强度</text>
+<text x="761" y="164" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">同上，且违反规模显著</text>
+<line x1="761" y1="192" x2="944" y2="192" stroke="#e2ded4" stroke-width="1"/>
+<text x="761" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">违反规模</text>
+<text x="944" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#1f2328" text-anchor="end" font-weight="600">显著</text>
+<text x="761" y="240" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">潜在后果</text>
+<text x="944" y="240" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#1f2328" text-anchor="end" font-weight="600">严重</text>
+<text x="761" y="278" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10" fill="#7c848e" text-anchor="start" font-weight="400">分档不改变启发式的性质</text>
+<rect x="40" y="316" width="880" height="78" rx="7" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="480.0" y="341.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">排序原则是「单位代价所消除的风险」：排序分值 ＝ 严重度 ÷ 估计成本（改动面、回归风险、团队熟悉度）。</text>
+<text x="480.0" y="360.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">严重度只有与处置成本相乘才有意义：严重度不等于处置顺序——最低档往往最容易修，最高档往往最难修。</text>
+<text x="480.0" y="379.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">把严重度直接称作优先级，会丢掉排序所需的信息。</text>
+</svg>

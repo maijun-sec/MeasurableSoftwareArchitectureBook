@@ -48,9 +48,36 @@ def audit():
     return 1 if (dead or miss) else 0
 
 
+def check_svgs():
+    """校验书稿引用的每张图都存在、且是良构 XML。"""
+    import xml.etree.ElementTree as ET
+    root = Path(r'D:/workspace/archecture_analysis/book')
+    imgs = sorted((root / 'images').glob('*.svg')) if (root / 'images').exists() else []
+    bad = 0
+    for f in imgs:
+        try:
+            ET.parse(f)
+        except Exception as e:
+            bad += 1
+            print('  SVG_INVALID', f.name, e)
+    used = set()
+    for md in sorted((root / 'chapters').glob('*.md')):
+        for m in re.finditer(r'<img src="([^"]+)"', md.read_text(encoding='utf-8')):
+            used.add(m.group(1).split('/')[-1])
+    have = set(f.name for f in imgs)
+    missing = sorted(used - have)
+    unused = sorted(have - used)
+    print('svg_files=%d used=%d invalid=%d missing=%d unused=%s' % (len(imgs), len(used), bad, len(missing), unused))
+    for m in missing:
+        print('  MISSING', m)
+    return 1 if (bad or missing) else 0
+
+
 if __name__ == '__main__':
     rc = build()
     if rc != 0:
         print('BUILD FAILED rc=%d' % rc)
         sys.exit(rc)
-    sys.exit(audit())
+    rc = audit()
+    rc = check_svgs() or rc
+    sys.exit(rc)

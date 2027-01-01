@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 386" width="960" height="386" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="40" y="70" width="280" height="214" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="40" y="70" width="280" height="46" rx="10" fill="#9c3d2e"/>
+<rect x="40" y="100" width="280" height="16" fill="#9c3d2e"/>
+<text x="180.0" y="98.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700">可复算</text>
+<text x="58" y="142" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">含义</text>
+<text x="180.0" y="166" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#4b525b" text-anchor="middle" font-weight="400">给定同一份输入，两个人</text>
+<text x="180.0" y="185" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#4b525b" text-anchor="middle" font-weight="400">独立计算出同一个数</text>
+<text x="58" y="222" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">反例</text>
+<text x="180.0" y="246" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#9c3d2e" text-anchor="middle" font-weight="400">「代码质量分」，算法不公开</text>
+<rect x="350" y="70" width="280" height="214" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="350" y="70" width="280" height="46" rx="10" fill="#2f6f6b"/>
+<rect x="350" y="100" width="280" height="16" fill="#2f6f6b"/>
+<text x="490.0" y="98.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700">可比</text>
+<text x="368" y="142" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">含义</text>
+<text x="490.0" y="166" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#4b525b" text-anchor="middle" font-weight="400">同一项目、同一基线、</text>
+<text x="490.0" y="185" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#4b525b" text-anchor="middle" font-weight="400">同一质量模型、同一语言族</text>
+<text x="490.0" y="204" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#4b525b" text-anchor="middle" font-weight="400">之内才允许纵向比较</text>
+<text x="368" y="222" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">反例</text>
+<text x="490.0" y="246" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#9c3d2e" text-anchor="middle" font-weight="400">跨项目排名，或照另一个</text>
+<text x="490.0" y="265" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#9c3d2e" text-anchor="middle" font-weight="400">项目的分布设定绝对阈值</text>
+<rect x="660" y="70" width="280" height="214" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<rect x="660" y="70" width="280" height="46" rx="10" fill="#1f2328"/>
+<rect x="660" y="100" width="280" height="16" fill="#1f2328"/>
+<text x="800.0" y="98.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12.5" fill="#ffffff" text-anchor="middle" font-weight="700">可行动</text>
+<text x="678" y="142" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">含义</text>
+<text x="800.0" y="166" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#4b525b" text-anchor="middle" font-weight="400">超出阈值时，存在明确</text>
+<text x="800.0" y="185" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#4b525b" text-anchor="middle" font-weight="400">且代价可估的下一步</text>
+<text x="678" y="222" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#7c848e" text-anchor="start" font-weight="400">反例</text>
+<text x="800.0" y="246" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#9c3d2e" text-anchor="middle" font-weight="400">只有排名、没有诊断与</text>
+<text x="800.0" y="265" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#9c3d2e" text-anchor="middle" font-weight="400">处方的评分</text>
+<rect x="40" y="306" width="880" height="56" rx="7" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="480.0" y="329.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">三条都是必要条件：任何一条不成立，这个量就不该被叫作可度量，只能作为观察记录。</text>
+<text x="480.0" y="348.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">「可行动」这一条较少被讨论，但它决定了读数能不能导向具体动作。</text>
+</svg>

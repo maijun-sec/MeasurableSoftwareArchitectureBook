@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 480" width="980" height="480" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="415" y="60" width="150" height="52" rx="9" fill="#f7ece9" stroke="#9c3d2e" stroke-width="1.4"/>
+<text x="490.0" y="91.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">规模 Z</text>
+<rect x="180" y="182" width="160" height="52" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="260.0" y="213.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">某度量 X</text>
+<rect x="640" y="182" width="160" height="52" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="720.0" y="213.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14" fill="#1f2328" text-anchor="middle" font-weight="600">缺陷 Y</text>
+<path d="M 460 114 C 430 158, 350 148, 292 178" fill="none" stroke="#9c3d2e" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M 520 114 C 550 158, 630 148, 688 178" fill="none" stroke="#9c3d2e" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="344" y1="208" x2="636" y2="208" stroke="#4b525b" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="490" y="200" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#4b525b" text-anchor="middle" font-weight="400">观测到的相关</text>
+<text x="490" y="228" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#9c3d2e" text-anchor="middle" font-weight="400">可能完全由规模驱动</text>
+<text x="490" y="266" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12.5" fill="#1f2328" text-anchor="middle" font-weight="600">度量与缺陷相关，不等于度量解释缺陷。</text>
+<rect x="40" y="290" width="290" height="130" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<text x="56" y="318" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">共线</text>
+<text x="56" y="346" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">规模会同时推高成员数、复杂度、</text>
+<text x="56" y="362" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">耦合与继承深度；这些度量彼此高度</text>
+<text x="56" y="378" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">相关，联合判据会把同一份信息</text>
+<text x="56" y="394" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">重复计算。</text>
+<text x="56" y="412" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10" fill="#7c848e" text-anchor="start" font-weight="400">读数不可混比</text>
+<rect x="345" y="290" width="290" height="130" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<text x="361" y="318" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">控制路径一：归一化</text>
+<text x="361" y="346" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">把度量除以规模量。</text>
+<text x="361" y="362" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">只消除线性成分，不等价于</text>
+<text x="361" y="378" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">严格的控制。</text>
+<text x="361" y="412" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10" fill="#7c848e" text-anchor="start" font-weight="400">支持：这族度量的解释力多来自规模</text>
+<rect x="650" y="290" width="290" height="130" rx="10" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1.2"/>
+<text x="666" y="318" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">控制路径二：分层</text>
+<text x="666" y="346" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">按规模把样本分组，组内比较。</text>
+<text x="666" y="362" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#4b525b" text-anchor="start" font-weight="400">依赖分组本身的正确性。</text>
+<text x="666" y="412" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10" fill="#7c848e" text-anchor="start" font-weight="400">支持：结论只在组内成立</text>
+<rect x="40" y="436" width="900" height="42" rx="7" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="490.0" y="462.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">度量的价值在于它在控制规模之后还剩下什么。</text>
+</svg>

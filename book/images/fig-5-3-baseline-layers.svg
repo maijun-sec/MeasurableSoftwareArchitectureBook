@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 452" width="980" height="452" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="105.0" y="56" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12.5" fill="#1f2328" text-anchor="middle" font-weight="700">层</text>
+<text x="285.0" y="56" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12.5" fill="#1f2328" text-anchor="middle" font-weight="700">阈值来源</text>
+<text x="550.0" y="56" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12.5" fill="#1f2328" text-anchor="middle" font-weight="700">正确用途</text>
+<text x="820.0" y="56" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12.5" fill="#1f2328" text-anchor="middle" font-weight="700">典型误用</text>
+<rect x="40" y="76" width="900" height="84" rx="8" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1"/>
+<text x="56" y="106" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="700">学术基线</text>
+<text x="56" y="124" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="9.5" fill="#7c848e" text-anchor="start" font-weight="400">academic baseline</text>
+<text x="186" y="106" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#1f2328" text-anchor="start" font-weight="600">文献给定值</text>
+<text x="186" y="126" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="9.5" fill="#7c848e" text-anchor="start" font-weight="400">文献与经验研究中给出的常量</text>
+<text x="416" y="106" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="start" font-weight="400">看清项目的绝对水位，</text>
+<text x="416" y="123" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="start" font-weight="400">与外部经验对齐</text>
+<text x="716" y="106" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#9c3d2e" text-anchor="start" font-weight="400">把它当作不可协商的规范，</text>
+<text x="716" y="123" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#9c3d2e" text-anchor="start" font-weight="400">直接惩罚人</text>
+<rect x="40" y="168" width="900" height="84" rx="8" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="56" y="198" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="700">项目自适应基线</text>
+<text x="56" y="216" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="9.5" fill="#7c848e" text-anchor="start" font-weight="400">adaptive baseline</text>
+<text x="186" y="198" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#1f2328" text-anchor="start" font-weight="600">样本分位数</text>
+<text x="186" y="218" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="9.5" fill="#7c848e" text-anchor="start" font-weight="400">被测项目自身分布的分位数</text>
+<text x="416" y="198" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="start" font-weight="400">看清项目内部的相对结构，</text>
+<text x="416" y="215" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="start" font-weight="400">定位离群者</text>
+<text x="716" y="198" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#9c3d2e" text-anchor="start" font-weight="400">用它做唯一的判据，</text>
+<text x="716" y="215" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#9c3d2e" text-anchor="start" font-weight="400">从而看不见整体水位</text>
+<rect x="40" y="260" width="900" height="84" rx="8" fill="#fdfcfa" stroke="#e2ded4" stroke-width="1"/>
+<text x="56" y="290" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13.5" fill="#1f2328" text-anchor="start" font-weight="700">历史基线</text>
+<text x="56" y="308" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="9.5" fill="#7c848e" text-anchor="start" font-weight="400">historical baseline</text>
+<text x="186" y="290" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#1f2328" text-anchor="start" font-weight="600">样本分位数</text>
+<text x="186" y="310" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="9.5" fill="#7c848e" text-anchor="start" font-weight="400">团队自己积累的快照序列；</text>
+<text x="186" y="325" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="9.5" fill="#7c848e" text-anchor="start" font-weight="400">快照次数不足时属工具自定值</text>
+<text x="416" y="290" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="start" font-weight="400">看清变化，</text>
+<text x="416" y="307" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="start" font-weight="400">防止劣化</text>
+<text x="716" y="290" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#9c3d2e" text-anchor="start" font-weight="400">忽略阈值差异，</text>
+<text x="716" y="307" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#9c3d2e" text-anchor="start" font-weight="400">把阈值变化误读为代码变化</text>
+<line x1="170" y1="70" x2="170" y2="352" stroke="#e2ded4" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="400" y1="70" x2="400" y2="352" stroke="#e2ded4" stroke-width="1" stroke-dasharray="3 4"/>
+<line x1="700" y1="70" x2="700" y2="352" stroke="#e2ded4" stroke-width="1" stroke-dasharray="3 4"/>
+<rect x="40" y="362" width="900" height="72" rx="7" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="490.0" y="393.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">学术基线与自适应基线应当同时跑：只跑学术基线会得到一堆积告警，只跑自适应基线会得到一份「相对健康」的报告。</text>
+<text x="490.0" y="412.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">三层各自回答不同的问题，不可互相替代：把三者的读数混在一张表里排序，是本节最需要防的一种误用。</text>
+</svg>

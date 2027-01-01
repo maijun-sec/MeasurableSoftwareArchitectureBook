@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="50" y="80" width="300" height="110" rx="9" fill="#eef4f3" stroke="#2f6f6b" stroke-width="1.4"/>
+<text x="200.0" y="131.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#2f6f6b" text-anchor="middle" font-weight="600">结构账</text>
+<text x="200.0" y="150.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#2f6f6b" text-anchor="middle" font-weight="600">工具按判据扫出来的结构债</text>
+<text x="200.0" y="169.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#2f6f6b" text-anchor="middle" font-weight="600">可见：度量与告警</text>
+<rect x="50" y="220" width="300" height="110" rx="9" fill="#f7ece9" stroke="#9c3d2e" stroke-width="1.4"/>
+<text x="200.0" y="271.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#9c3d2e" text-anchor="middle" font-weight="600">决策账</text>
+<text x="200.0" y="290.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#9c3d2e" text-anchor="middle" font-weight="600">团队明知而承担的技术债</text>
+<text x="200.0" y="309.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#9c3d2e" text-anchor="middle" font-weight="600">不可见：意图与上下文</text>
+<rect x="610" y="150" width="300" height="110" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="760.0" y="201.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600">优先级模型</text>
+<text x="760.0" y="220.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600">两本账合并排序</text>
+<text x="760.0" y="239.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600">再决定处置与排期</text>
+<path d="M 350 135 C 470 135, 500 175, 610 185" fill="none" stroke="#2f6f6b" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M 350 275 C 470 275, 500 235, 610 225" fill="none" stroke="#9c3d2e" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="470" y="118" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#2f6f6b" text-anchor="middle" font-weight="400">结构债：可被静态分析指认</text>
+<text x="470" y="300" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#9c3d2e" text-anchor="middle" font-weight="400">技术债：明知故犯的捷径及其已知成本</text>
+<rect x="50" y="30" width="860" height="0" rx="7" fill="#ffffff" stroke="#e2ded4" stroke-width="1"/>
+
+</svg>

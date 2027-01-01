@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="60" y="88" width="180" height="96" rx="9" fill="#f7ece9" stroke="#9c3d2e" stroke-width="1.4"/>
+<text x="150.0" y="132.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#9c3d2e" text-anchor="middle" font-weight="600">坏味道条目</text>
+<text x="150.0" y="151.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#9c3d2e" text-anchor="middle" font-weight="600">说的是哪一类问题</text>
+<text x="150.0" y="210" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#7c848e" text-anchor="middle" font-weight="400">一个名字加一句征兆描述</text>
+<line x1="244" y1="136" x2="272" y2="136" stroke="#8a8f97" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="280" y="88" width="180" height="96" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="370.0" y="132.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600">判据</text>
+<text x="370.0" y="151.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600">在什么意义上算它</text>
+<text x="370.0" y="210" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#7c848e" text-anchor="middle" font-weight="400">可判定的形式化陈述</text>
+<line x1="464" y1="136" x2="492" y2="136" stroke="#8a8f97" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="500" y="88" width="180" height="96" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="590.0" y="132.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600">规则</text>
+<text x="590.0" y="151.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600">这条判据怎么执行</text>
+<text x="590.0" y="210" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#7c848e" text-anchor="middle" font-weight="400">判据绑定度量与阈值后的配置</text>
+<line x1="684" y1="136" x2="712" y2="136" stroke="#8a8f97" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="720" y="88" width="180" height="96" rx="9" fill="#eef4f3" stroke="#2f6f6b" stroke-width="1.4"/>
+<text x="810.0" y="132.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#2f6f6b" text-anchor="middle" font-weight="600">告警</text>
+<text x="810.0" y="151.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#2f6f6b" text-anchor="middle" font-weight="600">这一次命中了什么</text>
+<text x="810.0" y="210" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11.5" fill="#7c848e" text-anchor="middle" font-weight="400">某对象在某条判据下构成缺陷</text>
+<rect x="60" y="248" width="840" height="50" rx="7" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="480.0" y="278.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">四个词各有分工：条目给讨论的落点，判据给真假，规则给可执行形态，告警给一次输出。</text>
+</svg>

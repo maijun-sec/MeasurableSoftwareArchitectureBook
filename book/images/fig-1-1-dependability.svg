@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+<marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+  <path d="M0,1 L9,5 L0,9 z" fill="#8a8f97"/>
+</marker>
+</defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="60" y="62" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">一组属性</text>
+<rect x="60" y="76" width="190" height="100" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="155.0" y="131.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="155.0" y="104" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="700">可用性</text>
+<text x="155.0" y="128" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">availability</text>
+<text x="155.0" y="144" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">减少服务不可用的时间</text>
+<rect x="275" y="76" width="190" height="100" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="370.0" y="131.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="370.0" y="104" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="700">可靠性</text>
+<text x="370.0" y="128" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">reliability</text>
+<text x="370.0" y="144" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">减少进入错误状态的机会</text>
+<rect x="490" y="76" width="190" height="100" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="585.0" y="131.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="585.0" y="104" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="700">安全性</text>
+<text x="585.0" y="128" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">safety（≠ 信息安全）</text>
+<text x="585.0" y="144" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">不危及人身与财产</text>
+<rect x="705" y="76" width="190" height="100" rx="9" fill="#eef4f3" stroke="#2f6f6b" stroke-width="1.4"/>
+<text x="800.0" y="131.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="800.0" y="104" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="700">可维护性</text>
+<text x="800.0" y="128" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">maintainability</text>
+<text x="800.0" y="144" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">降低变更的代价</text>
+<text x="800" y="192" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="10.5" fill="#2f6f6b" text-anchor="middle" font-weight="400">本书承担的一维</text>
+<text x="60" y="212" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="13" fill="#1f2328" text-anchor="start" font-weight="700">四种手段</text>
+<rect x="60" y="226" width="190" height="100" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="155.0" y="281.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="155.0" y="254" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="700">故障预防</text>
+<text x="155.0" y="278" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">fault avoidance</text>
+<text x="155.0" y="294" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">把易变部分关在抽象之后</text>
+<rect x="275" y="226" width="190" height="100" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="370.0" y="281.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="370.0" y="254" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="700">故障容错</text>
+<text x="370.0" y="278" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">fault tolerance</text>
+<text x="370.0" y="294" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">隔离边界、降级路径</text>
+<rect x="490" y="226" width="190" height="100" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="585.0" y="281.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="585.0" y="254" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="700">故障移除</text>
+<text x="585.0" y="278" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">fault removal</text>
+<text x="585.0" y="294" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">验证与修错</text>
+<rect x="705" y="226" width="190" height="100" rx="9" fill="#ffffff" stroke="#e2ded4" stroke-width="1.4"/>
+<text x="800.0" y="281.0" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="800.0" y="254" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="14.5" fill="#1f2328" text-anchor="middle" font-weight="700">故障预测</text>
+<text x="800.0" y="278" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">fault prediction</text>
+<text x="800.0" y="294" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="11" fill="#4b525b" text-anchor="middle" font-weight="400">提前安排变更窗口</text>
+<rect x="60" y="344" width="840" height="72" rx="7" fill="#faf8f3" stroke="#e2ded4" stroke-width="1"/>
+<text x="480.0" y="375.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">属性与手段是两套划分：前者说系统具备什么，后者说实现靠什么手段做到。</text>
+<text x="480.0" y="394.5" font-family='"Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Hiragino Sans GB",sans-serif' font-size="12" fill="#4b525b" text-anchor="middle" font-weight="400">把可维护性列进属性集，是因为系统不能被修改，就不能被修复——可维护性是其余三个属性的放大器。</text>
+</svg>
