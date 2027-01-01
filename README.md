@@ -22,6 +22,12 @@
 
 可以自由分享与改编，需保留署名、不得用于商业目的；改编后的版本须以相同协议发布。
 
+```text
+SPDX-License-Identifier: CC-BY-NC-4.0
+```
+
+许可全文另见 [creativecommons.org/licenses/by-nc/4.0](https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt)。
+
 ## 这本书要处理的问题
 
 本书把「架构好不好」这个长期依赖直觉与口味的判断，拆成一串可以被测量、被复核、被回归的量，
