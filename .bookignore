@@ -1,0 +1,8 @@
+node_modules
+_book
+package.json
+package-lock.json
+.work
+写作规范与素材索引.md
+*.tmp.bookignore
+book-source.zip

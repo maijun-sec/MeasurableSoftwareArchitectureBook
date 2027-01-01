@@ -1,0 +1,14 @@
+{
+  "name": "archanalyzer-book",
+  "version": "1.0.0",
+  "description": "可度量的软件架构：原则、度量、坏味道与治理闭环，以及一个可自动执行、可复核的架构分析实现",
+  "private": true,
+  "scripts": {
+    "book": "honkit serve",
+    "build": "honkit build",
+    "pdf": "honkit pdf"
+  },
+  "devDependencies": {
+    "honkit": "^8.1.0"
+  }
+}
