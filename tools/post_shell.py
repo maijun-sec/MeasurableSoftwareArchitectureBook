@@ -61,7 +61,7 @@ SCRIPT = (
 
 def strip_old(html):
     html = re.sub(r'<div class="brand" data-msa-shell>.*?</button>', '', html, flags=re.S)
-    html = re.sub(r'<div class="page-toc" data-msa-shell>.*?</div>\s*</div>', '', html, flags=re.S)
+    html = re.sub(r'<div class="page-toc" data-msa-shell>.*?</div>', '', html, flags=re.S)
     html = re.sub(r'<script data-msa-shell>.*?</script>', '', html, flags=re.S)
     return html
 
