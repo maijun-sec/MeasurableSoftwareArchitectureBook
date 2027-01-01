@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-B = Path(r'D:/workspace/archecture_analysis')
+B = Path(__file__).resolve().parent.parent
 SITE = B / 'site'
 MARK = 'data-msa-shell'
 

@@ -5396,6 +5396,7 @@
 
 <div class="book-header" role="navigation">
 <div class="brand" data-msa-shell><span class="logo">MS</span><span>可度量的软件架构</span></div><div class="spacer" data-msa-shell></div><div class="searchbox" data-msa-shell><span class="ico">&#9906;</span><input type="search" id="msa-search" placeholder="搜索全书内容…" aria-label="搜索全书内容"></div><button class="btn icon" id="msa-theme" title="切换深浅色" data-msa-shell>&#9681;</button>
+
     
 
     <!-- Title -->
@@ -6239,6 +6240,62 @@ index    = 1000 × total / LOC       // 以规模因子归一化，得到可跨�
     
 
     <div class="page-toc" data-msa-shell>
+<p class="toc-title">本页目录</p>
+<a class="lv2" href="#21-架构原则的两种来源">2.1 架构原则的两种来源</a>
+<a class="lv3" href="#211-两支来源共同的前提规范性主张与描述性主张">2.1.1 两支来源共同的前提：规范性主张与描述性主张</a>
+<a class="lv3" href="#212-两支来源经验性原则与可判定的形式化原则">2.1.2 两支来源：经验性原则与可判定的形式化原则</a>
+<a class="lv3" href="#213-一条原则的可证伪性">2.1.3 一条原则的可证伪性</a>
+<a class="lv3" href="#214-可检查性鸿沟的三个组成部分">2.1.4 可检查性鸿沟的三个组成部分</a>
+<a class="lv3" href="#215-难以形式化的三类原则及其理由">2.1.5 难以形式化的三类原则及其理由</a>
+<a class="lv3" href="#216-原则可观测量与判据形态">2.1.6 原则、可观测量与判据形态</a>
+<a class="lv3" href="#217-小结">2.1.7 小结</a>
+<a class="lv2" href="#22-模块化原则信息隐藏与-parnas-的判据">2.2 模块化原则：信息隐藏与 Parnas 的判据</a>
+<a class="lv3" href="#221-parnas-1972作为判据的信息隐藏">2.2.1 Parnas 1972：作为判据的信息隐藏</a>
+<a class="lv3" href="#222-parnas-1976对-1972-判据的修正与澄清">2.2.2 Parnas 1976：对 1972 判据的修正与澄清</a>
+<a class="lv3" href="#223-与-brooks-1987-年的对接偶然复杂性与本质复杂性">2.2.3 与 Brooks 1987 年的对接：偶然复杂性与本质复杂性</a>
+<a class="lv3" href="#224-包设计三原则">2.2.4 包设计三原则</a>
+<a class="lv3" href="#225-信息隐藏在现代语言中的形态与代价">2.2.5 信息隐藏在现代语言中的形态与代价</a>
+<a class="lv3" href="#226-小结">2.2.6 小结</a>
+<a class="lv2" href="#23-依赖原则sdpsap-与依赖倒置">2.3 依赖原则：SDP、SAP 与依赖倒置</a>
+<a class="lv3" href="#231-martin-的包依赖几何与主序列">2.3.1 Martin 的包依赖几何与主序列</a>
+<a class="lv3" href="#232-容差为何必要">2.3.2 容差为何必要</a>
+<a class="lv3" href="#233-sdp-与依赖倒置的关系">2.3.3 SDP 与依赖倒置的关系</a>
+<a class="lv3" href="#234-接口与实现分离的语义后果">2.3.4 接口与实现分离的语义后果</a>
+<a class="lv3" href="#235-关于-martin-原则体系的几种评价">2.3.5 关于 Martin 原则体系的几种评价</a>
+<a class="lv3" href="#236-小结">2.3.6 小结</a>
+<a class="lv2" href="#24-面向对象设计原则与启发式">2.4 面向对象设计原则与启发式</a>
+<a class="lv3" href="#241-solid-五条精确陈述误读与代价">2.4.1 SOLID 五条：精确陈述、误读与代价</a>
+<a class="lv3" href="#242-里氏替换原则的技术表述">2.4.2 里氏替换原则的技术表述</a>
+<a class="lv3" href="#243-grasp把职责分配问题问出来">2.4.3 GRASP：把职责分配问题问出来</a>
+<a class="lv3" href="#244-riel-启发式把原则变成提问清单">2.4.4 Riel 启发式：把原则变成提问清单</a>
+<a class="lv3" href="#245-fowler-的坏味道目录原则的反向索引">2.4.5 Fowler 的坏味道目录：原则的反向索引</a>
+<a class="lv3" href="#246-原则冲突与几种处理办法">2.4.6 原则冲突与几种处理办法</a>
+<a class="lv3" href="#247-小结">2.4.7 小结</a>
+<a class="lv2" href="#25-架构风格与模式">2.5 架构风格与模式</a>
+<a class="lv3" href="#251-风格模式与重构手法分别指什么">2.5.1 风格、模式与重构手法分别指什么</a>
+<a class="lv3" href="#252-风格的依赖拓扑特征">2.5.2 风格的依赖拓扑特征</a>
+<a class="lv3" href="#253-风格分类学的几种不同评价">2.5.3 风格分类学的几种不同评价</a>
+<a class="lv3" href="#254-模块化单体与服务化用变化轴与耦合隔离来讨论">2.5.4 模块化单体与服务化：用变化轴与耦合隔离来讨论</a>
+<a class="lv3" href="#255-风格与模式在现代实践中的位置">2.5.5 风格与模式在现代实践中的位置</a>
+<a class="lv3" href="#256-小结">2.5.6 小结</a>
+<a class="lv2" href="#26-质量属性与架构策略">2.6 质量属性与架构策略</a>
+<a class="lv3" href="#261-质量属性场景与策略分别指什么">2.6.1 质量属性、场景与策略分别指什么</a>
+<a class="lv3" href="#262-质量模型的几种来源">2.6.2 质量模型的几种来源</a>
+<a class="lv3" href="#263-属性的可度量性哪些能从结构逼近哪些不能">2.6.3 属性的可度量性：哪些能从结构逼近，哪些不能</a>
+<a class="lv3" href="#264-属性之间的权衡">2.6.4 属性之间的权衡</a>
+<a class="lv3" href="#265-把多个属性折算为一个综合分数代价与几种读法">2.6.5 把多个属性折算为一个综合分数：代价与几种读法</a>
+<a class="lv3" href="#266-小结">2.6.6 小结</a>
+<a class="lv2" href="#27-架构决策的记录与验证">2.7 架构决策的记录与验证</a>
+<a class="lv3" href="#271-架构知识的三类及其存放方式">2.7.1 架构知识的三类及其存放方式</a>
+<a class="lv3" href="#272-架构决策记录记录什么">2.7.2 架构决策记录：记录什么</a>
+<a class="lv3" href="#273-架构描述语言">2.7.3 架构描述语言</a>
+<a class="lv3" href="#274-验证的几种做法与自动检查">2.7.4 验证的几种做法与自动检查</a>
+<a class="lv3" href="#275-从决策到原则到可观测后果">2.7.5 从决策到原则到可观测后果</a>
+<a class="lv3" href="#276-小结">2.7.6 小结</a>
+<a class="lv2" href="#28-参考文献">2.8 参考文献</a>
+</div>
+
+<div class="page-toc" data-msa-shell>
 <p class="toc-title">本页目录</p>
 <a class="lv2" href="#21-架构原则的两种来源">2.1 架构原则的两种来源</a>
 <a class="lv3" href="#211-两支来源共同的前提规范性主张与描述性主张">2.1.1 两支来源共同的前提：规范性主张与描述性主张</a>

@@ -5394,6 +5394,7 @@
 
 <div class="book-header" role="navigation">
 <div class="brand" data-msa-shell><span class="logo">MS</span><span>可度量的软件架构</span></div><div class="spacer" data-msa-shell></div><div class="searchbox" data-msa-shell><span class="ico">&#9906;</span><input type="search" id="msa-search" placeholder="搜索全书内容…" aria-label="搜索全书内容"></div><button class="btn icon" id="msa-theme" title="切换深浅色" data-msa-shell>&#9681;</button>
+
     
 
     <!-- Title -->
@@ -5536,7 +5537,8 @@
         
     
 
-    <script data-msa-shell>(function () {  var root = document.documentElement;  var btn = document.getElementById("msa-theme");  var saved = null;  try { saved = localStorage.getItem("msa-theme"); } catch (e) { saved = null; }  if (!saved && window.matchMedia      && window.matchMedia("(prefers-color-scheme: dark)").matches) {    saved = "dark";  }  if (saved) { root.setAttribute("data-theme", saved); }  if (btn) {    btn.addEventListener("click", function () {      var cur = root.getAttribute("data-theme");      var next = cur === "dark" ? "light" : "dark";      root.setAttribute("data-theme", next);      try { localStorage.setItem("msa-theme", next); } catch (e) {}    });  }  var box = document.getElementById("msa-search");  var target = document.querySelector("#book-search-input input");  if (box && target) {    box.addEventListener("input", function () {      target.value = box.value;      target.dispatchEvent(new Event("input", { bubbles: true }));      target.dispatchEvent(new KeyboardEvent("keyup", { bubbles: true }));      target.focus();    });  }})();</script>
+    
+<script data-msa-shell>(function () {  var root = document.documentElement;  var btn = document.getElementById("msa-theme");  var saved = null;  try { saved = localStorage.getItem("msa-theme"); } catch (e) { saved = null; }  if (!saved && window.matchMedia      && window.matchMedia("(prefers-color-scheme: dark)").matches) {    saved = "dark";  }  if (saved) { root.setAttribute("data-theme", saved); }  if (btn) {    btn.addEventListener("click", function () {      var cur = root.getAttribute("data-theme");      var next = cur === "dark" ? "light" : "dark";      root.setAttribute("data-theme", next);      try { localStorage.setItem("msa-theme", next); } catch (e) {}    });  }  var box = document.getElementById("msa-search");  var target = document.querySelector("#book-search-input input");  if (box && target) {    box.addEventListener("input", function () {      target.value = box.value;      target.dispatchEvent(new Event("input", { bubbles: true }));      target.dispatchEvent(new KeyboardEvent("keyup", { bubbles: true }));      target.focus();    });  }})();</script>
 </body>
 </html>
 

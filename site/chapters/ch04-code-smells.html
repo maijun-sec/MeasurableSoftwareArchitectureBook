@@ -5396,6 +5396,7 @@
 
 <div class="book-header" role="navigation">
 <div class="brand" data-msa-shell><span class="logo">MS</span><span>可度量的软件架构</span></div><div class="spacer" data-msa-shell></div><div class="searchbox" data-msa-shell><span class="ico">&#9906;</span><input type="search" id="msa-search" placeholder="搜索全书内容…" aria-label="搜索全书内容"></div><button class="btn icon" id="msa-theme" title="切换深浅色" data-msa-shell>&#9681;</button>
+
     
 
     <!-- Title -->
@@ -6668,6 +6669,92 @@
     
 
     <div class="page-toc" data-msa-shell>
+<p class="toc-title">本页目录</p>
+<a class="lv2" href="#41-坏味道目录一份清单是怎么长出来的">4.1 坏味道目录：一份清单是怎么长出来的</a>
+<a class="lv3" href="#411-坏味道是什么">4.1.1 坏味道是什么</a>
+<a class="lv3" href="#412-一条坏味道要能被判定还缺三样东西">4.1.2 一条坏味道要能被判定，还缺三样东西</a>
+<a class="lv3" href="#413-判据规则与告警三个容易混的词">4.1.3 判据、规则与告警：三个容易混的词</a>
+<a class="lv3" href="#414-一份目录该有多大">4.1.4 一份目录该有多大</a>
+<a class="lv3" href="#415-本节要点">4.1.5 本节要点</a>
+<a class="lv2" href="#42-坏味道有多可信">4.2 坏味道有多可信</a>
+<a class="lv3" href="#421-坏味道是启发式不是定理">4.2.1 坏味道是启发式，不是定理</a>
+<a class="lv3" href="#422-一条诊断要有判据处方和验收">4.2.2 一条诊断要有判据、处方和验收</a>
+<a class="lv3" href="#423-实证研究说了什么">4.2.3 实证研究说了什么</a>
+<a class="lv3" href="#424-判据有三种形态">4.2.4 判据有三种形态</a>
+<a class="lv3" href="#425-为什么要给严重度分档">4.2.5 为什么要给严重度分档</a>
+<a class="lv3" href="#426-目录不该管风格">4.2.6 目录不该管风格</a>
+<a class="lv3" href="#427-怎样检验一条判据">4.2.7 怎样检验一条判据</a>
+<a class="lv3" href="#428-本节要点">4.2.8 本节要点</a>
+<a class="lv2" href="#43-类级坏味道">4.3 类级坏味道</a>
+<a class="lv3" href="#431-上帝类god-class">4.3.1 上帝类（God Class）</a>
+<a class="lv3" href="#432-臃肿类blob-class">4.3.2 臃肿类（Blob Class）</a>
+<a class="lv3" href="#433-数据类data-class">4.3.3 数据类（Data Class）</a>
+<a class="lv3" href="#434-精神分裂的类schizophrenic-class">4.3.4 精神分裂的类（Schizophrenic Class）</a>
+<a class="lv3" href="#435-扭曲的层次distorted-hierarchy">4.3.5 扭曲的层次（Distorted Hierarchy）</a>
+<a class="lv3" href="#436-多余耦合unnecessary-coupling">4.3.6 多余耦合（Unnecessary Coupling）</a>
+<a class="lv3" href="#437-未充分利用的接口underutilized-interface">4.3.7 未充分利用的接口（Underutilized Interface）</a>
+<a class="lv3" href="#438-过度耦合excessive-coupling">4.3.8 过度耦合（Excessive Coupling）</a>
+<a class="lv3" href="#439-数据泥团data-clumps">4.3.9 数据泥团（Data Clumps）</a>
+<a class="lv3" href="#4310-被拒绝的继承refused-bequest">4.3.10 被拒绝的继承（Refused Bequest）</a>
+<a class="lv3" href="#4311-传统破坏者tradition-breaker">4.3.11 传统破坏者（Tradition Breaker）</a>
+<a class="lv3" href="#4312-中间人middle-man">4.3.12 中间人（Middle Man）</a>
+<a class="lv3" href="#4313-工具类utility-class">4.3.13 工具类（Utility Class）</a>
+<a class="lv3" href="#4314-重复代码duplicated-code">4.3.14 重复代码（Duplicated Code）</a>
+<a class="lv3" href="#4315-兄弟型重复significant-sibling-duplication">4.3.15 兄弟型重复（Significant Sibling Duplication）</a>
+<a class="lv3" href="#4316-发散式修改divergent-change">4.3.16 发散式修改（Divergent Change）</a>
+<a class="lv3" href="#4317-夸夸其谈的通用性speculative-generality">4.3.17 夸夸其谈的通用性（Speculative Generality）</a>
+<a class="lv3" href="#4318-霰弹式修改shotgun-surgery">4.3.18 霰弹式修改（Shotgun Surgery）</a>
+<a class="lv3" href="#4319-全局数据访问global-access-of-global-data简称-gagd">4.3.19 全局数据访问（Global Access of Global Data，简称 GAGD）</a>
+<a class="lv3" href="#4320-一条类上同时命中多条判据时怎么读">4.3.20 一条类上同时命中多条判据时怎么读</a>
+<a class="lv3" href="#4321-类级判据中的两条共同注意事项">4.3.21 类级判据中的两条共同注意事项</a>
+<a class="lv3" href="#4322-本节要点">4.3.22 本节要点</a>
+<a class="lv2" href="#44-方法级坏味道">4.4 方法级坏味道</a>
+<a class="lv3" href="#441-特性依恋feature-envy">4.4.1 特性依恋（Feature Envy）</a>
+<a class="lv3" href="#442-过度紧密耦合intensive-coupling">4.4.2 过度紧密耦合（Intensive Coupling）</a>
+<a class="lv3" href="#443-过长方法long-method">4.4.3 过长方法（Long Method）</a>
+<a class="lv3" href="#444-复杂方法complex-method">4.4.4 复杂方法（Complex Method）</a>
+<a class="lv3" href="#445-过长参数列表long-parameter-list">4.4.5 过长参数列表（Long Parameter List）</a>
+<a class="lv3" href="#446-过长的消息链message-chains">4.4.6 过长的消息链（Message Chains）</a>
+<a class="lv3" href="#447-过深的嵌套deep-nesting">4.4.7 过深的嵌套（Deep Nesting）</a>
+<a class="lv3" href="#448-方法级判据的组合效应">4.4.8 方法级判据的组合效应</a>
+<a class="lv3" href="#449-本节要点">4.4.9 本节要点</a>
+<a class="lv2" href="#45-包级与架构级坏味道">4.5 包级与架构级坏味道</a>
+<a class="lv3" href="#451-破坏稳定抽象原则sap-breaker">4.5.1 破坏稳定抽象原则（SAP Breaker）</a>
+<a class="lv3" href="#452-不稳定依赖unstable-dependencies">4.5.2 不稳定依赖（Unstable Dependencies）</a>
+<a class="lv3" href="#453-循环依赖cyclic-dependencies">4.5.3 循环依赖（Cyclic Dependencies）</a>
+<a class="lv3" href="#454-包级判据的分工与读图次序">4.5.4 包级判据的分工与读图次序</a>
+<a class="lv3" href="#455-包边界的口径依赖">4.5.5 包边界的口径依赖</a>
+<a class="lv3" href="#456-同一构念在不同层次的转译">4.5.6 同一构念在不同层次的转译</a>
+<a class="lv3" href="#457-本节要点">4.5.7 本节要点</a>
+<a class="lv2" href="#46-判据的标定与跨语言可移植性">4.6 判据的标定与跨语言可移植性</a>
+<a class="lv3" href="#461-判据的可移植性指的是什么">4.6.1 判据的可移植性指的是什么</a>
+<a class="lv3" href="#462-与判据相关的六类语言事实差异">4.6.2 与判据相关的六类语言事实差异</a>
+<a class="lv3" href="#463-语义层与形态层几种处置办法">4.6.3 语义层与形态层：几种处置办法</a>
+<a class="lv3" href="#464-阈值的语言相关性及其标定">4.6.4 阈值的语言相关性及其标定</a>
+<a class="lv3" href="#465-标定的五步操作顺序">4.6.5 标定的五步操作顺序</a>
+<a class="lv3" href="#466-工程化的边界">4.6.6 工程化的边界</a>
+<a class="lv3" href="#467-本节要点">4.6.7 本节要点</a>
+<a class="lv2" href="#47-从坏味道到重构手法">4.7 从坏味道到重构手法</a>
+<a class="lv3" href="#471-以度量的可观察变化作为验收标准">4.7.1 以度量的可观察变化作为验收标准</a>
+<a class="lv3" href="#472-对照表坏味道手法与预期度量变化">4.7.2 对照表：坏味道、手法与预期度量变化</a>
+<a class="lv3" href="#473-这条验收规则的四种局限">4.7.3 这条验收规则的四种局限</a>
+<a class="lv3" href="#474-成本与收益一次只改一个维度">4.7.4 成本与收益：一次只改一个维度</a>
+<a class="lv3" href="#475-处置的连带影响与检查清单">4.7.5 处置的连带影响与检查清单</a>
+<a class="lv3" href="#476-评审议程与工具的分工">4.7.6 评审议程与工具的分工</a>
+<a class="lv3" href="#477-批次的组织与成本估计">4.7.7 批次的组织与成本估计</a>
+<a class="lv3" href="#478-本节要点">4.7.8 本节要点</a>
+<a class="lv2" href="#48-本章要点与常见误区">4.8 本章要点与常见误区</a>
+<a class="lv2" href="#49-自测题">4.9 自测题</a>
+<a class="lv2" href="#410-参考文献与延伸阅读">4.10 参考文献与延伸阅读</a>
+<a class="lv3" href="#坏味道目录与重构手法">坏味道目录与重构手法</a>
+<a class="lv3" href="#判据规则与自动检测">判据、规则与自动检测</a>
+<a class="lv3" href="#度量与度量学">度量与度量学</a>
+<a class="lv3" href="#实证研究与工具评估">实证研究与工具评估</a>
+<a class="lv3" href="#架构原则与模块化">架构原则与模块化</a>
+<a class="lv3" href="#质量模型认证与工程实践">质量模型、认证与工程实践</a>
+</div>
+
+<div class="page-toc" data-msa-shell>
 <p class="toc-title">本页目录</p>
 <a class="lv2" href="#41-坏味道目录一份清单是怎么长出来的">4.1 坏味道目录：一份清单是怎么长出来的</a>
 <a class="lv3" href="#411-坏味道是什么">4.1.1 坏味道是什么</a>
