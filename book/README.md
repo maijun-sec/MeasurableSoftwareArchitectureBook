@@ -8,6 +8,9 @@
 全书前五章是**理论**：每一章都独立于任何具体工具而成立，论证只依赖公开文献；
 第 6 章是这些理论的**实现**。
 
+在线阅读：**https://maijun-sec.github.io/MeasurableSoftwareArchitectureBook/**
+（源稿在 [book/](https://github.com/maijun-sec/MeasurableSoftwareArchitectureBook/tree/main/book)）
+
 ## 这本书怎么读
 
 | 你的情况 | 建议路径 |
