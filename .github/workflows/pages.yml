@@ -6,8 +6,8 @@ on:
     paths:
       - 'book/**'
       - 'site/**'
-      - 'package.json'
-      - 'package-lock.json'
+      - 'tools/**'
+      - 'requirements.txt'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -29,19 +29,19 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: '22'
-          cache: npm
+          python-version: '3.11'
+          cache: pip
+          cache-dependency-path: requirements.txt
 
       - name: 安装依赖
-        run: npm ci
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
 
       - name: 构建静态站点到 site/
-        run: npm run build
-
-      - name: 注入站点外壳（顶栏、本页目录、深浅色切换）
-        run: python3 tools/post_shell.py
+        run: python tools/build_site.py
 
       - uses: actions/configure-pages@v5
 

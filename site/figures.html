@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全部图示索引 | 可度量的软件架构</title>
+<meta name="description" content="原则、度量、坏味道与治理闭环——把「架构好不好」这个长期依赖直觉与口味的判断，拆成一串可以被测量、被复核、被回归的量。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="btn icon menu-btn" id="menuBtn" title="目录">☰</button>
+  <a class="brand" href="index.html"><span class="logo">MS</span><span>可度量的软件架构</span></a>
+  <span class="spacer"></span>
+  <div class="searchbox">
+    <input id="searchInput" type="search" placeholder="搜索全书内容…" autocomplete="off">
+    <kbd>Ctrl K</kbd>
+  </div>
+  <a class="btn" href="figures.html">图示</a>
+  <button class="btn icon" id="themeBtn" title="切换主题">☾</button>
+</header>
+
+<aside class="sidebar">
+<div class="side-part">导读</div>
+<a class="side-link" href="index.html">本书导读</a>
+<div class="side-part">正文</div>
+<a class="side-link" href="chapters/ch00-preface.html"><span class="num">00</span>第 0 章 前言</a>
+<a class="side-link" href="chapters/ch01-concepts.html"><span class="num">01</span>第 1 章 概念基础：Clean Code、可信性与架构</a>
+<a class="side-link" href="chapters/ch02-architecture-principles.html"><span class="num">02</span>第 2 章 架构原则、风格与质量属性</a>
+<a class="side-link" href="chapters/ch03-metrics.html"><span class="num">03</span>第 3 章 软件度量：理论、口径与效度</a>
+<a class="side-link" href="chapters/ch04-code-smells.html"><span class="num">04</span>第 4 章 设计坏味道：目录、批判与诊断</a>
+<a class="side-link" href="chapters/ch05-architecture-governance.html"><span class="num">05</span>第 5 章 架构演化、技术债与治理闭环</a>
+<a class="side-link" href="chapters/ch06-archanalyzer.html"><span class="num">06</span>第 6 章 架构分析度量的实现：ArchAnalyzer</a>
+<div class="side-part">附录</div>
+<a class="side-link" href="chapters/appendix-references.html"><span class="num">A</span>附录 A 参考文献总表</a>
+<a class="side-link" href="chapters/appendix-lookup.html"><span class="num">B</span>附录 B 度量与规则速查表</a>
+</aside>
+
+<div class="main">
+  <div class="page">
+    <main class="content">
+<section class="hero"><h1>全部图示索引</h1><p class="sub">全书 17 张技术图，随书稿一起发布，可改可重绘。</p></section><section class="figgrid"><figure class="figcard"><img src="images/fig-0-1-measurable-definition.svg" alt="图 0.1 「可度量」的三条必要条件" loading="lazy"><figcaption><b>图 0.1 「可度量」的三条必要条件</b><span>第 0 章 前言：：可复算、可比、可行动这三条必要条件，以及各自最容易踩到的反例。</span></figcaption></figure><figure class="figcard"><img src="images/fig-0-2-argument-route.svg" alt="图 0.2 全书的五段式论证路线" loading="lazy"><figcaption><b>图 0.2 全书的五段式论证路线</b><span>第 0 章 前言：：五段链路各自回答的问题，以及它们对应的章节。</span></figcaption></figure><figure class="figcard"><img src="images/fig-1-1-dependability.svg" alt="图 1.1 可依赖性的两重分解" loading="lazy"><figcaption><b>图 1.1 可依赖性的两重分解</b><span>第 1 章 概念基础：Clean Code、可信性与架构：：四个属性与四种手段的对应关系，以及可维护性在其中的位置。</span></figcaption></figure><figure class="figcard"><img src="images/fig-1-2-fault-error-failure.svg" alt="图 1.2 故障、错误、失效的三段链" loading="lazy"><figcaption><b>图 1.2 故障、错误、失效的三段链</b><span>第 1 章 概念基础：Clean Code、可信性与架构：：三段链的因果次序，以及落在每一格上的工作。</span></figcaption></figure><figure class="figcard"><img src="images/fig-2-1-principle-to-alert.svg" alt="图 2.1 一条原则如何变成一条可判定的告警" loading="lazy"><figcaption><b>图 2.1 一条原则如何变成一条可判定的告警</b><span>第 2 章 架构原则、风格与质量属性：：原则给出要保护的代价，代理量给出近似，判据给出条件与阈值的出处，告警给出被检对象。</span></figcaption></figure><figure class="figcard"><img src="images/fig-2-2-sap-geometry.svg" alt="图 2.2 包依赖几何：主序列与容差带" loading="lazy"><figcaption><b>图 2.2 包依赖几何：主序列与容差带</b><span>第 2 章 架构原则、风格与质量属性：：横轴是不稳定度 I，纵轴是抽象度 A；偏离主序列超过容差带即判定违反，而过于抽象那一侧不构成同一类风险。</span></figcaption></figure><figure class="figcard"><img src="images/fig-2-3-attribute-measurability.svg" alt="图 2.3 质量属性的三档可度量性" loading="lazy"><figcaption><b>图 2.3 质量属性的三档可度量性</b><span>第 2 章 架构原则、风格与质量属性：：按能否由结构度量较好地逼近，把质量属性分成三档，并标明各自的证据来源。</span></figcaption></figure><figure class="figcard"><img src="images/fig-3-1-construct-distance.svg" alt="图 3.1 构念、代理量与读数之间的距离" loading="lazy"><figcaption><b>图 3.1 构念、代理量与读数之间的距离</b><span>第 3 章 软件度量：理论、口径与效度：：度量只是构念在某个侧面上的一个代理；这段距离就是误报的空间。</span></figcaption></figure><figure class="figcard"><img src="images/fig-3-2-confounding.svg" alt="图 3.2 规模作为混杂变量时的结构" loading="lazy"><figcaption><b>图 3.2 规模作为混杂变量时的结构</b><span>第 3 章 软件度量：理论、口径与效度：：规模如何同时推高度量与缺陷，以及两条控制路径各自能支持到什么程度的结论。</span></figcaption></figure><figure class="figcard"><img src="images/fig-4-1-smell-to-alert.svg" alt="图 4.1 一条坏味道从名字到告警" loading="lazy"><figcaption><b>图 4.1 一条坏味道从名字到告警</b><span>第 4 章 设计坏味道：目录、批判与诊断：：四个词各有分工：条目给讨论的落点，判据给真假，规则给可执行形态，告警给一次输出。</span></figcaption></figure><figure class="figcard"><img src="images/fig-4-2-criterion-shapes.svg" alt="图 4.2 判据的三种形态" loading="lazy"><figcaption><b>图 4.2 判据的三种形态</b><span>第 4 章 设计坏味道：目录、批判与诊断：：单一度量阈值、多度量合取与结构判定各有代价；同一族判据可以混用，但读数不可混比。</span></figcaption></figure><figure class="figcard"><img src="images/fig-4-3-severity-bands.svg" alt="图 4.3 四档严重度与排序原则" loading="lazy"><figcaption><b>图 4.3 四档严重度与排序原则</b><span>第 4 章 设计坏味道：目录、批判与诊断：：四档各自的证据强度，以及严重度与估计成本相除得到的排序分值。</span></figcaption></figure><figure class="figcard"><img src="images/fig-5-1-two-ledgers.svg" alt="图 5.1 技术债的两本账" loading="lazy"><figcaption><b>图 5.1 技术债的两本账</b><span>第 5 章 架构演化、技术债与治理闭环：：结构账是工具按判据扫出来的结构债，决策账是团队明知而承担的捷径；切分依据是证据可得性，而不是成因。</span></figcaption></figure><figure class="figcard"><img src="images/fig-5-3-baseline-layers.svg" alt="图 5.3 三层阈值基线的用途与误用" loading="lazy"><figcaption><b>图 5.3 三层阈值基线的用途与误用</b><span>第 5 章 架构演化、技术债与治理闭环：：三层基线各自的正确用途、典型误用，以及阈值来源的标注。</span></figcaption></figure><figure class="figcard"><img src="images/fig-5-2-governance-loop.svg" alt="图 5.2 度量驱动重构的循环" loading="lazy"><figcaption><b>图 5.2 度量驱动重构的循环</b><span>第 5 章 架构演化、技术债与治理闭环：：观测、选靶、处置、复测、归档五个环节构成一个可无限迭代的循环，其中复测最容易被跳过。</span></figcaption></figure><figure class="figcard"><img src="images/fig-6-1-pipeline.svg" alt="图 6.1 从理论到程序：四道转换" loading="lazy"><figcaption><b>图 6.1 从理论到程序：四道转换</b><span>第 6 章 架构分析度量的实现：ArchAnalyzer：：每一道转换都显式地丢掉一些东西，因此可以被单独质疑、单独复核。</span></figcaption></figure><figure class="figcard"><img src="images/fig-6-2-five-layers.svg" alt="图 6.2 五样东西的依赖顺序" loading="lazy"><figcaption><b>图 6.2 五样东西的依赖顺序</b><span>第 6 章 架构分析度量的实现：ArchAnalyzer：：事实、量、据、权、证五层的依赖次序，以及最容易被省略的两件。</span></figcaption></figure></section>
+
+    </main>
+    <nav class="toc-right">
+
+    </nav>
+  </div>
+<footer class="site-footer grid"><div class="foot-row"><div class="foot-inner"><p class="foot-main">本作品采用 <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer">知识共享 署名-非商业性使用 4.0 国际（CC BY-NC 4.0）</a> 协议发布（SPDX 标识：<code>CC-BY-NC-4.0</code>）。</p><p class="foot-sub">转载、改编或再分发本作品（含书稿与站点）时，请注明作者与出处并链接到 <a href="https://github.com/maijun-sec/MeasurableSoftwareArchitectureBook" target="_blank" rel="noopener noreferrer">源码仓库</a>；不得用于商业目的。协议全文见 <a href="https://github.com/maijun-sec/MeasurableSoftwareArchitectureBook/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">LICENSE</a>。</p><p class="foot-meta">《可度量的软件架构》· <a href="https://github.com/maijun-sec/MeasurableSoftwareArchitectureBook" target="_blank" rel="noopener noreferrer">GitHub 仓库</a> · <a href="https://github.com/maijun-sec/MeasurableSoftwareArchitectureBook/tree/main/book" target="_blank" rel="noopener noreferrer">Markdown 源稿</a> · 配套实现 ArchAnalyzer 的度量与规则口径见本书附录 B。</p></div></div></footer>
+</div>
+
+<div id="searchPanel"></div>
+<script>window.__SEARCH_INDEX__ = "search-index.json";</script>
+<script>window.__SEARCH_BASE__ = "";</script>
+<script src="assets/app.js"></script>
+</body>
+</html>

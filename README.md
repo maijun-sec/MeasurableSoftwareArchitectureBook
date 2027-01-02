@@ -122,16 +122,17 @@ SPDX 标识：`CC-BY-NC-4.0`。
 ## 仓库结构
 
 ```
-book/            Markdown 源稿（GitBook 风格，HonKit 工程）
+book/            Markdown 源稿（GitBook 风格目录结构）
   SUMMARY.md     全书分节目录
-  README.md      站点首页
-  book.json      站点配置
+  README.md      站点首页（本书导读）
+  book.json      书稿元数据（标题、作者、PDF 参数）
   chapters/      七章正文与两个附录
   images/        17 张 SVG 配图（由 tools/ 下的脚本生成）
-  styles/        自定义主题样式表 website.css（纸张底色、印泥红强调、图注体例、深色模式）
+  styles/        HonKit 主题样式表 website.css（仅用于可选的 PDF 导出）
 site/            构建好的静态站点（纯 HTML，入库并由 Actions 部署到 Pages）
 tools/
-  build_site.py  站点构建与自检脚本
+  build_site.py  自建站点生成器与自检脚本
+  assets/        站点外壳资源：style.css（版式）与 app.js（主题、目录、搜索）
   figures.py / figures_extra.py   配图生成脚本（SVG）
 .github/workflows/pages.yml   构建并发布静态站点到 GitHub Pages
 LICENSE          许可协议（CC BY-NC 4.0）
@@ -139,24 +140,24 @@ LICENSE          许可协议（CC BY-NC 4.0）
 
 ## 构建
 
-书稿放在 `book/` 目录，采用标准的 GitBook 目录结构（`book.json` + `SUMMARY.md` + `chapters/`），
-由 **HonKit**（GitBook 的活跃分支，兼容同一份 `SUMMARY.md`）构建：
+书稿放在 `book/` 目录，采用 GitBook 风格的目录结构（`book.json` + `SUMMARY.md` + `chapters/`），
+站点由仓库内的 Python 生成器直接构建，不依赖任何 Node 工具链：
 
 ```bash
-npm install          # 安装 honkit
-npm run serve        # 本地预览 (http://localhost:4000)
-npm run build        # 构建静态站点到 site/
-npm run pdf          # 导出 PDF
+pip install -r requirements.txt   # 安装 Markdown 渲染器与语法高亮
+python tools/build_site.py        # 构建到 site/ 并自检死链、题注、锚点与图示
+npm run serve                     # 本地预览 (http://localhost:8000)
 ```
+
+生成器在 `tools/build_site.py`，站点外壳（顶栏、左侧章节栏、正文与右侧本页目录、章末翻页、
+全书搜索、深浅主题）由 `tools/assets/style.css` 与 `tools/assets/app.js` 给出，
+版面结构参照 `binary_analysis` 参照站，配色沿用本书的印章红与青绿。
 
 构建产物在 `site/` 目录，是纯静态 HTML，已随仓库入库，并由 `.github/workflows/pages.yml`
-在每次推送后重新构建并发布到 GitHub Pages。
+在每次推送后用同一套 Python 脚本重新构建并发布到 GitHub Pages。
 
-也可以用 Python 一键构建并自检：
-
-```bash
-python tools/build_site.py     # 构建到 site/ 并检查死链、题注与目录锚点
-```
+如需导出 PDF，仍可使用 HonKit（`npm install && npm run pdf`）；它读取同一份 `book/` 源稿，
+与站点构建互不影响。
 
 > **关于 GitBook CLI**：官方 `gitbook-cli` 已停止维护，其 3.2.3 版需从 npm 官方源安装
 > （部分镜像源尚未同步该版本）。若需使用它，可执行

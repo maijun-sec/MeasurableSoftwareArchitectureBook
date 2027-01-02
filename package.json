@@ -4,8 +4,8 @@
   "description": "可度量的软件架构：原则、度量、坏味道与治理闭环，以及一个可自动执行、可复核的架构分析实现",
   "private": true,
   "scripts": {
-    "build": "honkit build book ../site",
-    "serve": "honkit serve book",
+    "build": "python tools/build_site.py",
+    "serve": "python -m http.server 8000 --directory site",
     "pdf": "honkit pdf book"
   },
   "devDependencies": {
